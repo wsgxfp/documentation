@@ -1,0 +1,16 @@
+{% extends 'layout.html' %}
+{% block content %}
+  <p><a href="/apps">Back to list</a></p>
+  <h2>{{app.title}}</h2>
+  <ul>
+    <li><strong>App ID:</strong> {{app.app_id}}</li>
+    <li><strong>Developer:</strong> {{app.developer}}</li>
+    <li><strong>Category:</strong> {{app.category}}</li>
+    <li><strong>Size (MB):</strong> {{app.size_mb}}</li>
+    <li><strong>Price:</strong> {{app.price}} {{app.currency}}</li>
+    <li><strong>Rating:</strong> {{app.rating}}</li>
+    <li><strong>Has Ads:</strong> {{app.has_ads}}</li>
+    <li><strong>In-App Purchases:</strong> {{app.in_app_purchases}}</li>
+    <li><strong>Release Date:</strong> {{app.release_date}}</li>
+  </ul>
+{% endblock %}

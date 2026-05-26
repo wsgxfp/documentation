@@ -1,0 +1,1201 @@
+app_id,title,developer,category,size_mb,price,currency,rating,has_ads,in_app_purchases,release_date
+app_0001,Atlas Runner,Echo Studio,Education,111.11,2.99,USD,2.37,False,False,2020-01-02
+app_0002,Delta Guard,Delta Logic,Education,298.78,4.99,USD,4.93,True,False,2020-01-03
+app_0003,Eclipse Flow,Autumn Byte,Education,6.28,0.99,USD,4.77,True,True,2020-01-04
+app_0004,Delta Flow,Delta Logic,Productivity,146.22,0.99,USD,2.88,False,True,2020-01-05
+app_0005,Beacon Quest,Blue Orbit Labs,Games,275.84,0.00,USD,4.45,True,False,2020-01-06
+app_0006,Flux Studio,Echo Studio,Productivity,142.11,1.99,USD,4.02,True,True,2020-01-07
+app_0007,Galaxy Buddy,Blue Orbit Labs,Education,148.53,0.00,USD,3.00,False,False,2020-01-08
+app_0008,Harbor Vault,Echo Studio,Games,81.12,4.99,USD,3.61,False,True,2020-01-09
+app_0009,Canvas Guard,Echo Studio,Education,58.66,9.99,USD,4.54,False,False,2020-01-10
+app_0010,Galaxy Buddy,Autumn Byte,Education,38.42,4.99,USD,1.37,True,False,2020-01-11
+app_0011,Insight Quest,Echo Studio,Games,58.48,4.99,USD,4.94,False,False,2020-01-12
+app_0012,Canvas Runner,Echo Studio,Games,228.91,1.99,USD,1.06,False,True,2020-01-13
+app_0013,Delta Guard,Autumn Byte,Education,22.44,1.99,USD,3.79,True,False,2020-01-14
+app_0014,Journey Vault,Autumn Byte,Entertainment,268.49,2.99,USD,2.61,False,False,2020-01-15
+app_0015,Beacon Planner,Blue Orbit Labs,Education,29.20,4.99,USD,2.62,True,True,2020-01-16
+app_0016,Flux Buddy,Echo Studio,Education,103.36,1.99,USD,2.92,True,True,2020-01-17
+app_0017,Atlas Planner,Delta Logic,Education,231.55,2.99,USD,2.20,True,True,2020-01-18
+app_0018,Galaxy Planner,Echo Studio,Entertainment,51.53,0.00,USD,2.18,True,False,2020-01-19
+app_0019,Galaxy Pulse,Echo Studio,Entertainment,208.59,9.99,USD,4.30,False,False,2020-01-20
+app_0020,Beacon Guard,Blue Orbit Labs,Games,281.03,0.00,USD,1.08,True,False,2020-01-21
+app_0021,Galaxy Vault,Delta Logic,Entertainment,256.20,2.99,USD,3.15,True,True,2020-01-22
+app_0022,Galaxy Pulse,Blue Orbit Labs,Games,96.47,2.99,USD,3.77,False,False,2020-01-23
+app_0023,Delta Cloud,Autumn Byte,Games,164.79,4.99,USD,3.62,True,True,2020-01-24
+app_0024,Journey Cloud,Blue Orbit Labs,Productivity,206.35,2.99,USD,3.42,False,True,2020-01-25
+app_0025,Canvas Guard,Echo Studio,Entertainment,154.49,0.00,USD,1.24,True,False,2020-01-26
+app_0026,Canvas Studio,Echo Studio,Games,13.93,2.99,USD,1.39,True,False,2020-01-27
+app_0027,Eclipse Pulse,Echo Studio,Games,146.39,1.99,USD,1.62,True,True,2020-01-28
+app_0028,Insight Vault,Blue Orbit Labs,Education,204.64,0.99,USD,3.34,True,False,2020-01-29
+app_0029,Harbor Runner,Blue Orbit Labs,Entertainment,325.82,0.99,USD,1.96,False,True,2020-01-30
+app_0030,Insight Pulse,Blue Orbit Labs,Games,170.60,1.99,USD,2.38,True,True,2020-01-31
+app_0031,Insight Vault,Delta Logic,Productivity,135.69,0.00,USD,1.45,False,False,2020-02-01
+app_0032,Atlas Pulse,Blue Orbit Labs,Entertainment,157.72,2.99,USD,1.42,True,True,2020-02-02
+app_0033,Atlas Quest,Autumn Byte,Productivity,169.75,2.99,USD,3.93,False,False,2020-02-03
+app_0034,Beacon Planner,Blue Orbit Labs,Productivity,302.83,2.99,USD,3.34,False,False,2020-02-04
+app_0035,Flux Pulse,Crimson Turtle,Games,191.70,4.99,USD,2.20,True,True,2020-02-05
+app_0036,Insight Studio,Autumn Byte,Education,183.51,0.00,USD,3.78,False,True,2020-02-06
+app_0037,Eclipse Buddy,Echo Studio,Games,8.74,9.99,USD,2.54,False,True,2020-02-07
+app_0038,Insight Studio,Blue Orbit Labs,Entertainment,116.93,2.99,USD,4.96,True,True,2020-02-08
+app_0039,Atlas Runner,Echo Studio,Games,148.60,2.99,USD,3.32,False,False,2020-02-09
+app_0040,Canvas Pulse,Delta Logic,Entertainment,150.88,4.99,USD,1.15,True,True,2020-02-10
+app_0041,Delta Flow,Crimson Turtle,Entertainment,13.69,9.99,USD,1.51,False,True,2020-02-11
+app_0042,Delta Runner,Blue Orbit Labs,Productivity,157.54,0.99,USD,2.48,False,False,2020-02-12
+app_0043,Beacon Studio,Crimson Turtle,Education,297.28,1.99,USD,4.64,False,True,2020-02-13
+app_0044,Delta Buddy,Blue Orbit Labs,Entertainment,20.07,0.99,USD,3.57,False,True,2020-02-14
+app_0045,Atlas Runner,Blue Orbit Labs,Games,50.92,0.99,USD,2.25,True,True,2020-02-15
+app_0046,Beacon Studio,Echo Studio,Productivity,67.16,9.99,USD,3.71,True,True,2020-02-16
+app_0047,Atlas Studio,Blue Orbit Labs,Productivity,188.78,9.99,USD,1.88,True,False,2020-02-17
+app_0048,Insight Buddy,Blue Orbit Labs,Health,149.11,0.00,USD,1.07,True,True,2020-02-18
+app_0049,Harbor Buddy,Autumn Byte,Games,80.80,0.99,USD,4.44,False,True,2020-02-19
+app_0050,Harbor Pulse,Delta Logic,Entertainment,347.93,0.00,USD,3.69,True,False,2020-02-20
+app_0051,Flux Quest,Echo Studio,Games,262.73,9.99,USD,3.48,False,True,2020-02-21
+app_0052,Insight Pulse,Blue Orbit Labs,Entertainment,274.19,9.99,USD,2.33,True,False,2020-02-22
+app_0053,Insight Cloud,Delta Logic,Education,258.20,1.99,USD,3.85,False,False,2020-02-23
+app_0054,Delta Cloud,Blue Orbit Labs,Entertainment,324.37,0.99,USD,3.35,False,True,2020-02-24
+app_0055,Flux Planner,Delta Logic,Productivity,301.56,4.99,USD,3.71,True,True,2020-02-25
+app_0056,Beacon Flow,Blue Orbit Labs,Health,276.52,0.00,USD,3.85,False,True,2020-02-26
+app_0057,Insight Cloud,Crimson Turtle,Entertainment,219.02,2.99,USD,4.78,True,False,2020-02-27
+app_0058,Atlas Runner,Echo Studio,Health,216.46,9.99,USD,1.41,True,False,2020-02-28
+app_0059,Beacon Cloud,Echo Studio,Games,72.99,1.99,USD,2.46,False,False,2020-02-29
+app_0060,Atlas Runner,Echo Studio,Entertainment,315.91,9.99,USD,1.35,False,False,2020-03-01
+app_0061,Galaxy Vault,Autumn Byte,Entertainment,309.75,0.99,USD,3.37,False,True,2020-03-02
+app_0062,Beacon Pulse,Delta Logic,Productivity,301.91,0.99,USD,1.54,False,False,2020-03-03
+app_0063,Harbor Flow,Delta Logic,Entertainment,207.58,1.99,USD,4.74,False,True,2020-03-04
+app_0064,Flux Guard,Delta Logic,Health,48.49,1.99,USD,2.14,True,True,2020-03-05
+app_0065,Flux Vault,Crimson Turtle,Entertainment,301.65,9.99,USD,2.35,False,True,2020-03-06
+app_0066,Flux Flow,Blue Orbit Labs,Games,42.01,9.99,USD,3.80,True,True,2020-03-07
+app_0067,Canvas Vault,Autumn Byte,Productivity,342.24,4.99,USD,2.12,True,True,2020-03-08
+app_0068,Journey Studio,Blue Orbit Labs,Games,192.16,0.99,USD,4.78,True,True,2020-03-09
+app_0069,Canvas Guard,Echo Studio,Health,8.05,0.99,USD,2.95,False,True,2020-03-10
+app_0070,Beacon Buddy,Delta Logic,Games,56.04,1.99,USD,2.22,False,True,2020-03-11
+app_0071,Journey Planner,Echo Studio,Games,255.99,1.99,USD,1.61,False,True,2020-03-12
+app_0072,Harbor Buddy,Crimson Turtle,Health,268.92,0.99,USD,4.70,False,False,2020-03-13
+app_0073,Journey Pulse,Blue Orbit Labs,Games,49.76,0.99,USD,2.89,True,True,2020-03-14
+app_0074,Harbor Vault,Echo Studio,Education,54.19,4.99,USD,3.27,True,False,2020-03-15
+app_0075,Insight Studio,Blue Orbit Labs,Health,330.95,1.99,USD,4.29,False,False,2020-03-16
+app_0076,Flux Runner,Blue Orbit Labs,Entertainment,92.81,4.99,USD,2.10,False,False,2020-03-17
+app_0077,Insight Quest,Delta Logic,Productivity,15.47,9.99,USD,3.07,True,False,2020-03-18
+app_0078,Flux Vault,Crimson Turtle,Productivity,65.44,0.00,USD,1.27,False,True,2020-03-19
+app_0079,Delta Studio,Echo Studio,Entertainment,305.10,0.99,USD,1.43,True,False,2020-03-20
+app_0080,Flux Runner,Autumn Byte,Health,110.58,1.99,USD,2.71,True,True,2020-03-21
+app_0081,Delta Cloud,Echo Studio,Games,139.47,9.99,USD,1.12,False,False,2020-03-22
+app_0082,Harbor Cloud,Blue Orbit Labs,Education,309.12,0.00,USD,3.51,False,True,2020-03-23
+app_0083,Eclipse Pulse,Echo Studio,Education,249.90,9.99,USD,2.53,True,True,2020-03-24
+app_0084,Journey Flow,Crimson Turtle,Health,22.11,1.99,USD,4.77,False,False,2020-03-25
+app_0085,Atlas Quest,Echo Studio,Productivity,327.32,0.00,USD,2.38,True,False,2020-03-26
+app_0086,Insight Buddy,Crimson Turtle,Productivity,302.69,1.99,USD,3.44,False,True,2020-03-27
+app_0087,Insight Planner,Echo Studio,Entertainment,195.64,2.99,USD,2.65,False,True,2020-03-28
+app_0088,Galaxy Pulse,Delta Logic,Productivity,199.01,4.99,USD,2.80,True,True,2020-03-29
+app_0089,Canvas Guard,Crimson Turtle,Education,313.76,0.99,USD,1.07,True,False,2020-03-30
+app_0090,Canvas Pulse,Autumn Byte,Health,129.06,1.99,USD,2.67,True,True,2020-03-31
+app_0091,Journey Guard,Delta Logic,Productivity,64.53,0.99,USD,4.78,False,True,2020-04-01
+app_0092,Atlas Flow,Autumn Byte,Games,74.45,1.99,USD,4.39,False,True,2020-04-02
+app_0093,Journey Flow,Delta Logic,Entertainment,245.71,1.99,USD,3.19,True,False,2020-04-03
+app_0094,Beacon Pulse,Delta Logic,Productivity,318.78,4.99,USD,4.41,False,False,2020-04-04
+app_0095,Journey Cloud,Crimson Turtle,Health,268.03,4.99,USD,1.56,False,False,2020-04-05
+app_0096,Harbor Flow,Autumn Byte,Games,38.90,4.99,USD,2.23,False,False,2020-04-06
+app_0097,Eclipse Flow,Echo Studio,Productivity,161.85,4.99,USD,3.32,False,True,2020-04-07
+app_0098,Galaxy Runner,Delta Logic,Health,171.24,0.99,USD,1.59,False,False,2020-04-08
+app_0099,Flux Flow,Autumn Byte,Health,51.61,4.99,USD,3.77,True,True,2020-04-09
+app_0100,Delta Quest,Delta Logic,Games,247.76,1.99,USD,3.43,False,True,2020-04-10
+app_0101,Galaxy Planner,Crimson Turtle,Entertainment,215.43,2.99,USD,2.83,True,False,2020-04-11
+app_0102,Delta Planner,Crimson Turtle,Education,183.35,0.99,USD,2.57,False,False,2020-04-12
+app_0103,Atlas Runner,Autumn Byte,Productivity,263.65,0.00,USD,3.46,True,True,2020-04-13
+app_0104,Atlas Pulse,Delta Logic,Health,245.77,1.99,USD,4.34,True,True,2020-04-14
+app_0105,Delta Studio,Autumn Byte,Education,242.05,0.00,USD,1.82,False,False,2020-04-15
+app_0106,Atlas Planner,Delta Logic,Entertainment,296.37,0.99,USD,3.90,False,False,2020-04-16
+app_0107,Journey Pulse,Delta Logic,Entertainment,73.08,4.99,USD,1.14,False,False,2020-04-17
+app_0108,Eclipse Pulse,Crimson Turtle,Entertainment,263.65,0.99,USD,3.28,True,True,2020-04-18
+app_0109,Eclipse Flow,Delta Logic,Education,50.69,0.00,USD,1.34,True,False,2020-04-19
+app_0110,Journey Runner,Echo Studio,Games,149.50,9.99,USD,1.59,False,True,2020-04-20
+app_0111,Galaxy Studio,Echo Studio,Games,285.29,4.99,USD,3.73,False,False,2020-04-21
+app_0112,Galaxy Flow,Echo Studio,Entertainment,62.98,0.99,USD,1.25,True,True,2020-04-22
+app_0113,Delta Flow,Blue Orbit Labs,Games,300.94,2.99,USD,3.27,True,False,2020-04-23
+app_0114,Journey Runner,Autumn Byte,Education,90.39,2.99,USD,4.06,False,False,2020-04-24
+app_0115,Beacon Buddy,Echo Studio,Health,188.71,4.99,USD,1.39,True,True,2020-04-25
+app_0116,Galaxy Pulse,Delta Logic,Education,333.65,2.99,USD,4.95,False,False,2020-04-26
+app_0117,Atlas Pulse,Autumn Byte,Health,230.83,9.99,USD,3.31,False,True,2020-04-27
+app_0118,Eclipse Flow,Blue Orbit Labs,Entertainment,53.26,0.00,USD,2.59,False,True,2020-04-28
+app_0119,Harbor Guard,Crimson Turtle,Health,11.09,0.00,USD,3.18,False,True,2020-04-29
+app_0120,Galaxy Vault,Blue Orbit Labs,Entertainment,94.27,0.99,USD,4.20,False,True,2020-04-30
+app_0121,Beacon Buddy,Crimson Turtle,Productivity,237.62,0.00,USD,2.99,False,False,2020-05-01
+app_0122,Beacon Runner,Crimson Turtle,Games,157.03,2.99,USD,4.94,True,True,2020-05-02
+app_0123,Beacon Planner,Autumn Byte,Productivity,340.83,9.99,USD,3.52,True,True,2020-05-03
+app_0124,Beacon Quest,Autumn Byte,Entertainment,229.82,0.00,USD,3.08,True,True,2020-05-04
+app_0125,Delta Flow,Blue Orbit Labs,Entertainment,75.45,1.99,USD,3.72,True,True,2020-05-05
+app_0126,Flux Quest,Autumn Byte,Productivity,184.66,0.99,USD,1.98,True,False,2020-05-06
+app_0127,Galaxy Guard,Autumn Byte,Productivity,132.44,2.99,USD,4.66,False,False,2020-05-07
+app_0128,Harbor Cloud,Crimson Turtle,Productivity,74.79,0.00,USD,3.26,False,True,2020-05-08
+app_0129,Eclipse Guard,Crimson Turtle,Games,245.87,2.99,USD,3.04,True,False,2020-05-09
+app_0130,Canvas Flow,Blue Orbit Labs,Health,297.15,2.99,USD,3.17,True,True,2020-05-10
+app_0131,Beacon Pulse,Echo Studio,Education,150.16,9.99,USD,1.13,True,True,2020-05-11
+app_0132,Eclipse Runner,Blue Orbit Labs,Health,239.15,0.00,USD,2.31,True,False,2020-05-12
+app_0133,Journey Quest,Crimson Turtle,Entertainment,134.02,0.99,USD,2.34,True,True,2020-05-13
+app_0134,Insight Pulse,Delta Logic,Education,317.24,9.99,USD,1.39,True,False,2020-05-14
+app_0135,Canvas Planner,Crimson Turtle,Games,304.26,0.00,USD,2.92,True,True,2020-05-15
+app_0136,Journey Guard,Delta Logic,Games,294.31,4.99,USD,3.06,False,True,2020-05-16
+app_0137,Atlas Planner,Crimson Turtle,Productivity,136.05,2.99,USD,2.60,False,True,2020-05-17
+app_0138,Galaxy Quest,Autumn Byte,Productivity,35.96,1.99,USD,4.23,True,True,2020-05-18
+app_0139,Journey Quest,Crimson Turtle,Education,86.56,0.00,USD,2.80,False,False,2020-05-19
+app_0140,Galaxy Planner,Delta Logic,Entertainment,142.87,0.99,USD,1.22,False,False,2020-05-20
+app_0141,Journey Planner,Blue Orbit Labs,Health,133.15,1.99,USD,4.12,False,True,2020-05-21
+app_0142,Beacon Pulse,Echo Studio,Games,130.10,2.99,USD,3.42,False,True,2020-05-22
+app_0143,Journey Planner,Delta Logic,Productivity,216.74,2.99,USD,3.75,True,True,2020-05-23
+app_0144,Insight Planner,Crimson Turtle,Games,348.80,9.99,USD,4.99,False,False,2020-05-24
+app_0145,Galaxy Cloud,Blue Orbit Labs,Productivity,154.97,4.99,USD,3.76,False,True,2020-05-25
+app_0146,Flux Pulse,Crimson Turtle,Productivity,324.83,2.99,USD,1.99,True,True,2020-05-26
+app_0147,Harbor Runner,Blue Orbit Labs,Productivity,348.27,0.99,USD,4.94,False,True,2020-05-27
+app_0148,Atlas Quest,Crimson Turtle,Productivity,244.24,2.99,USD,3.14,False,True,2020-05-28
+app_0149,Insight Buddy,Autumn Byte,Education,122.33,0.00,USD,2.50,False,True,2020-05-29
+app_0150,Insight Cloud,Crimson Turtle,Education,311.65,4.99,USD,4.79,True,False,2020-05-30
+app_0151,Canvas Flow,Blue Orbit Labs,Education,47.55,2.99,USD,3.41,False,False,2020-05-31
+app_0152,Galaxy Studio,Echo Studio,Health,299.95,2.99,USD,2.81,False,True,2020-06-01
+app_0153,Insight Pulse,Delta Logic,Entertainment,125.90,9.99,USD,2.16,False,False,2020-06-02
+app_0154,Harbor Cloud,Crimson Turtle,Health,202.92,1.99,USD,1.49,True,False,2020-06-03
+app_0155,Eclipse Buddy,Echo Studio,Health,45.77,2.99,USD,1.95,False,False,2020-06-04
+app_0156,Insight Quest,Autumn Byte,Education,255.65,4.99,USD,1.51,True,True,2020-06-05
+app_0157,Harbor Guard,Crimson Turtle,Health,249.19,4.99,USD,4.71,True,True,2020-06-06
+app_0158,Flux Studio,Autumn Byte,Productivity,261.06,0.99,USD,4.40,True,True,2020-06-07
+app_0159,Atlas Flow,Autumn Byte,Games,109.35,0.00,USD,2.28,True,False,2020-06-08
+app_0160,Atlas Quest,Echo Studio,Health,291.31,4.99,USD,1.58,False,True,2020-06-09
+app_0161,Journey Quest,Autumn Byte,Games,205.79,2.99,USD,2.06,True,False,2020-06-10
+app_0162,Insight Runner,Delta Logic,Health,41.79,0.00,USD,1.15,True,True,2020-06-11
+app_0163,Canvas Studio,Autumn Byte,Games,91.80,9.99,USD,2.51,False,False,2020-06-12
+app_0164,Galaxy Planner,Echo Studio,Education,63.11,2.99,USD,3.31,False,False,2020-06-13
+app_0165,Eclipse Flow,Echo Studio,Health,232.53,4.99,USD,3.48,True,False,2020-06-14
+app_0166,Delta Studio,Echo Studio,Health,62.31,1.99,USD,1.12,False,True,2020-06-15
+app_0167,Canvas Cloud,Echo Studio,Entertainment,331.88,4.99,USD,3.04,False,False,2020-06-16
+app_0168,Atlas Vault,Echo Studio,Education,265.14,0.99,USD,1.07,False,True,2020-06-17
+app_0169,Harbor Vault,Autumn Byte,Games,239.26,0.00,USD,1.86,False,False,2020-06-18
+app_0170,Insight Studio,Blue Orbit Labs,Entertainment,133.91,1.99,USD,1.22,True,False,2020-06-19
+app_0171,Atlas Flow,Crimson Turtle,Health,100.26,1.99,USD,3.59,False,False,2020-06-20
+app_0172,Atlas Vault,Delta Logic,Health,42.66,2.99,USD,3.38,False,False,2020-06-21
+app_0173,Eclipse Planner,Blue Orbit Labs,Health,340.74,4.99,USD,1.30,False,False,2020-06-22
+app_0174,Galaxy Pulse,Blue Orbit Labs,Health,309.77,0.99,USD,1.43,False,True,2020-06-23
+app_0175,Journey Cloud,Delta Logic,Productivity,167.62,0.99,USD,3.26,True,False,2020-06-24
+app_0176,Harbor Cloud,Crimson Turtle,Entertainment,137.68,4.99,USD,1.22,False,False,2020-06-25
+app_0177,Harbor Cloud,Blue Orbit Labs,Entertainment,141.18,0.00,USD,4.71,False,False,2020-06-26
+app_0178,Canvas Guard,Blue Orbit Labs,Games,232.29,9.99,USD,2.84,True,True,2020-06-27
+app_0179,Flux Flow,Delta Logic,Productivity,78.25,0.99,USD,2.95,True,False,2020-06-28
+app_0180,Beacon Quest,Crimson Turtle,Education,246.33,2.99,USD,1.23,True,True,2020-06-29
+app_0181,Flux Studio,Blue Orbit Labs,Entertainment,193.70,2.99,USD,1.71,False,True,2020-06-30
+app_0182,Insight Cloud,Blue Orbit Labs,Productivity,23.57,4.99,USD,2.09,False,False,2020-07-01
+app_0183,Insight Quest,Blue Orbit Labs,Entertainment,79.98,2.99,USD,4.13,False,True,2020-07-02
+app_0184,Atlas Quest,Autumn Byte,Education,68.02,0.00,USD,1.22,True,True,2020-07-03
+app_0185,Eclipse Studio,Blue Orbit Labs,Health,148.02,0.99,USD,3.33,True,False,2020-07-04
+app_0186,Harbor Pulse,Delta Logic,Games,214.85,2.99,USD,1.71,False,True,2020-07-05
+app_0187,Canvas Flow,Crimson Turtle,Education,342.63,0.00,USD,1.88,True,True,2020-07-06
+app_0188,Flux Runner,Autumn Byte,Games,301.59,9.99,USD,1.40,True,False,2020-07-07
+app_0189,Galaxy Planner,Autumn Byte,Productivity,95.84,1.99,USD,2.53,False,True,2020-07-08
+app_0190,Canvas Guard,Crimson Turtle,Productivity,156.99,1.99,USD,1.86,False,True,2020-07-09
+app_0191,Eclipse Guard,Autumn Byte,Health,31.53,0.00,USD,2.87,True,True,2020-07-10
+app_0192,Delta Cloud,Echo Studio,Entertainment,71.17,1.99,USD,2.68,False,False,2020-07-11
+app_0193,Journey Cloud,Blue Orbit Labs,Health,270.62,1.99,USD,1.85,True,False,2020-07-12
+app_0194,Atlas Flow,Crimson Turtle,Health,336.53,2.99,USD,2.48,True,True,2020-07-13
+app_0195,Harbor Vault,Crimson Turtle,Entertainment,86.42,0.99,USD,4.39,True,True,2020-07-14
+app_0196,Canvas Pulse,Autumn Byte,Education,281.62,9.99,USD,1.86,True,True,2020-07-15
+app_0197,Beacon Planner,Echo Studio,Games,293.30,0.99,USD,2.56,True,True,2020-07-16
+app_0198,Eclipse Guard,Autumn Byte,Productivity,124.03,4.99,USD,1.35,True,True,2020-07-17
+app_0199,Canvas Guard,Echo Studio,Productivity,183.44,0.99,USD,1.87,True,False,2020-07-18
+app_0200,Delta Guard,Echo Studio,Health,26.12,0.99,USD,2.66,False,True,2020-07-19
+app_0201,Delta Guard,Blue Orbit Labs,Health,132.92,2.99,USD,2.75,False,True,2020-07-20
+app_0202,Journey Planner,Crimson Turtle,Education,132.64,1.99,USD,2.54,True,True,2020-07-21
+app_0203,Delta Pulse,Blue Orbit Labs,Education,153.38,0.00,USD,2.00,True,True,2020-07-22
+app_0204,Eclipse Buddy,Echo Studio,Productivity,120.54,0.99,USD,2.93,True,False,2020-07-23
+app_0205,Insight Vault,Delta Logic,Games,206.26,2.99,USD,3.87,False,False,2020-07-24
+app_0206,Galaxy Quest,Echo Studio,Education,15.06,0.00,USD,2.28,True,False,2020-07-25
+app_0207,Eclipse Pulse,Echo Studio,Entertainment,274.31,2.99,USD,1.49,False,True,2020-07-26
+app_0208,Delta Buddy,Crimson Turtle,Health,137.83,4.99,USD,4.91,False,False,2020-07-27
+app_0209,Galaxy Planner,Blue Orbit Labs,Games,189.95,2.99,USD,3.42,False,False,2020-07-28
+app_0210,Canvas Cloud,Delta Logic,Productivity,246.34,1.99,USD,4.56,False,True,2020-07-29
+app_0211,Insight Flow,Echo Studio,Games,202.80,4.99,USD,4.52,False,True,2020-07-30
+app_0212,Journey Runner,Delta Logic,Health,283.39,0.00,USD,1.44,True,False,2020-07-31
+app_0213,Eclipse Guard,Blue Orbit Labs,Education,325.10,2.99,USD,1.93,True,True,2020-08-01
+app_0214,Journey Studio,Blue Orbit Labs,Games,222.32,2.99,USD,1.85,True,True,2020-08-02
+app_0215,Galaxy Runner,Crimson Turtle,Games,212.71,9.99,USD,3.44,True,True,2020-08-03
+app_0216,Delta Quest,Crimson Turtle,Games,328.25,0.00,USD,4.85,True,False,2020-08-04
+app_0217,Delta Planner,Blue Orbit Labs,Health,231.13,0.00,USD,1.48,False,False,2020-08-05
+app_0218,Delta Vault,Echo Studio,Productivity,87.00,4.99,USD,4.46,False,True,2020-08-06
+app_0219,Canvas Studio,Crimson Turtle,Productivity,204.78,0.00,USD,4.93,True,False,2020-08-07
+app_0220,Atlas Cloud,Delta Logic,Productivity,276.69,0.00,USD,2.53,False,False,2020-08-08
+app_0221,Delta Vault,Autumn Byte,Productivity,252.27,1.99,USD,1.27,False,False,2020-08-09
+app_0222,Beacon Vault,Crimson Turtle,Entertainment,345.31,0.99,USD,3.68,True,True,2020-08-10
+app_0223,Galaxy Cloud,Echo Studio,Productivity,302.07,1.99,USD,4.65,True,True,2020-08-11
+app_0224,Flux Quest,Delta Logic,Education,153.65,1.99,USD,3.18,True,True,2020-08-12
+app_0225,Beacon Guard,Blue Orbit Labs,Entertainment,48.96,0.99,USD,1.01,True,False,2020-08-13
+app_0226,Insight Runner,Echo Studio,Health,296.17,2.99,USD,3.72,True,False,2020-08-14
+app_0227,Flux Cloud,Blue Orbit Labs,Entertainment,120.45,2.99,USD,1.73,True,True,2020-08-15
+app_0228,Insight Cloud,Crimson Turtle,Games,325.71,0.99,USD,2.67,False,False,2020-08-16
+app_0229,Journey Planner,Echo Studio,Entertainment,171.99,0.00,USD,3.71,True,True,2020-08-17
+app_0230,Journey Quest,Crimson Turtle,Health,115.93,0.99,USD,4.28,True,False,2020-08-18
+app_0231,Flux Quest,Blue Orbit Labs,Health,104.50,1.99,USD,1.71,False,True,2020-08-19
+app_0232,Atlas Planner,Crimson Turtle,Health,296.27,1.99,USD,1.88,False,False,2020-08-20
+app_0233,Journey Studio,Echo Studio,Games,98.76,4.99,USD,1.07,False,True,2020-08-21
+app_0234,Atlas Quest,Echo Studio,Health,49.12,1.99,USD,2.76,False,True,2020-08-22
+app_0235,Atlas Cloud,Crimson Turtle,Productivity,281.89,2.99,USD,4.11,True,True,2020-08-23
+app_0236,Harbor Buddy,Crimson Turtle,Health,118.36,2.99,USD,1.11,False,False,2020-08-24
+app_0237,Flux Flow,Blue Orbit Labs,Entertainment,251.03,2.99,USD,3.99,True,False,2020-08-25
+app_0238,Insight Guard,Blue Orbit Labs,Health,259.47,4.99,USD,2.31,False,False,2020-08-26
+app_0239,Galaxy Flow,Echo Studio,Health,91.45,2.99,USD,2.62,True,False,2020-08-27
+app_0240,Journey Cloud,Crimson Turtle,Health,125.95,4.99,USD,2.92,False,False,2020-08-28
+app_0241,Flux Pulse,Autumn Byte,Health,26.71,9.99,USD,3.13,True,False,2020-08-29
+app_0242,Atlas Planner,Delta Logic,Games,11.86,9.99,USD,1.97,True,True,2020-08-30
+app_0243,Beacon Flow,Delta Logic,Games,344.00,0.99,USD,1.95,True,False,2020-08-31
+app_0244,Insight Planner,Echo Studio,Education,166.58,0.99,USD,1.40,True,False,2020-09-01
+app_0245,Harbor Runner,Delta Logic,Productivity,333.70,9.99,USD,1.19,False,False,2020-09-02
+app_0246,Canvas Planner,Autumn Byte,Health,89.31,4.99,USD,1.64,True,True,2020-09-03
+app_0247,Harbor Quest,Delta Logic,Education,189.21,2.99,USD,3.72,False,True,2020-09-04
+app_0248,Delta Runner,Delta Logic,Entertainment,178.93,0.00,USD,3.37,True,True,2020-09-05
+app_0249,Eclipse Studio,Echo Studio,Health,141.27,4.99,USD,1.89,False,True,2020-09-06
+app_0250,Flux Planner,Delta Logic,Education,88.92,0.00,USD,1.33,False,False,2020-09-07
+app_0251,Journey Pulse,Autumn Byte,Games,174.01,1.99,USD,2.20,False,True,2020-09-08
+app_0252,Harbor Buddy,Blue Orbit Labs,Games,253.54,4.99,USD,2.01,True,True,2020-09-09
+app_0253,Galaxy Planner,Crimson Turtle,Games,109.83,9.99,USD,3.74,True,False,2020-09-10
+app_0254,Atlas Pulse,Echo Studio,Education,169.38,2.99,USD,2.03,True,False,2020-09-11
+app_0255,Eclipse Buddy,Delta Logic,Productivity,337.28,9.99,USD,3.59,False,False,2020-09-12
+app_0256,Atlas Studio,Echo Studio,Education,311.38,4.99,USD,4.09,True,False,2020-09-13
+app_0257,Eclipse Runner,Delta Logic,Entertainment,175.11,4.99,USD,3.85,True,False,2020-09-14
+app_0258,Insight Vault,Blue Orbit Labs,Productivity,289.40,1.99,USD,4.51,False,False,2020-09-15
+app_0259,Galaxy Studio,Autumn Byte,Entertainment,266.05,4.99,USD,4.98,True,True,2020-09-16
+app_0260,Journey Pulse,Delta Logic,Education,260.79,0.00,USD,4.70,True,True,2020-09-17
+app_0261,Beacon Runner,Crimson Turtle,Games,48.25,0.99,USD,2.14,False,True,2020-09-18
+app_0262,Delta Vault,Blue Orbit Labs,Productivity,226.90,0.00,USD,2.32,False,False,2020-09-19
+app_0263,Atlas Guard,Delta Logic,Games,123.70,4.99,USD,3.72,True,True,2020-09-20
+app_0264,Galaxy Runner,Delta Logic,Health,28.94,4.99,USD,1.83,False,True,2020-09-21
+app_0265,Galaxy Guard,Autumn Byte,Productivity,309.53,2.99,USD,2.23,True,False,2020-09-22
+app_0266,Galaxy Planner,Delta Logic,Entertainment,48.21,4.99,USD,4.12,True,True,2020-09-23
+app_0267,Beacon Pulse,Crimson Turtle,Education,47.65,4.99,USD,2.06,True,True,2020-09-24
+app_0268,Harbor Vault,Delta Logic,Entertainment,321.24,0.99,USD,3.76,False,False,2020-09-25
+app_0269,Journey Pulse,Autumn Byte,Health,67.94,1.99,USD,4.05,False,False,2020-09-26
+app_0270,Flux Quest,Delta Logic,Education,40.39,9.99,USD,4.72,True,False,2020-09-27
+app_0271,Eclipse Guard,Blue Orbit Labs,Education,40.15,1.99,USD,1.50,True,True,2020-09-28
+app_0272,Atlas Cloud,Echo Studio,Games,285.07,2.99,USD,4.10,True,True,2020-09-29
+app_0273,Journey Pulse,Blue Orbit Labs,Games,298.25,0.00,USD,4.73,False,True,2020-09-30
+app_0274,Insight Cloud,Blue Orbit Labs,Education,221.90,9.99,USD,1.62,True,False,2020-10-01
+app_0275,Eclipse Guard,Blue Orbit Labs,Entertainment,295.14,4.99,USD,4.12,False,False,2020-10-02
+app_0276,Atlas Flow,Crimson Turtle,Productivity,73.56,9.99,USD,1.06,False,False,2020-10-03
+app_0277,Beacon Planner,Blue Orbit Labs,Entertainment,257.38,4.99,USD,3.50,True,True,2020-10-04
+app_0278,Atlas Pulse,Crimson Turtle,Education,69.73,4.99,USD,2.76,False,True,2020-10-05
+app_0279,Flux Guard,Echo Studio,Entertainment,195.48,0.00,USD,3.54,True,True,2020-10-06
+app_0280,Canvas Cloud,Blue Orbit Labs,Productivity,232.28,4.99,USD,1.63,True,True,2020-10-07
+app_0281,Atlas Cloud,Echo Studio,Entertainment,87.66,0.00,USD,4.38,True,True,2020-10-08
+app_0282,Galaxy Quest,Crimson Turtle,Games,64.94,0.00,USD,4.09,True,True,2020-10-09
+app_0283,Beacon Vault,Autumn Byte,Health,103.45,0.00,USD,4.16,True,False,2020-10-10
+app_0284,Insight Flow,Crimson Turtle,Entertainment,176.79,1.99,USD,3.20,False,False,2020-10-11
+app_0285,Journey Runner,Delta Logic,Health,113.72,1.99,USD,2.39,False,False,2020-10-12
+app_0286,Journey Pulse,Delta Logic,Productivity,281.24,0.99,USD,2.18,False,False,2020-10-13
+app_0287,Beacon Cloud,Echo Studio,Entertainment,298.72,0.00,USD,4.40,False,True,2020-10-14
+app_0288,Eclipse Planner,Crimson Turtle,Productivity,72.44,0.99,USD,4.60,False,True,2020-10-15
+app_0289,Atlas Vault,Blue Orbit Labs,Education,194.05,2.99,USD,3.46,False,True,2020-10-16
+app_0290,Galaxy Cloud,Blue Orbit Labs,Entertainment,184.59,9.99,USD,2.19,True,False,2020-10-17
+app_0291,Canvas Flow,Blue Orbit Labs,Entertainment,47.38,1.99,USD,2.36,True,True,2020-10-18
+app_0292,Eclipse Flow,Autumn Byte,Productivity,275.36,4.99,USD,4.02,True,False,2020-10-19
+app_0293,Eclipse Guard,Crimson Turtle,Games,60.96,1.99,USD,1.43,True,False,2020-10-20
+app_0294,Eclipse Runner,Blue Orbit Labs,Entertainment,280.44,0.00,USD,2.10,True,True,2020-10-21
+app_0295,Harbor Studio,Blue Orbit Labs,Education,224.66,2.99,USD,4.55,False,False,2020-10-22
+app_0296,Galaxy Pulse,Delta Logic,Entertainment,267.77,1.99,USD,1.19,True,True,2020-10-23
+app_0297,Harbor Planner,Echo Studio,Health,290.62,0.99,USD,3.14,False,False,2020-10-24
+app_0298,Harbor Buddy,Autumn Byte,Games,214.88,0.99,USD,2.22,True,True,2020-10-25
+app_0299,Flux Guard,Crimson Turtle,Education,284.81,9.99,USD,4.90,True,True,2020-10-26
+app_0300,Flux Flow,Autumn Byte,Productivity,53.44,9.99,USD,2.39,False,False,2020-10-27
+app_0301,Atlas Buddy,Autumn Byte,Productivity,276.99,2.99,USD,4.23,True,True,2020-10-28
+app_0302,Beacon Quest,Autumn Byte,Entertainment,117.53,0.99,USD,2.61,True,False,2020-10-29
+app_0303,Galaxy Guard,Delta Logic,Health,22.00,4.99,USD,3.00,True,True,2020-10-30
+app_0304,Delta Pulse,Delta Logic,Health,59.48,1.99,USD,1.02,False,True,2020-10-31
+app_0305,Delta Vault,Delta Logic,Entertainment,77.19,1.99,USD,1.77,False,False,2020-11-01
+app_0306,Eclipse Guard,Autumn Byte,Productivity,131.09,1.99,USD,2.18,True,False,2020-11-02
+app_0307,Delta Planner,Echo Studio,Education,224.74,9.99,USD,3.82,True,True,2020-11-03
+app_0308,Galaxy Studio,Autumn Byte,Education,233.82,1.99,USD,1.48,True,False,2020-11-04
+app_0309,Journey Vault,Echo Studio,Productivity,311.49,2.99,USD,3.96,False,True,2020-11-05
+app_0310,Eclipse Planner,Blue Orbit Labs,Health,106.27,1.99,USD,1.04,False,True,2020-11-06
+app_0311,Canvas Buddy,Blue Orbit Labs,Education,134.35,1.99,USD,4.30,False,True,2020-11-07
+app_0312,Atlas Cloud,Echo Studio,Games,21.23,9.99,USD,3.02,True,True,2020-11-08
+app_0313,Delta Guard,Crimson Turtle,Education,247.06,0.99,USD,4.01,False,False,2020-11-09
+app_0314,Flux Vault,Autumn Byte,Education,44.84,0.00,USD,1.50,False,False,2020-11-10
+app_0315,Flux Cloud,Blue Orbit Labs,Education,226.02,0.00,USD,2.70,False,False,2020-11-11
+app_0316,Beacon Guard,Delta Logic,Health,323.19,4.99,USD,1.77,True,True,2020-11-12
+app_0317,Atlas Buddy,Blue Orbit Labs,Health,197.14,0.99,USD,1.45,True,False,2020-11-13
+app_0318,Delta Planner,Autumn Byte,Games,29.97,1.99,USD,4.88,True,True,2020-11-14
+app_0319,Beacon Cloud,Delta Logic,Entertainment,327.61,9.99,USD,1.54,True,False,2020-11-15
+app_0320,Flux Vault,Autumn Byte,Education,116.43,9.99,USD,3.78,True,False,2020-11-16
+app_0321,Journey Vault,Crimson Turtle,Productivity,137.90,0.99,USD,3.27,False,False,2020-11-17
+app_0322,Flux Flow,Delta Logic,Productivity,117.91,2.99,USD,1.51,False,True,2020-11-18
+app_0323,Canvas Quest,Echo Studio,Productivity,21.76,0.00,USD,4.59,False,True,2020-11-19
+app_0324,Beacon Runner,Autumn Byte,Education,67.33,9.99,USD,4.76,True,True,2020-11-20
+app_0325,Flux Guard,Crimson Turtle,Entertainment,138.15,4.99,USD,3.59,True,True,2020-11-21
+app_0326,Canvas Buddy,Crimson Turtle,Education,153.46,0.99,USD,1.27,True,False,2020-11-22
+app_0327,Insight Cloud,Delta Logic,Entertainment,230.18,1.99,USD,2.33,False,True,2020-11-23
+app_0328,Insight Runner,Delta Logic,Entertainment,102.50,1.99,USD,4.26,True,True,2020-11-24
+app_0329,Beacon Pulse,Blue Orbit Labs,Health,95.10,9.99,USD,3.70,True,False,2020-11-25
+app_0330,Beacon Cloud,Crimson Turtle,Entertainment,79.20,2.99,USD,1.82,False,True,2020-11-26
+app_0331,Harbor Runner,Blue Orbit Labs,Entertainment,180.27,9.99,USD,4.74,False,False,2020-11-27
+app_0332,Flux Guard,Autumn Byte,Productivity,139.43,2.99,USD,3.13,True,True,2020-11-28
+app_0333,Beacon Vault,Crimson Turtle,Productivity,129.52,4.99,USD,4.50,True,False,2020-11-29
+app_0334,Eclipse Cloud,Autumn Byte,Productivity,272.18,9.99,USD,1.35,True,False,2020-11-30
+app_0335,Beacon Flow,Crimson Turtle,Health,7.60,0.99,USD,2.60,True,True,2020-12-01
+app_0336,Galaxy Studio,Delta Logic,Education,70.66,0.99,USD,4.25,True,False,2020-12-02
+app_0337,Eclipse Planner,Blue Orbit Labs,Games,158.40,1.99,USD,3.48,False,True,2020-12-03
+app_0338,Delta Flow,Crimson Turtle,Health,20.16,9.99,USD,1.10,False,False,2020-12-04
+app_0339,Journey Studio,Echo Studio,Entertainment,51.31,9.99,USD,1.77,False,True,2020-12-05
+app_0340,Harbor Planner,Delta Logic,Health,72.95,2.99,USD,1.46,True,False,2020-12-06
+app_0341,Harbor Runner,Autumn Byte,Education,329.32,9.99,USD,4.33,False,False,2020-12-07
+app_0342,Atlas Studio,Crimson Turtle,Health,262.95,9.99,USD,2.55,True,True,2020-12-08
+app_0343,Insight Cloud,Crimson Turtle,Games,33.94,4.99,USD,4.19,True,False,2020-12-09
+app_0344,Flux Runner,Echo Studio,Productivity,60.12,4.99,USD,1.28,True,False,2020-12-10
+app_0345,Canvas Studio,Autumn Byte,Health,83.04,0.00,USD,1.23,False,False,2020-12-11
+app_0346,Insight Studio,Delta Logic,Health,298.83,9.99,USD,1.64,False,True,2020-12-12
+app_0347,Beacon Runner,Delta Logic,Education,54.95,0.99,USD,4.00,False,False,2020-12-13
+app_0348,Galaxy Buddy,Blue Orbit Labs,Productivity,162.13,9.99,USD,4.82,True,False,2020-12-14
+app_0349,Eclipse Runner,Delta Logic,Productivity,295.97,0.00,USD,1.97,True,False,2020-12-15
+app_0350,Flux Cloud,Autumn Byte,Health,160.65,0.00,USD,4.31,True,True,2020-12-16
+app_0351,Eclipse Cloud,Autumn Byte,Entertainment,253.25,0.99,USD,2.65,False,False,2020-12-17
+app_0352,Galaxy Runner,Autumn Byte,Entertainment,58.94,9.99,USD,4.89,True,True,2020-12-18
+app_0353,Galaxy Buddy,Blue Orbit Labs,Productivity,259.53,4.99,USD,3.58,False,False,2020-12-19
+app_0354,Atlas Studio,Delta Logic,Education,169.21,1.99,USD,2.82,False,False,2020-12-20
+app_0355,Journey Vault,Blue Orbit Labs,Education,119.12,0.99,USD,1.96,True,False,2020-12-21
+app_0356,Flux Guard,Blue Orbit Labs,Productivity,21.45,2.99,USD,1.27,False,False,2020-12-22
+app_0357,Delta Cloud,Blue Orbit Labs,Health,121.13,4.99,USD,4.67,True,True,2020-12-23
+app_0358,Canvas Pulse,Autumn Byte,Games,291.43,9.99,USD,1.15,False,False,2020-12-24
+app_0359,Eclipse Guard,Crimson Turtle,Games,211.59,9.99,USD,1.86,True,False,2020-12-25
+app_0360,Galaxy Cloud,Delta Logic,Health,216.03,9.99,USD,1.87,True,True,2020-12-26
+app_0361,Canvas Studio,Blue Orbit Labs,Health,311.96,9.99,USD,3.37,True,True,2020-12-27
+app_0362,Delta Studio,Echo Studio,Health,258.53,4.99,USD,3.54,False,True,2020-12-28
+app_0363,Flux Flow,Delta Logic,Health,118.88,9.99,USD,3.17,True,True,2020-12-29
+app_0364,Beacon Pulse,Echo Studio,Productivity,58.71,9.99,USD,1.84,False,False,2020-12-30
+app_0365,Eclipse Pulse,Delta Logic,Education,113.78,2.99,USD,1.82,False,True,2020-12-31
+app_0366,Journey Studio,Blue Orbit Labs,Productivity,294.64,0.00,USD,4.41,False,True,2021-01-01
+app_0367,Insight Flow,Autumn Byte,Games,105.34,4.99,USD,4.79,False,True,2021-01-02
+app_0368,Harbor Buddy,Delta Logic,Education,240.12,4.99,USD,2.02,False,True,2021-01-03
+app_0369,Canvas Studio,Autumn Byte,Games,164.02,0.00,USD,1.80,False,False,2021-01-04
+app_0370,Delta Planner,Autumn Byte,Games,101.36,2.99,USD,2.00,False,False,2021-01-05
+app_0371,Beacon Planner,Delta Logic,Games,9.57,9.99,USD,3.01,False,False,2021-01-06
+app_0372,Canvas Buddy,Blue Orbit Labs,Health,137.60,0.00,USD,4.49,False,False,2021-01-07
+app_0373,Galaxy Buddy,Autumn Byte,Productivity,153.38,1.99,USD,3.61,False,True,2021-01-08
+app_0374,Atlas Flow,Autumn Byte,Education,88.20,4.99,USD,2.89,False,False,2021-01-09
+app_0375,Journey Pulse,Echo Studio,Health,162.23,0.00,USD,1.40,True,True,2021-01-10
+app_0376,Insight Flow,Crimson Turtle,Entertainment,304.59,4.99,USD,4.51,True,False,2021-01-11
+app_0377,Canvas Planner,Crimson Turtle,Education,266.36,0.99,USD,3.34,False,True,2021-01-12
+app_0378,Insight Runner,Autumn Byte,Entertainment,62.98,0.99,USD,1.74,True,True,2021-01-13
+app_0379,Delta Quest,Autumn Byte,Productivity,33.63,9.99,USD,4.73,False,False,2021-01-14
+app_0380,Galaxy Cloud,Echo Studio,Productivity,322.08,0.99,USD,4.54,False,False,2021-01-15
+app_0381,Harbor Guard,Echo Studio,Health,286.43,2.99,USD,3.05,False,False,2021-01-16
+app_0382,Beacon Runner,Delta Logic,Productivity,302.73,4.99,USD,2.66,True,False,2021-01-17
+app_0383,Flux Planner,Autumn Byte,Productivity,82.74,4.99,USD,4.85,False,True,2021-01-18
+app_0384,Journey Vault,Crimson Turtle,Games,282.97,1.99,USD,4.42,False,True,2021-01-19
+app_0385,Atlas Planner,Delta Logic,Health,48.25,1.99,USD,1.75,True,True,2021-01-20
+app_0386,Galaxy Buddy,Delta Logic,Games,232.74,1.99,USD,3.26,False,True,2021-01-21
+app_0387,Flux Quest,Delta Logic,Health,284.04,0.00,USD,1.64,False,False,2021-01-22
+app_0388,Journey Quest,Delta Logic,Entertainment,187.35,0.00,USD,4.53,False,False,2021-01-23
+app_0389,Insight Vault,Echo Studio,Entertainment,46.59,9.99,USD,2.68,True,False,2021-01-24
+app_0390,Galaxy Buddy,Crimson Turtle,Entertainment,66.67,0.00,USD,2.54,False,True,2021-01-25
+app_0391,Canvas Buddy,Blue Orbit Labs,Education,179.32,9.99,USD,2.89,True,False,2021-01-26
+app_0392,Flux Buddy,Delta Logic,Games,222.33,0.00,USD,4.70,False,False,2021-01-27
+app_0393,Insight Planner,Blue Orbit Labs,Health,93.19,2.99,USD,3.25,True,True,2021-01-28
+app_0394,Flux Buddy,Echo Studio,Entertainment,70.72,0.99,USD,1.14,True,False,2021-01-29
+app_0395,Galaxy Studio,Autumn Byte,Health,180.50,4.99,USD,4.65,True,False,2021-01-30
+app_0396,Delta Buddy,Autumn Byte,Games,81.83,1.99,USD,1.64,True,True,2021-01-31
+app_0397,Insight Quest,Crimson Turtle,Entertainment,17.58,0.00,USD,1.61,False,False,2021-02-01
+app_0398,Atlas Runner,Blue Orbit Labs,Entertainment,154.92,1.99,USD,4.47,False,False,2021-02-02
+app_0399,Canvas Guard,Echo Studio,Education,159.30,2.99,USD,2.02,True,True,2021-02-03
+app_0400,Flux Buddy,Blue Orbit Labs,Entertainment,203.43,0.99,USD,2.97,True,False,2021-02-04
+app_0401,Galaxy Planner,Autumn Byte,Games,274.57,2.99,USD,3.88,False,False,2021-02-05
+app_0402,Journey Studio,Delta Logic,Education,139.47,4.99,USD,1.45,True,True,2021-02-06
+app_0403,Insight Cloud,Echo Studio,Education,132.80,0.00,USD,1.66,True,False,2021-02-07
+app_0404,Eclipse Quest,Autumn Byte,Games,327.16,4.99,USD,3.62,True,False,2021-02-08
+app_0405,Delta Vault,Autumn Byte,Education,324.82,0.00,USD,3.49,False,False,2021-02-09
+app_0406,Canvas Flow,Delta Logic,Entertainment,39.14,2.99,USD,1.44,True,True,2021-02-10
+app_0407,Galaxy Cloud,Echo Studio,Entertainment,95.90,4.99,USD,3.52,True,True,2021-02-11
+app_0408,Delta Buddy,Blue Orbit Labs,Entertainment,206.93,0.99,USD,4.20,True,False,2021-02-12
+app_0409,Canvas Pulse,Blue Orbit Labs,Productivity,111.04,0.99,USD,3.56,False,True,2021-02-13
+app_0410,Canvas Studio,Delta Logic,Entertainment,129.72,0.99,USD,2.06,False,True,2021-02-14
+app_0411,Journey Planner,Delta Logic,Productivity,33.82,1.99,USD,3.31,False,False,2021-02-15
+app_0412,Insight Quest,Echo Studio,Productivity,38.57,1.99,USD,4.60,False,False,2021-02-16
+app_0413,Atlas Runner,Delta Logic,Health,344.06,4.99,USD,4.25,False,True,2021-02-17
+app_0414,Delta Studio,Delta Logic,Productivity,78.03,0.99,USD,4.56,True,True,2021-02-18
+app_0415,Canvas Studio,Echo Studio,Productivity,330.21,2.99,USD,3.35,False,True,2021-02-19
+app_0416,Eclipse Cloud,Autumn Byte,Education,295.59,4.99,USD,4.36,False,True,2021-02-20
+app_0417,Atlas Studio,Crimson Turtle,Games,118.16,0.99,USD,3.40,False,False,2021-02-21
+app_0418,Beacon Pulse,Crimson Turtle,Entertainment,265.67,0.00,USD,1.20,False,False,2021-02-22
+app_0419,Galaxy Pulse,Echo Studio,Games,103.99,4.99,USD,1.66,True,False,2021-02-23
+app_0420,Insight Flow,Blue Orbit Labs,Games,59.51,1.99,USD,1.58,False,True,2021-02-24
+app_0421,Journey Quest,Crimson Turtle,Productivity,96.26,4.99,USD,2.55,False,True,2021-02-25
+app_0422,Harbor Flow,Autumn Byte,Entertainment,21.31,4.99,USD,3.35,False,False,2021-02-26
+app_0423,Journey Flow,Autumn Byte,Education,166.25,0.99,USD,3.99,True,False,2021-02-27
+app_0424,Canvas Quest,Delta Logic,Education,73.04,0.00,USD,1.88,False,True,2021-02-28
+app_0425,Eclipse Buddy,Delta Logic,Education,287.16,0.00,USD,3.61,False,False,2021-03-01
+app_0426,Harbor Quest,Crimson Turtle,Games,343.21,1.99,USD,2.14,False,False,2021-03-02
+app_0427,Atlas Buddy,Autumn Byte,Health,96.71,0.00,USD,3.91,True,False,2021-03-03
+app_0428,Delta Flow,Crimson Turtle,Entertainment,32.05,4.99,USD,1.09,False,True,2021-03-04
+app_0429,Canvas Vault,Autumn Byte,Health,101.99,1.99,USD,4.75,False,False,2021-03-05
+app_0430,Atlas Guard,Blue Orbit Labs,Productivity,64.46,0.00,USD,4.05,False,True,2021-03-06
+app_0431,Delta Vault,Crimson Turtle,Entertainment,80.41,2.99,USD,4.07,False,True,2021-03-07
+app_0432,Atlas Buddy,Crimson Turtle,Productivity,274.28,4.99,USD,4.22,False,True,2021-03-08
+app_0433,Atlas Studio,Crimson Turtle,Games,69.56,4.99,USD,4.57,True,False,2021-03-09
+app_0434,Flux Studio,Blue Orbit Labs,Education,75.38,9.99,USD,2.94,False,False,2021-03-10
+app_0435,Insight Quest,Delta Logic,Education,105.68,1.99,USD,1.51,False,True,2021-03-11
+app_0436,Canvas Studio,Crimson Turtle,Games,317.42,4.99,USD,2.65,False,True,2021-03-12
+app_0437,Galaxy Cloud,Echo Studio,Health,93.29,1.99,USD,1.28,False,False,2021-03-13
+app_0438,Journey Guard,Delta Logic,Productivity,92.25,1.99,USD,1.33,True,False,2021-03-14
+app_0439,Flux Cloud,Echo Studio,Productivity,183.94,4.99,USD,1.68,False,True,2021-03-15
+app_0440,Flux Quest,Blue Orbit Labs,Education,28.76,0.00,USD,3.04,False,True,2021-03-16
+app_0441,Insight Runner,Delta Logic,Games,91.33,4.99,USD,2.40,True,True,2021-03-17
+app_0442,Flux Cloud,Blue Orbit Labs,Entertainment,73.47,2.99,USD,4.38,True,False,2021-03-18
+app_0443,Beacon Quest,Crimson Turtle,Health,282.14,0.00,USD,1.19,False,True,2021-03-19
+app_0444,Canvas Quest,Blue Orbit Labs,Productivity,235.09,1.99,USD,3.61,False,True,2021-03-20
+app_0445,Journey Runner,Crimson Turtle,Entertainment,344.72,1.99,USD,4.18,True,True,2021-03-21
+app_0446,Journey Buddy,Blue Orbit Labs,Games,189.10,0.00,USD,4.25,True,True,2021-03-22
+app_0447,Beacon Planner,Echo Studio,Games,70.46,0.00,USD,4.16,True,True,2021-03-23
+app_0448,Atlas Planner,Echo Studio,Games,19.64,4.99,USD,3.16,True,False,2021-03-24
+app_0449,Galaxy Vault,Autumn Byte,Games,36.83,2.99,USD,2.16,False,True,2021-03-25
+app_0450,Canvas Flow,Echo Studio,Productivity,263.16,4.99,USD,4.76,True,False,2021-03-26
+app_0451,Eclipse Quest,Echo Studio,Entertainment,349.52,1.99,USD,4.63,False,False,2021-03-27
+app_0452,Atlas Planner,Delta Logic,Productivity,271.38,2.99,USD,2.17,True,False,2021-03-28
+app_0453,Eclipse Flow,Crimson Turtle,Games,273.14,2.99,USD,1.83,False,True,2021-03-29
+app_0454,Galaxy Studio,Autumn Byte,Education,288.92,1.99,USD,1.60,True,True,2021-03-30
+app_0455,Delta Vault,Delta Logic,Games,232.11,4.99,USD,1.17,False,True,2021-03-31
+app_0456,Eclipse Quest,Crimson Turtle,Games,280.17,9.99,USD,4.14,True,False,2021-04-01
+app_0457,Insight Flow,Autumn Byte,Education,221.69,1.99,USD,2.69,False,False,2021-04-02
+app_0458,Beacon Flow,Echo Studio,Health,260.38,1.99,USD,1.28,False,True,2021-04-03
+app_0459,Delta Buddy,Crimson Turtle,Health,162.30,9.99,USD,1.74,False,True,2021-04-04
+app_0460,Beacon Guard,Delta Logic,Games,93.83,2.99,USD,1.63,False,True,2021-04-05
+app_0461,Delta Planner,Delta Logic,Health,142.97,9.99,USD,2.14,False,True,2021-04-06
+app_0462,Canvas Cloud,Autumn Byte,Games,69.34,4.99,USD,3.37,False,True,2021-04-07
+app_0463,Eclipse Vault,Autumn Byte,Games,96.67,2.99,USD,3.50,True,False,2021-04-08
+app_0464,Atlas Planner,Crimson Turtle,Productivity,281.86,1.99,USD,4.38,True,True,2021-04-09
+app_0465,Harbor Vault,Blue Orbit Labs,Entertainment,255.32,4.99,USD,1.42,False,False,2021-04-10
+app_0466,Eclipse Planner,Crimson Turtle,Health,98.97,9.99,USD,2.00,False,True,2021-04-11
+app_0467,Canvas Studio,Blue Orbit Labs,Productivity,184.13,0.99,USD,1.21,True,False,2021-04-12
+app_0468,Beacon Planner,Crimson Turtle,Games,298.77,1.99,USD,3.86,True,False,2021-04-13
+app_0469,Flux Pulse,Blue Orbit Labs,Entertainment,226.93,0.00,USD,4.24,True,False,2021-04-14
+app_0470,Delta Buddy,Delta Logic,Health,281.65,2.99,USD,3.97,True,False,2021-04-15
+app_0471,Delta Studio,Delta Logic,Health,28.22,0.99,USD,4.74,False,False,2021-04-16
+app_0472,Beacon Quest,Echo Studio,Health,63.21,1.99,USD,2.31,True,True,2021-04-17
+app_0473,Flux Studio,Delta Logic,Productivity,93.13,0.99,USD,4.18,False,False,2021-04-18
+app_0474,Delta Planner,Crimson Turtle,Entertainment,42.49,2.99,USD,1.04,False,False,2021-04-19
+app_0475,Atlas Cloud,Crimson Turtle,Health,152.20,9.99,USD,3.87,False,False,2021-04-20
+app_0476,Harbor Flow,Echo Studio,Entertainment,251.13,4.99,USD,1.43,False,False,2021-04-21
+app_0477,Harbor Flow,Blue Orbit Labs,Health,245.10,2.99,USD,2.19,True,False,2021-04-22
+app_0478,Delta Cloud,Blue Orbit Labs,Productivity,278.16,9.99,USD,4.22,True,False,2021-04-23
+app_0479,Flux Planner,Delta Logic,Health,85.02,0.00,USD,1.62,False,False,2021-04-24
+app_0480,Canvas Flow,Delta Logic,Productivity,348.68,0.00,USD,1.17,True,True,2021-04-25
+app_0481,Atlas Runner,Echo Studio,Games,25.03,1.99,USD,3.10,True,True,2021-04-26
+app_0482,Beacon Flow,Autumn Byte,Health,207.23,9.99,USD,1.00,False,False,2021-04-27
+app_0483,Harbor Studio,Autumn Byte,Health,227.19,0.00,USD,2.65,True,True,2021-04-28
+app_0484,Flux Flow,Blue Orbit Labs,Productivity,216.00,9.99,USD,3.10,False,True,2021-04-29
+app_0485,Eclipse Flow,Crimson Turtle,Education,139.22,0.00,USD,3.37,True,True,2021-04-30
+app_0486,Insight Cloud,Crimson Turtle,Entertainment,270.07,0.00,USD,2.86,True,True,2021-05-01
+app_0487,Journey Studio,Autumn Byte,Games,45.70,4.99,USD,3.46,True,False,2021-05-02
+app_0488,Delta Guard,Delta Logic,Games,185.60,0.00,USD,1.39,True,False,2021-05-03
+app_0489,Canvas Quest,Crimson Turtle,Games,211.67,4.99,USD,2.51,True,False,2021-05-04
+app_0490,Atlas Flow,Autumn Byte,Productivity,325.11,1.99,USD,2.35,True,True,2021-05-05
+app_0491,Delta Planner,Delta Logic,Games,278.73,2.99,USD,3.98,False,True,2021-05-06
+app_0492,Atlas Pulse,Autumn Byte,Productivity,236.68,1.99,USD,2.65,True,True,2021-05-07
+app_0493,Canvas Flow,Autumn Byte,Health,283.54,0.00,USD,3.37,False,True,2021-05-08
+app_0494,Galaxy Quest,Crimson Turtle,Entertainment,163.00,0.00,USD,1.04,False,True,2021-05-09
+app_0495,Insight Flow,Delta Logic,Games,318.54,9.99,USD,1.99,False,True,2021-05-10
+app_0496,Canvas Flow,Crimson Turtle,Entertainment,102.34,0.00,USD,3.88,True,False,2021-05-11
+app_0497,Galaxy Quest,Autumn Byte,Productivity,165.40,1.99,USD,2.69,False,True,2021-05-12
+app_0498,Journey Pulse,Echo Studio,Productivity,85.51,0.99,USD,4.91,False,False,2021-05-13
+app_0499,Galaxy Vault,Echo Studio,Education,155.44,0.99,USD,3.74,True,False,2021-05-14
+app_0500,Galaxy Buddy,Crimson Turtle,Games,143.97,2.99,USD,1.63,True,True,2021-05-15
+app_0501,Galaxy Flow,Echo Studio,Education,317.97,2.99,USD,2.49,False,False,2021-05-16
+app_0502,Galaxy Studio,Delta Logic,Productivity,164.82,9.99,USD,3.80,True,True,2021-05-17
+app_0503,Harbor Cloud,Crimson Turtle,Productivity,203.71,0.00,USD,4.55,False,True,2021-05-18
+app_0504,Galaxy Quest,Blue Orbit Labs,Health,81.18,9.99,USD,1.69,False,False,2021-05-19
+app_0505,Delta Pulse,Crimson Turtle,Health,158.00,1.99,USD,2.15,True,False,2021-05-20
+app_0506,Atlas Vault,Blue Orbit Labs,Education,331.00,1.99,USD,4.57,True,False,2021-05-21
+app_0507,Insight Pulse,Crimson Turtle,Games,229.15,0.99,USD,4.57,False,False,2021-05-22
+app_0508,Journey Buddy,Crimson Turtle,Games,97.72,2.99,USD,3.28,True,True,2021-05-23
+app_0509,Delta Quest,Autumn Byte,Health,259.22,9.99,USD,4.14,True,True,2021-05-24
+app_0510,Flux Flow,Blue Orbit Labs,Productivity,259.56,9.99,USD,4.52,True,True,2021-05-25
+app_0511,Canvas Cloud,Delta Logic,Health,98.75,2.99,USD,2.04,True,True,2021-05-26
+app_0512,Delta Studio,Autumn Byte,Education,283.13,0.00,USD,1.33,False,True,2021-05-27
+app_0513,Canvas Pulse,Crimson Turtle,Entertainment,262.67,9.99,USD,4.81,True,False,2021-05-28
+app_0514,Delta Runner,Crimson Turtle,Health,211.85,4.99,USD,2.38,False,False,2021-05-29
+app_0515,Beacon Flow,Echo Studio,Games,216.48,1.99,USD,4.99,False,False,2021-05-30
+app_0516,Harbor Flow,Blue Orbit Labs,Education,279.99,0.00,USD,2.42,True,True,2021-05-31
+app_0517,Flux Pulse,Delta Logic,Entertainment,35.69,2.99,USD,1.73,True,True,2021-06-01
+app_0518,Beacon Quest,Autumn Byte,Productivity,263.89,2.99,USD,1.94,False,True,2021-06-02
+app_0519,Galaxy Flow,Crimson Turtle,Productivity,275.45,2.99,USD,4.59,True,True,2021-06-03
+app_0520,Atlas Buddy,Echo Studio,Games,199.54,0.00,USD,3.31,False,True,2021-06-04
+app_0521,Flux Guard,Crimson Turtle,Entertainment,116.03,1.99,USD,1.57,True,False,2021-06-05
+app_0522,Delta Quest,Autumn Byte,Health,65.11,0.00,USD,4.14,True,True,2021-06-06
+app_0523,Atlas Cloud,Crimson Turtle,Games,177.27,1.99,USD,3.35,True,False,2021-06-07
+app_0524,Insight Vault,Crimson Turtle,Productivity,272.29,2.99,USD,3.36,False,True,2021-06-08
+app_0525,Galaxy Quest,Autumn Byte,Productivity,124.23,1.99,USD,3.33,True,True,2021-06-09
+app_0526,Harbor Buddy,Blue Orbit Labs,Games,336.28,0.00,USD,1.70,False,True,2021-06-10
+app_0527,Flux Pulse,Blue Orbit Labs,Health,249.86,1.99,USD,1.69,False,True,2021-06-11
+app_0528,Canvas Flow,Echo Studio,Entertainment,271.50,2.99,USD,1.64,False,True,2021-06-12
+app_0529,Delta Vault,Blue Orbit Labs,Games,182.23,0.00,USD,1.27,True,False,2021-06-13
+app_0530,Delta Buddy,Blue Orbit Labs,Productivity,127.71,0.00,USD,2.00,True,True,2021-06-14
+app_0531,Beacon Buddy,Delta Logic,Education,189.13,2.99,USD,1.85,False,False,2021-06-15
+app_0532,Journey Pulse,Autumn Byte,Education,147.50,0.99,USD,2.44,False,False,2021-06-16
+app_0533,Canvas Cloud,Echo Studio,Entertainment,260.74,9.99,USD,4.79,True,True,2021-06-17
+app_0534,Harbor Flow,Crimson Turtle,Education,150.39,1.99,USD,4.62,True,True,2021-06-18
+app_0535,Beacon Studio,Autumn Byte,Education,254.76,0.99,USD,2.28,False,True,2021-06-19
+app_0536,Flux Flow,Crimson Turtle,Entertainment,45.64,2.99,USD,2.66,True,False,2021-06-20
+app_0537,Atlas Buddy,Blue Orbit Labs,Games,55.89,1.99,USD,3.99,False,True,2021-06-21
+app_0538,Galaxy Buddy,Blue Orbit Labs,Games,69.34,0.00,USD,3.02,False,False,2021-06-22
+app_0539,Galaxy Quest,Autumn Byte,Entertainment,341.62,0.99,USD,2.60,False,False,2021-06-23
+app_0540,Journey Vault,Echo Studio,Entertainment,54.78,0.00,USD,2.65,False,False,2021-06-24
+app_0541,Journey Guard,Crimson Turtle,Productivity,325.28,2.99,USD,4.46,False,False,2021-06-25
+app_0542,Insight Cloud,Echo Studio,Health,258.21,4.99,USD,4.62,False,False,2021-06-26
+app_0543,Harbor Pulse,Autumn Byte,Education,245.30,0.99,USD,2.96,True,True,2021-06-27
+app_0544,Eclipse Guard,Crimson Turtle,Productivity,175.36,0.99,USD,3.39,False,False,2021-06-28
+app_0545,Galaxy Vault,Autumn Byte,Education,205.21,4.99,USD,1.77,True,False,2021-06-29
+app_0546,Atlas Studio,Delta Logic,Entertainment,131.19,9.99,USD,2.02,False,False,2021-06-30
+app_0547,Galaxy Cloud,Crimson Turtle,Health,313.98,9.99,USD,1.04,False,True,2021-07-01
+app_0548,Flux Studio,Echo Studio,Productivity,182.05,0.99,USD,4.79,True,True,2021-07-02
+app_0549,Insight Flow,Echo Studio,Games,318.51,4.99,USD,3.06,True,False,2021-07-03
+app_0550,Journey Studio,Delta Logic,Health,14.33,2.99,USD,3.68,False,False,2021-07-04
+app_0551,Galaxy Studio,Blue Orbit Labs,Health,167.69,0.00,USD,1.02,False,False,2021-07-05
+app_0552,Atlas Vault,Delta Logic,Games,70.73,4.99,USD,1.91,True,True,2021-07-06
+app_0553,Galaxy Vault,Autumn Byte,Entertainment,102.42,9.99,USD,3.56,True,True,2021-07-07
+app_0554,Harbor Planner,Blue Orbit Labs,Education,345.89,0.99,USD,4.56,False,False,2021-07-08
+app_0555,Eclipse Cloud,Echo Studio,Games,23.85,1.99,USD,2.44,True,True,2021-07-09
+app_0556,Insight Studio,Autumn Byte,Games,304.39,9.99,USD,2.25,True,True,2021-07-10
+app_0557,Flux Planner,Blue Orbit Labs,Education,52.23,4.99,USD,4.73,True,True,2021-07-11
+app_0558,Galaxy Studio,Delta Logic,Health,281.91,1.99,USD,3.15,False,False,2021-07-12
+app_0559,Atlas Planner,Echo Studio,Productivity,324.18,2.99,USD,4.63,False,False,2021-07-13
+app_0560,Beacon Runner,Delta Logic,Productivity,226.76,2.99,USD,3.80,True,True,2021-07-14
+app_0561,Harbor Buddy,Autumn Byte,Entertainment,206.11,0.00,USD,4.27,False,False,2021-07-15
+app_0562,Flux Pulse,Crimson Turtle,Productivity,140.36,9.99,USD,1.99,True,False,2021-07-16
+app_0563,Harbor Quest,Autumn Byte,Education,54.17,2.99,USD,3.32,True,False,2021-07-17
+app_0564,Atlas Planner,Crimson Turtle,Productivity,55.08,0.99,USD,2.96,True,True,2021-07-18
+app_0565,Harbor Flow,Autumn Byte,Education,77.51,4.99,USD,4.33,True,True,2021-07-19
+app_0566,Canvas Quest,Echo Studio,Health,234.10,1.99,USD,3.62,True,True,2021-07-20
+app_0567,Flux Vault,Crimson Turtle,Health,215.08,0.00,USD,4.87,True,True,2021-07-21
+app_0568,Canvas Studio,Crimson Turtle,Games,27.90,0.00,USD,2.10,True,False,2021-07-22
+app_0569,Beacon Planner,Crimson Turtle,Health,219.69,9.99,USD,1.19,False,True,2021-07-23
+app_0570,Delta Quest,Crimson Turtle,Health,332.20,0.00,USD,3.19,False,False,2021-07-24
+app_0571,Beacon Planner,Autumn Byte,Health,256.96,4.99,USD,3.70,False,False,2021-07-25
+app_0572,Insight Pulse,Crimson Turtle,Productivity,131.23,0.99,USD,1.93,True,False,2021-07-26
+app_0573,Insight Planner,Autumn Byte,Productivity,260.80,2.99,USD,3.99,False,False,2021-07-27
+app_0574,Journey Quest,Crimson Turtle,Health,119.84,2.99,USD,1.98,False,False,2021-07-28
+app_0575,Galaxy Flow,Autumn Byte,Games,331.33,0.00,USD,1.99,True,False,2021-07-29
+app_0576,Flux Buddy,Autumn Byte,Games,282.07,9.99,USD,4.69,True,True,2021-07-30
+app_0577,Journey Runner,Crimson Turtle,Games,318.46,2.99,USD,3.49,True,False,2021-07-31
+app_0578,Eclipse Flow,Blue Orbit Labs,Games,181.36,0.99,USD,2.32,False,True,2021-08-01
+app_0579,Delta Buddy,Blue Orbit Labs,Productivity,158.84,9.99,USD,3.80,True,False,2021-08-02
+app_0580,Delta Buddy,Crimson Turtle,Games,245.68,0.00,USD,2.84,False,False,2021-08-03
+app_0581,Atlas Runner,Crimson Turtle,Games,111.57,2.99,USD,3.94,False,False,2021-08-04
+app_0582,Canvas Quest,Crimson Turtle,Education,228.23,9.99,USD,1.54,True,False,2021-08-05
+app_0583,Galaxy Guard,Blue Orbit Labs,Entertainment,179.65,1.99,USD,3.84,False,False,2021-08-06
+app_0584,Insight Planner,Crimson Turtle,Entertainment,237.65,1.99,USD,1.13,False,False,2021-08-07
+app_0585,Journey Cloud,Autumn Byte,Productivity,162.35,4.99,USD,4.78,False,False,2021-08-08
+app_0586,Atlas Runner,Echo Studio,Entertainment,323.18,0.99,USD,1.63,False,False,2021-08-09
+app_0587,Galaxy Guard,Autumn Byte,Health,157.53,9.99,USD,4.88,False,False,2021-08-10
+app_0588,Canvas Cloud,Delta Logic,Productivity,227.75,2.99,USD,3.07,False,True,2021-08-11
+app_0589,Canvas Flow,Echo Studio,Health,347.16,9.99,USD,1.53,True,False,2021-08-12
+app_0590,Delta Quest,Delta Logic,Entertainment,318.50,9.99,USD,1.71,True,False,2021-08-13
+app_0591,Eclipse Quest,Autumn Byte,Games,337.46,0.00,USD,1.46,False,True,2021-08-14
+app_0592,Beacon Buddy,Echo Studio,Health,67.52,0.99,USD,3.30,False,False,2021-08-15
+app_0593,Atlas Studio,Autumn Byte,Productivity,145.45,0.99,USD,4.72,True,True,2021-08-16
+app_0594,Galaxy Quest,Echo Studio,Education,164.26,1.99,USD,4.40,False,False,2021-08-17
+app_0595,Harbor Cloud,Autumn Byte,Productivity,126.67,0.99,USD,1.29,True,False,2021-08-18
+app_0596,Canvas Buddy,Delta Logic,Productivity,97.24,0.99,USD,4.62,True,True,2021-08-19
+app_0597,Insight Pulse,Autumn Byte,Productivity,336.90,4.99,USD,2.08,False,False,2021-08-20
+app_0598,Journey Flow,Blue Orbit Labs,Health,302.59,0.99,USD,4.72,True,False,2021-08-21
+app_0599,Eclipse Quest,Echo Studio,Education,349.61,0.99,USD,3.74,False,True,2021-08-22
+app_0600,Delta Cloud,Autumn Byte,Productivity,229.74,0.00,USD,2.64,False,True,2021-08-23
+app_0601,Harbor Pulse,Delta Logic,Games,314.39,1.99,USD,2.60,True,False,2021-08-24
+app_0602,Galaxy Vault,Crimson Turtle,Health,7.55,4.99,USD,1.38,False,False,2021-08-25
+app_0603,Galaxy Runner,Echo Studio,Productivity,62.54,2.99,USD,2.96,False,False,2021-08-26
+app_0604,Delta Pulse,Blue Orbit Labs,Games,73.95,0.99,USD,1.31,True,False,2021-08-27
+app_0605,Atlas Flow,Echo Studio,Productivity,44.12,4.99,USD,3.11,True,True,2021-08-28
+app_0606,Delta Cloud,Crimson Turtle,Health,347.71,1.99,USD,2.83,False,False,2021-08-29
+app_0607,Journey Pulse,Delta Logic,Health,232.06,9.99,USD,2.62,True,False,2021-08-30
+app_0608,Harbor Cloud,Blue Orbit Labs,Entertainment,229.29,0.99,USD,3.79,False,False,2021-08-31
+app_0609,Harbor Runner,Echo Studio,Entertainment,253.37,2.99,USD,1.31,False,False,2021-09-01
+app_0610,Galaxy Cloud,Echo Studio,Productivity,134.66,2.99,USD,2.88,False,False,2021-09-02
+app_0611,Delta Pulse,Echo Studio,Entertainment,38.10,9.99,USD,3.26,True,False,2021-09-03
+app_0612,Eclipse Cloud,Blue Orbit Labs,Productivity,338.81,9.99,USD,4.28,True,False,2021-09-04
+app_0613,Journey Runner,Autumn Byte,Health,62.24,0.99,USD,1.63,False,False,2021-09-05
+app_0614,Insight Studio,Delta Logic,Entertainment,207.86,4.99,USD,1.41,False,False,2021-09-06
+app_0615,Eclipse Vault,Echo Studio,Health,259.18,1.99,USD,4.29,True,False,2021-09-07
+app_0616,Canvas Runner,Echo Studio,Games,177.47,0.00,USD,3.35,False,False,2021-09-08
+app_0617,Beacon Buddy,Echo Studio,Entertainment,157.50,2.99,USD,4.49,False,True,2021-09-09
+app_0618,Flux Runner,Echo Studio,Productivity,143.95,4.99,USD,3.11,True,False,2021-09-10
+app_0619,Delta Cloud,Blue Orbit Labs,Health,133.77,9.99,USD,3.26,False,False,2021-09-11
+app_0620,Atlas Quest,Delta Logic,Health,227.33,4.99,USD,1.09,False,False,2021-09-12
+app_0621,Delta Guard,Crimson Turtle,Education,271.20,9.99,USD,2.39,False,False,2021-09-13
+app_0622,Flux Vault,Echo Studio,Games,96.04,9.99,USD,4.42,True,True,2021-09-14
+app_0623,Eclipse Runner,Blue Orbit Labs,Games,276.52,0.00,USD,3.63,False,True,2021-09-15
+app_0624,Harbor Runner,Echo Studio,Games,233.57,4.99,USD,4.00,False,False,2021-09-16
+app_0625,Canvas Flow,Crimson Turtle,Games,52.19,9.99,USD,4.26,True,True,2021-09-17
+app_0626,Flux Vault,Delta Logic,Health,203.47,9.99,USD,1.62,True,True,2021-09-18
+app_0627,Galaxy Guard,Delta Logic,Games,144.04,1.99,USD,3.66,True,True,2021-09-19
+app_0628,Canvas Guard,Delta Logic,Productivity,226.87,0.99,USD,2.43,True,False,2021-09-20
+app_0629,Insight Buddy,Echo Studio,Games,334.67,0.99,USD,2.54,False,True,2021-09-21
+app_0630,Delta Vault,Crimson Turtle,Health,106.70,2.99,USD,1.88,False,True,2021-09-22
+app_0631,Canvas Planner,Crimson Turtle,Education,329.54,0.00,USD,2.43,True,True,2021-09-23
+app_0632,Delta Studio,Crimson Turtle,Games,5.58,0.00,USD,2.90,True,False,2021-09-24
+app_0633,Atlas Pulse,Blue Orbit Labs,Education,144.79,1.99,USD,2.15,False,False,2021-09-25
+app_0634,Eclipse Studio,Blue Orbit Labs,Health,213.55,2.99,USD,2.65,True,False,2021-09-26
+app_0635,Canvas Buddy,Autumn Byte,Health,326.55,9.99,USD,3.05,False,False,2021-09-27
+app_0636,Delta Cloud,Echo Studio,Productivity,214.12,2.99,USD,4.21,False,True,2021-09-28
+app_0637,Canvas Buddy,Echo Studio,Productivity,35.47,1.99,USD,4.07,False,False,2021-09-29
+app_0638,Atlas Planner,Blue Orbit Labs,Education,69.67,2.99,USD,1.89,True,True,2021-09-30
+app_0639,Insight Planner,Autumn Byte,Entertainment,201.39,0.99,USD,3.68,True,False,2021-10-01
+app_0640,Galaxy Studio,Echo Studio,Productivity,201.09,2.99,USD,4.73,True,True,2021-10-02
+app_0641,Atlas Runner,Autumn Byte,Games,239.77,1.99,USD,3.29,True,False,2021-10-03
+app_0642,Galaxy Guard,Echo Studio,Entertainment,349.03,0.00,USD,2.13,True,True,2021-10-04
+app_0643,Eclipse Buddy,Blue Orbit Labs,Games,161.80,4.99,USD,3.50,False,True,2021-10-05
+app_0644,Journey Vault,Crimson Turtle,Productivity,243.89,9.99,USD,1.80,False,True,2021-10-06
+app_0645,Delta Buddy,Autumn Byte,Games,129.00,0.99,USD,3.52,False,True,2021-10-07
+app_0646,Flux Planner,Echo Studio,Entertainment,335.65,4.99,USD,4.11,True,False,2021-10-08
+app_0647,Beacon Studio,Echo Studio,Health,80.77,4.99,USD,3.30,False,False,2021-10-09
+app_0648,Beacon Planner,Echo Studio,Education,249.43,0.99,USD,2.93,True,False,2021-10-10
+app_0649,Eclipse Flow,Echo Studio,Games,188.37,4.99,USD,1.94,True,True,2021-10-11
+app_0650,Flux Planner,Blue Orbit Labs,Productivity,331.36,2.99,USD,3.12,True,True,2021-10-12
+app_0651,Insight Cloud,Autumn Byte,Entertainment,138.59,0.99,USD,3.24,True,False,2021-10-13
+app_0652,Beacon Pulse,Echo Studio,Productivity,84.64,9.99,USD,3.54,False,True,2021-10-14
+app_0653,Canvas Quest,Delta Logic,Productivity,169.34,0.00,USD,3.11,False,False,2021-10-15
+app_0654,Galaxy Studio,Blue Orbit Labs,Productivity,247.68,9.99,USD,3.70,True,True,2021-10-16
+app_0655,Harbor Cloud,Blue Orbit Labs,Productivity,269.71,4.99,USD,1.67,True,True,2021-10-17
+app_0656,Galaxy Guard,Delta Logic,Education,100.72,0.00,USD,3.21,True,False,2021-10-18
+app_0657,Eclipse Quest,Crimson Turtle,Health,43.49,0.99,USD,3.48,False,True,2021-10-19
+app_0658,Harbor Vault,Blue Orbit Labs,Games,30.86,0.99,USD,1.93,True,True,2021-10-20
+app_0659,Journey Quest,Blue Orbit Labs,Productivity,333.76,9.99,USD,3.21,True,False,2021-10-21
+app_0660,Eclipse Cloud,Crimson Turtle,Productivity,159.71,2.99,USD,4.10,False,False,2021-10-22
+app_0661,Journey Quest,Blue Orbit Labs,Productivity,157.10,1.99,USD,2.43,False,True,2021-10-23
+app_0662,Canvas Planner,Delta Logic,Productivity,19.86,2.99,USD,1.02,False,False,2021-10-24
+app_0663,Eclipse Planner,Echo Studio,Games,320.70,2.99,USD,1.06,False,True,2021-10-25
+app_0664,Atlas Vault,Delta Logic,Productivity,178.63,1.99,USD,1.33,True,True,2021-10-26
+app_0665,Atlas Flow,Crimson Turtle,Games,141.25,4.99,USD,3.05,False,False,2021-10-27
+app_0666,Beacon Planner,Delta Logic,Education,211.15,2.99,USD,3.88,True,False,2021-10-28
+app_0667,Harbor Studio,Delta Logic,Entertainment,50.40,0.00,USD,2.53,True,True,2021-10-29
+app_0668,Canvas Quest,Autumn Byte,Productivity,148.95,0.99,USD,3.41,True,True,2021-10-30
+app_0669,Harbor Buddy,Delta Logic,Entertainment,44.96,4.99,USD,1.28,True,True,2021-10-31
+app_0670,Insight Vault,Blue Orbit Labs,Games,308.22,1.99,USD,1.42,True,True,2021-11-01
+app_0671,Harbor Quest,Blue Orbit Labs,Entertainment,135.29,0.99,USD,4.40,True,True,2021-11-02
+app_0672,Canvas Quest,Blue Orbit Labs,Entertainment,178.46,9.99,USD,3.81,False,False,2021-11-03
+app_0673,Atlas Pulse,Autumn Byte,Entertainment,17.48,2.99,USD,2.67,True,False,2021-11-04
+app_0674,Delta Guard,Blue Orbit Labs,Games,333.95,9.99,USD,1.21,False,True,2021-11-05
+app_0675,Eclipse Runner,Delta Logic,Education,61.35,0.00,USD,2.47,False,False,2021-11-06
+app_0676,Delta Cloud,Blue Orbit Labs,Productivity,235.33,2.99,USD,1.12,True,False,2021-11-07
+app_0677,Canvas Vault,Delta Logic,Education,127.61,0.99,USD,2.79,True,False,2021-11-08
+app_0678,Flux Quest,Echo Studio,Health,291.44,2.99,USD,2.20,True,True,2021-11-09
+app_0679,Eclipse Flow,Autumn Byte,Education,246.69,2.99,USD,4.11,True,True,2021-11-10
+app_0680,Eclipse Studio,Autumn Byte,Productivity,214.24,0.00,USD,2.46,True,True,2021-11-11
+app_0681,Eclipse Runner,Autumn Byte,Games,194.98,2.99,USD,3.21,False,False,2021-11-12
+app_0682,Galaxy Flow,Blue Orbit Labs,Education,262.47,1.99,USD,2.75,False,True,2021-11-13
+app_0683,Flux Runner,Crimson Turtle,Productivity,263.60,0.00,USD,2.43,True,True,2021-11-14
+app_0684,Beacon Quest,Crimson Turtle,Games,40.13,9.99,USD,1.44,False,True,2021-11-15
+app_0685,Atlas Vault,Crimson Turtle,Education,31.62,4.99,USD,4.55,True,True,2021-11-16
+app_0686,Delta Cloud,Crimson Turtle,Entertainment,348.65,4.99,USD,4.10,False,False,2021-11-17
+app_0687,Galaxy Runner,Delta Logic,Education,273.56,0.99,USD,4.78,True,False,2021-11-18
+app_0688,Beacon Buddy,Echo Studio,Health,220.58,1.99,USD,1.08,True,False,2021-11-19
+app_0689,Beacon Studio,Autumn Byte,Games,119.65,0.99,USD,3.17,True,False,2021-11-20
+app_0690,Galaxy Planner,Crimson Turtle,Health,231.24,1.99,USD,1.26,False,True,2021-11-21
+app_0691,Flux Flow,Delta Logic,Education,99.59,2.99,USD,2.28,True,False,2021-11-22
+app_0692,Atlas Planner,Delta Logic,Productivity,347.56,0.00,USD,4.09,False,False,2021-11-23
+app_0693,Flux Studio,Echo Studio,Entertainment,75.32,9.99,USD,4.74,True,False,2021-11-24
+app_0694,Flux Buddy,Echo Studio,Entertainment,281.83,0.00,USD,3.38,False,False,2021-11-25
+app_0695,Eclipse Planner,Delta Logic,Games,270.30,9.99,USD,4.46,True,True,2021-11-26
+app_0696,Eclipse Vault,Autumn Byte,Productivity,190.74,1.99,USD,4.62,True,True,2021-11-27
+app_0697,Insight Planner,Delta Logic,Entertainment,85.05,1.99,USD,1.57,True,True,2021-11-28
+app_0698,Eclipse Runner,Crimson Turtle,Entertainment,306.97,0.99,USD,1.45,False,True,2021-11-29
+app_0699,Journey Vault,Autumn Byte,Productivity,279.37,0.99,USD,4.97,False,True,2021-11-30
+app_0700,Beacon Vault,Blue Orbit Labs,Education,207.87,1.99,USD,1.55,True,True,2021-12-01
+app_0701,Galaxy Vault,Autumn Byte,Education,76.25,0.00,USD,4.97,True,True,2021-12-02
+app_0702,Flux Vault,Blue Orbit Labs,Games,119.13,1.99,USD,1.48,False,True,2021-12-03
+app_0703,Harbor Cloud,Blue Orbit Labs,Education,113.89,0.99,USD,1.33,True,True,2021-12-04
+app_0704,Delta Guard,Echo Studio,Education,308.73,1.99,USD,1.23,True,True,2021-12-05
+app_0705,Harbor Pulse,Blue Orbit Labs,Games,155.24,0.00,USD,1.10,False,True,2021-12-06
+app_0706,Galaxy Quest,Delta Logic,Education,250.22,9.99,USD,2.18,False,True,2021-12-07
+app_0707,Atlas Runner,Echo Studio,Entertainment,172.86,0.00,USD,1.25,True,False,2021-12-08
+app_0708,Delta Pulse,Crimson Turtle,Productivity,197.95,4.99,USD,1.83,True,True,2021-12-09
+app_0709,Atlas Pulse,Crimson Turtle,Education,273.87,4.99,USD,4.62,False,False,2021-12-10
+app_0710,Journey Planner,Autumn Byte,Education,310.87,9.99,USD,4.99,False,True,2021-12-11
+app_0711,Harbor Pulse,Autumn Byte,Health,287.57,1.99,USD,3.88,True,True,2021-12-12
+app_0712,Canvas Flow,Blue Orbit Labs,Productivity,231.65,0.00,USD,3.28,False,True,2021-12-13
+app_0713,Galaxy Vault,Blue Orbit Labs,Games,264.17,0.99,USD,1.09,False,False,2021-12-14
+app_0714,Beacon Flow,Autumn Byte,Games,214.10,0.99,USD,4.25,True,False,2021-12-15
+app_0715,Eclipse Runner,Autumn Byte,Productivity,193.15,9.99,USD,1.21,True,True,2021-12-16
+app_0716,Canvas Quest,Crimson Turtle,Productivity,26.53,1.99,USD,1.24,True,False,2021-12-17
+app_0717,Eclipse Vault,Blue Orbit Labs,Education,19.19,4.99,USD,3.24,False,False,2021-12-18
+app_0718,Insight Vault,Blue Orbit Labs,Productivity,56.31,4.99,USD,2.55,False,False,2021-12-19
+app_0719,Insight Quest,Blue Orbit Labs,Health,222.85,2.99,USD,1.81,True,False,2021-12-20
+app_0720,Beacon Runner,Delta Logic,Entertainment,313.33,4.99,USD,4.62,True,True,2021-12-21
+app_0721,Galaxy Flow,Echo Studio,Health,292.16,9.99,USD,1.68,False,True,2021-12-22
+app_0722,Delta Cloud,Blue Orbit Labs,Education,7.47,2.99,USD,3.45,True,True,2021-12-23
+app_0723,Atlas Planner,Blue Orbit Labs,Productivity,224.01,0.99,USD,2.52,False,False,2021-12-24
+app_0724,Canvas Vault,Delta Logic,Entertainment,347.37,0.99,USD,4.74,True,True,2021-12-25
+app_0725,Galaxy Runner,Blue Orbit Labs,Productivity,234.96,9.99,USD,1.73,True,True,2021-12-26
+app_0726,Journey Vault,Echo Studio,Education,140.20,9.99,USD,1.54,False,True,2021-12-27
+app_0727,Beacon Quest,Echo Studio,Education,105.54,0.00,USD,2.21,False,False,2021-12-28
+app_0728,Flux Runner,Blue Orbit Labs,Education,69.40,0.99,USD,4.14,True,True,2021-12-29
+app_0729,Galaxy Guard,Delta Logic,Health,130.51,4.99,USD,3.82,True,False,2021-12-30
+app_0730,Eclipse Studio,Autumn Byte,Games,315.01,2.99,USD,1.90,True,True,2021-12-31
+app_0731,Canvas Quest,Blue Orbit Labs,Entertainment,331.55,0.99,USD,2.29,True,True,2022-01-01
+app_0732,Atlas Guard,Blue Orbit Labs,Games,252.28,2.99,USD,4.86,True,True,2022-01-02
+app_0733,Insight Cloud,Blue Orbit Labs,Education,287.08,2.99,USD,2.73,False,True,2022-01-03
+app_0734,Atlas Flow,Blue Orbit Labs,Games,330.95,0.99,USD,1.06,False,True,2022-01-04
+app_0735,Flux Buddy,Autumn Byte,Productivity,288.36,0.00,USD,4.75,True,True,2022-01-05
+app_0736,Journey Cloud,Delta Logic,Productivity,160.44,0.00,USD,2.72,True,False,2022-01-06
+app_0737,Flux Planner,Echo Studio,Health,331.49,2.99,USD,4.64,True,False,2022-01-07
+app_0738,Flux Runner,Blue Orbit Labs,Productivity,13.99,2.99,USD,4.58,False,False,2022-01-08
+app_0739,Insight Vault,Crimson Turtle,Health,292.94,4.99,USD,2.02,False,True,2022-01-09
+app_0740,Delta Planner,Echo Studio,Education,156.20,4.99,USD,2.33,False,True,2022-01-10
+app_0741,Atlas Runner,Echo Studio,Entertainment,68.85,9.99,USD,1.13,True,False,2022-01-11
+app_0742,Harbor Runner,Blue Orbit Labs,Education,39.70,9.99,USD,3.22,False,True,2022-01-12
+app_0743,Journey Flow,Crimson Turtle,Games,171.09,0.00,USD,2.24,False,True,2022-01-13
+app_0744,Harbor Guard,Echo Studio,Education,272.14,0.99,USD,2.49,False,True,2022-01-14
+app_0745,Eclipse Planner,Autumn Byte,Health,34.38,4.99,USD,3.54,True,False,2022-01-15
+app_0746,Harbor Guard,Echo Studio,Productivity,283.32,4.99,USD,1.59,True,False,2022-01-16
+app_0747,Eclipse Pulse,Blue Orbit Labs,Productivity,101.34,1.99,USD,3.55,False,False,2022-01-17
+app_0748,Harbor Runner,Autumn Byte,Entertainment,217.74,2.99,USD,3.75,True,False,2022-01-18
+app_0749,Delta Quest,Blue Orbit Labs,Health,27.09,1.99,USD,1.20,False,False,2022-01-19
+app_0750,Canvas Planner,Autumn Byte,Productivity,133.53,9.99,USD,1.43,False,False,2022-01-20
+app_0751,Delta Pulse,Crimson Turtle,Education,55.58,1.99,USD,2.19,False,False,2022-01-21
+app_0752,Insight Planner,Echo Studio,Entertainment,156.43,9.99,USD,1.45,False,True,2022-01-22
+app_0753,Galaxy Vault,Autumn Byte,Education,338.79,0.00,USD,2.39,False,False,2022-01-23
+app_0754,Harbor Cloud,Autumn Byte,Entertainment,287.86,2.99,USD,2.89,True,True,2022-01-24
+app_0755,Journey Vault,Autumn Byte,Entertainment,160.27,0.00,USD,1.00,False,True,2022-01-25
+app_0756,Atlas Cloud,Blue Orbit Labs,Health,319.06,9.99,USD,3.30,True,False,2022-01-26
+app_0757,Beacon Vault,Delta Logic,Games,155.89,9.99,USD,2.48,True,True,2022-01-27
+app_0758,Flux Flow,Crimson Turtle,Productivity,215.17,9.99,USD,3.23,True,False,2022-01-28
+app_0759,Beacon Guard,Echo Studio,Education,74.82,9.99,USD,4.73,False,True,2022-01-29
+app_0760,Flux Buddy,Autumn Byte,Education,109.46,4.99,USD,4.61,False,True,2022-01-30
+app_0761,Harbor Cloud,Autumn Byte,Entertainment,218.60,0.00,USD,1.83,False,False,2022-01-31
+app_0762,Journey Studio,Delta Logic,Education,175.98,4.99,USD,3.94,True,True,2022-02-01
+app_0763,Insight Quest,Echo Studio,Productivity,190.77,0.99,USD,3.79,False,True,2022-02-02
+app_0764,Journey Flow,Crimson Turtle,Health,88.29,0.99,USD,4.34,True,False,2022-02-03
+app_0765,Eclipse Pulse,Blue Orbit Labs,Education,305.98,4.99,USD,1.45,False,True,2022-02-04
+app_0766,Insight Studio,Autumn Byte,Entertainment,29.02,4.99,USD,3.22,True,True,2022-02-05
+app_0767,Harbor Cloud,Delta Logic,Games,136.42,1.99,USD,3.46,False,True,2022-02-06
+app_0768,Atlas Guard,Blue Orbit Labs,Education,345.98,2.99,USD,4.59,False,False,2022-02-07
+app_0769,Harbor Studio,Delta Logic,Health,238.19,0.99,USD,1.09,True,False,2022-02-08
+app_0770,Insight Vault,Blue Orbit Labs,Entertainment,273.02,9.99,USD,2.06,True,True,2022-02-09
+app_0771,Beacon Runner,Echo Studio,Education,181.92,1.99,USD,4.05,False,True,2022-02-10
+app_0772,Flux Quest,Autumn Byte,Productivity,261.06,0.99,USD,2.16,False,False,2022-02-11
+app_0773,Eclipse Vault,Delta Logic,Productivity,198.47,4.99,USD,3.11,False,False,2022-02-12
+app_0774,Eclipse Cloud,Autumn Byte,Productivity,297.95,4.99,USD,4.22,True,True,2022-02-13
+app_0775,Canvas Flow,Autumn Byte,Games,149.36,2.99,USD,3.36,False,False,2022-02-14
+app_0776,Atlas Cloud,Autumn Byte,Entertainment,98.93,0.00,USD,3.30,True,True,2022-02-15
+app_0777,Eclipse Guard,Crimson Turtle,Health,303.12,0.00,USD,4.41,False,True,2022-02-16
+app_0778,Eclipse Guard,Crimson Turtle,Productivity,161.03,2.99,USD,4.61,False,False,2022-02-17
+app_0779,Delta Flow,Blue Orbit Labs,Games,230.25,0.00,USD,1.56,True,True,2022-02-18
+app_0780,Beacon Buddy,Delta Logic,Games,283.21,0.99,USD,4.62,True,True,2022-02-19
+app_0781,Delta Buddy,Autumn Byte,Education,117.30,9.99,USD,3.90,False,True,2022-02-20
+app_0782,Harbor Studio,Echo Studio,Health,108.52,9.99,USD,1.79,True,False,2022-02-21
+app_0783,Canvas Runner,Delta Logic,Entertainment,237.94,1.99,USD,3.89,True,False,2022-02-22
+app_0784,Journey Cloud,Autumn Byte,Entertainment,185.75,0.00,USD,4.61,True,False,2022-02-23
+app_0785,Atlas Studio,Autumn Byte,Health,286.67,9.99,USD,4.69,True,False,2022-02-24
+app_0786,Beacon Planner,Blue Orbit Labs,Health,262.22,1.99,USD,2.04,True,False,2022-02-25
+app_0787,Journey Runner,Echo Studio,Health,74.82,1.99,USD,4.04,False,True,2022-02-26
+app_0788,Canvas Pulse,Delta Logic,Health,129.61,0.99,USD,2.59,False,False,2022-02-27
+app_0789,Beacon Quest,Delta Logic,Entertainment,222.14,1.99,USD,2.79,False,True,2022-02-28
+app_0790,Flux Studio,Echo Studio,Productivity,195.97,9.99,USD,2.13,False,False,2022-03-01
+app_0791,Beacon Quest,Autumn Byte,Productivity,336.93,0.99,USD,4.01,True,True,2022-03-02
+app_0792,Canvas Flow,Crimson Turtle,Games,315.46,0.99,USD,1.53,True,False,2022-03-03
+app_0793,Eclipse Vault,Crimson Turtle,Entertainment,218.06,1.99,USD,2.88,False,True,2022-03-04
+app_0794,Flux Vault,Delta Logic,Entertainment,112.75,0.99,USD,4.84,True,True,2022-03-05
+app_0795,Flux Vault,Autumn Byte,Education,111.78,4.99,USD,1.83,False,True,2022-03-06
+app_0796,Galaxy Runner,Autumn Byte,Education,64.13,1.99,USD,2.03,False,True,2022-03-07
+app_0797,Atlas Planner,Crimson Turtle,Entertainment,232.46,2.99,USD,2.58,False,False,2022-03-08
+app_0798,Canvas Flow,Crimson Turtle,Education,245.25,1.99,USD,2.92,False,True,2022-03-09
+app_0799,Journey Planner,Crimson Turtle,Education,288.28,0.99,USD,3.38,False,False,2022-03-10
+app_0800,Flux Runner,Autumn Byte,Games,184.84,9.99,USD,3.04,True,True,2022-03-11
+app_0801,Journey Guard,Autumn Byte,Health,33.46,2.99,USD,1.92,False,False,2022-03-12
+app_0802,Insight Pulse,Delta Logic,Productivity,337.15,9.99,USD,1.54,False,False,2022-03-13
+app_0803,Canvas Quest,Delta Logic,Education,109.82,4.99,USD,4.69,False,True,2022-03-14
+app_0804,Beacon Guard,Echo Studio,Productivity,239.09,2.99,USD,2.43,True,False,2022-03-15
+app_0805,Canvas Runner,Echo Studio,Health,167.05,1.99,USD,4.18,False,True,2022-03-16
+app_0806,Atlas Cloud,Echo Studio,Productivity,122.05,0.00,USD,1.37,False,False,2022-03-17
+app_0807,Flux Quest,Blue Orbit Labs,Education,178.10,4.99,USD,2.54,True,False,2022-03-18
+app_0808,Harbor Quest,Autumn Byte,Games,14.18,9.99,USD,1.27,True,True,2022-03-19
+app_0809,Flux Pulse,Autumn Byte,Productivity,200.09,4.99,USD,4.20,True,False,2022-03-20
+app_0810,Atlas Studio,Blue Orbit Labs,Games,305.87,1.99,USD,3.32,True,True,2022-03-21
+app_0811,Galaxy Buddy,Autumn Byte,Health,323.00,4.99,USD,1.47,False,True,2022-03-22
+app_0812,Journey Buddy,Blue Orbit Labs,Education,159.92,4.99,USD,2.75,True,True,2022-03-23
+app_0813,Beacon Buddy,Blue Orbit Labs,Productivity,67.03,2.99,USD,1.25,True,False,2022-03-24
+app_0814,Harbor Guard,Crimson Turtle,Health,153.79,9.99,USD,4.39,True,True,2022-03-25
+app_0815,Harbor Flow,Delta Logic,Productivity,222.96,9.99,USD,2.71,True,False,2022-03-26
+app_0816,Flux Flow,Autumn Byte,Health,224.31,4.99,USD,3.85,True,True,2022-03-27
+app_0817,Beacon Studio,Echo Studio,Entertainment,329.94,2.99,USD,2.27,True,False,2022-03-28
+app_0818,Harbor Studio,Blue Orbit Labs,Games,300.46,0.00,USD,2.10,False,True,2022-03-29
+app_0819,Delta Flow,Autumn Byte,Health,119.06,9.99,USD,3.73,False,False,2022-03-30
+app_0820,Harbor Quest,Crimson Turtle,Health,57.20,2.99,USD,2.49,True,True,2022-03-31
+app_0821,Journey Flow,Autumn Byte,Entertainment,299.72,0.00,USD,2.22,True,True,2022-04-01
+app_0822,Eclipse Buddy,Crimson Turtle,Health,206.54,1.99,USD,3.82,False,True,2022-04-02
+app_0823,Delta Buddy,Blue Orbit Labs,Education,261.90,1.99,USD,4.34,False,False,2022-04-03
+app_0824,Flux Guard,Autumn Byte,Entertainment,115.68,9.99,USD,3.00,False,False,2022-04-04
+app_0825,Galaxy Vault,Crimson Turtle,Health,273.38,0.99,USD,2.68,True,False,2022-04-05
+app_0826,Atlas Cloud,Echo Studio,Games,273.75,0.99,USD,4.65,True,False,2022-04-06
+app_0827,Harbor Flow,Autumn Byte,Entertainment,47.67,2.99,USD,1.52,True,False,2022-04-07
+app_0828,Journey Quest,Echo Studio,Entertainment,41.39,4.99,USD,1.91,False,False,2022-04-08
+app_0829,Flux Pulse,Autumn Byte,Productivity,182.82,0.00,USD,1.64,True,True,2022-04-09
+app_0830,Harbor Pulse,Delta Logic,Education,197.45,9.99,USD,1.69,True,True,2022-04-10
+app_0831,Journey Guard,Echo Studio,Education,317.78,1.99,USD,2.24,True,True,2022-04-11
+app_0832,Insight Vault,Delta Logic,Education,75.36,4.99,USD,2.13,False,False,2022-04-12
+app_0833,Journey Quest,Echo Studio,Productivity,242.48,4.99,USD,3.52,False,True,2022-04-13
+app_0834,Atlas Pulse,Delta Logic,Education,203.71,0.99,USD,3.22,False,True,2022-04-14
+app_0835,Flux Planner,Autumn Byte,Games,12.64,0.00,USD,1.83,True,True,2022-04-15
+app_0836,Galaxy Runner,Blue Orbit Labs,Productivity,55.69,0.00,USD,1.17,False,True,2022-04-16
+app_0837,Canvas Buddy,Autumn Byte,Games,179.72,2.99,USD,2.64,True,False,2022-04-17
+app_0838,Delta Cloud,Echo Studio,Games,16.57,2.99,USD,1.33,False,True,2022-04-18
+app_0839,Flux Studio,Blue Orbit Labs,Productivity,47.41,2.99,USD,1.45,True,False,2022-04-19
+app_0840,Canvas Cloud,Crimson Turtle,Health,225.03,4.99,USD,2.01,False,False,2022-04-20
+app_0841,Canvas Runner,Echo Studio,Entertainment,39.28,1.99,USD,3.57,True,False,2022-04-21
+app_0842,Beacon Flow,Blue Orbit Labs,Health,137.47,2.99,USD,3.40,True,True,2022-04-22
+app_0843,Galaxy Flow,Delta Logic,Entertainment,218.05,0.99,USD,2.06,True,True,2022-04-23
+app_0844,Flux Guard,Echo Studio,Entertainment,199.78,2.99,USD,2.95,True,True,2022-04-24
+app_0845,Atlas Vault,Delta Logic,Health,8.06,9.99,USD,4.36,True,False,2022-04-25
+app_0846,Insight Guard,Delta Logic,Entertainment,144.54,2.99,USD,3.68,True,True,2022-04-26
+app_0847,Galaxy Runner,Crimson Turtle,Education,336.89,0.99,USD,1.54,True,True,2022-04-27
+app_0848,Harbor Flow,Delta Logic,Health,12.83,4.99,USD,4.27,False,False,2022-04-28
+app_0849,Delta Runner,Delta Logic,Games,252.42,2.99,USD,4.96,False,False,2022-04-29
+app_0850,Insight Studio,Crimson Turtle,Productivity,205.43,2.99,USD,2.01,False,False,2022-04-30
+app_0851,Eclipse Guard,Blue Orbit Labs,Games,188.10,0.99,USD,3.28,False,False,2022-05-01
+app_0852,Flux Studio,Blue Orbit Labs,Education,97.38,1.99,USD,4.41,True,True,2022-05-02
+app_0853,Harbor Vault,Crimson Turtle,Games,101.41,0.99,USD,3.99,False,True,2022-05-03
+app_0854,Harbor Buddy,Delta Logic,Health,207.49,0.00,USD,1.51,True,True,2022-05-04
+app_0855,Canvas Planner,Delta Logic,Productivity,36.05,2.99,USD,2.59,False,True,2022-05-05
+app_0856,Harbor Flow,Echo Studio,Games,316.18,0.99,USD,2.77,False,True,2022-05-06
+app_0857,Canvas Planner,Echo Studio,Entertainment,172.25,0.99,USD,2.12,False,True,2022-05-07
+app_0858,Insight Vault,Delta Logic,Entertainment,133.83,2.99,USD,3.13,True,True,2022-05-08
+app_0859,Eclipse Buddy,Crimson Turtle,Productivity,15.02,0.00,USD,4.94,True,False,2022-05-09
+app_0860,Canvas Runner,Delta Logic,Entertainment,297.85,9.99,USD,4.34,False,True,2022-05-10
+app_0861,Galaxy Pulse,Crimson Turtle,Entertainment,183.62,0.99,USD,4.25,False,True,2022-05-11
+app_0862,Harbor Buddy,Blue Orbit Labs,Productivity,53.64,0.00,USD,2.93,True,False,2022-05-12
+app_0863,Atlas Vault,Blue Orbit Labs,Health,75.22,4.99,USD,1.27,True,False,2022-05-13
+app_0864,Insight Runner,Autumn Byte,Games,54.29,4.99,USD,4.33,False,False,2022-05-14
+app_0865,Delta Vault,Echo Studio,Health,215.71,9.99,USD,1.46,False,True,2022-05-15
+app_0866,Galaxy Pulse,Echo Studio,Games,335.22,0.99,USD,1.94,False,True,2022-05-16
+app_0867,Galaxy Studio,Delta Logic,Health,197.32,0.99,USD,4.63,False,True,2022-05-17
+app_0868,Insight Planner,Delta Logic,Productivity,327.18,0.00,USD,4.73,True,False,2022-05-18
+app_0869,Beacon Studio,Autumn Byte,Productivity,124.55,9.99,USD,2.51,False,False,2022-05-19
+app_0870,Atlas Studio,Delta Logic,Education,273.05,9.99,USD,3.42,True,True,2022-05-20
+app_0871,Delta Runner,Delta Logic,Games,34.72,0.99,USD,1.01,False,False,2022-05-21
+app_0872,Harbor Flow,Autumn Byte,Health,161.75,9.99,USD,2.04,False,False,2022-05-22
+app_0873,Harbor Runner,Crimson Turtle,Games,289.02,1.99,USD,3.95,True,False,2022-05-23
+app_0874,Delta Studio,Blue Orbit Labs,Education,99.55,0.00,USD,2.00,True,True,2022-05-24
+app_0875,Atlas Studio,Delta Logic,Productivity,64.06,0.00,USD,1.89,True,True,2022-05-25
+app_0876,Galaxy Planner,Crimson Turtle,Health,94.59,9.99,USD,3.33,False,True,2022-05-26
+app_0877,Harbor Guard,Echo Studio,Entertainment,102.72,4.99,USD,2.23,False,False,2022-05-27
+app_0878,Journey Quest,Delta Logic,Entertainment,93.37,2.99,USD,2.41,True,True,2022-05-28
+app_0879,Flux Runner,Autumn Byte,Entertainment,208.73,1.99,USD,4.36,False,True,2022-05-29
+app_0880,Atlas Flow,Blue Orbit Labs,Games,169.91,2.99,USD,1.63,True,True,2022-05-30
+app_0881,Eclipse Planner,Autumn Byte,Entertainment,316.05,9.99,USD,2.75,True,True,2022-05-31
+app_0882,Beacon Cloud,Blue Orbit Labs,Games,127.07,1.99,USD,1.86,False,True,2022-06-01
+app_0883,Atlas Buddy,Blue Orbit Labs,Health,9.59,0.99,USD,4.21,False,False,2022-06-02
+app_0884,Eclipse Planner,Blue Orbit Labs,Entertainment,182.79,9.99,USD,1.53,True,True,2022-06-03
+app_0885,Flux Guard,Delta Logic,Games,177.56,2.99,USD,3.20,False,False,2022-06-04
+app_0886,Insight Planner,Delta Logic,Health,33.26,0.99,USD,3.55,False,True,2022-06-05
+app_0887,Canvas Cloud,Autumn Byte,Health,338.58,2.99,USD,4.70,True,True,2022-06-06
+app_0888,Insight Buddy,Blue Orbit Labs,Productivity,48.91,0.00,USD,1.54,False,True,2022-06-07
+app_0889,Delta Buddy,Crimson Turtle,Health,342.94,4.99,USD,1.01,True,False,2022-06-08
+app_0890,Harbor Runner,Echo Studio,Productivity,330.95,0.99,USD,1.42,False,False,2022-06-09
+app_0891,Insight Studio,Blue Orbit Labs,Health,103.15,0.99,USD,4.12,True,False,2022-06-10
+app_0892,Beacon Buddy,Blue Orbit Labs,Productivity,146.50,0.00,USD,4.69,True,False,2022-06-11
+app_0893,Atlas Flow,Crimson Turtle,Education,40.56,0.99,USD,3.78,False,False,2022-06-12
+app_0894,Insight Studio,Delta Logic,Health,315.95,9.99,USD,3.09,False,True,2022-06-13
+app_0895,Atlas Flow,Echo Studio,Health,284.95,2.99,USD,4.51,False,False,2022-06-14
+app_0896,Harbor Quest,Blue Orbit Labs,Productivity,207.60,9.99,USD,4.45,False,False,2022-06-15
+app_0897,Eclipse Quest,Blue Orbit Labs,Productivity,275.46,9.99,USD,1.29,True,True,2022-06-16
+app_0898,Journey Buddy,Crimson Turtle,Games,27.74,0.99,USD,1.74,True,False,2022-06-17
+app_0899,Flux Flow,Autumn Byte,Education,63.80,0.00,USD,3.80,False,True,2022-06-18
+app_0900,Delta Cloud,Blue Orbit Labs,Education,25.15,2.99,USD,1.72,False,True,2022-06-19
+app_0901,Beacon Flow,Blue Orbit Labs,Games,166.97,9.99,USD,4.96,True,False,2022-06-20
+app_0902,Harbor Cloud,Delta Logic,Entertainment,33.93,2.99,USD,1.08,False,True,2022-06-21
+app_0903,Galaxy Runner,Blue Orbit Labs,Productivity,247.54,4.99,USD,4.26,False,False,2022-06-22
+app_0904,Eclipse Buddy,Delta Logic,Entertainment,171.36,4.99,USD,2.90,False,True,2022-06-23
+app_0905,Beacon Runner,Blue Orbit Labs,Productivity,266.77,1.99,USD,3.50,False,True,2022-06-24
+app_0906,Beacon Quest,Crimson Turtle,Entertainment,58.07,2.99,USD,3.17,False,False,2022-06-25
+app_0907,Galaxy Buddy,Delta Logic,Education,116.41,1.99,USD,1.73,True,True,2022-06-26
+app_0908,Harbor Buddy,Autumn Byte,Education,117.45,2.99,USD,4.83,False,False,2022-06-27
+app_0909,Delta Buddy,Delta Logic,Games,48.52,0.99,USD,2.26,False,True,2022-06-28
+app_0910,Atlas Flow,Echo Studio,Entertainment,153.69,0.00,USD,3.85,True,False,2022-06-29
+app_0911,Insight Flow,Delta Logic,Education,288.10,1.99,USD,1.01,True,True,2022-06-30
+app_0912,Flux Cloud,Delta Logic,Productivity,104.95,0.99,USD,4.29,False,True,2022-07-01
+app_0913,Delta Quest,Echo Studio,Health,16.97,0.00,USD,4.23,False,True,2022-07-02
+app_0914,Flux Planner,Autumn Byte,Entertainment,344.44,1.99,USD,3.01,False,True,2022-07-03
+app_0915,Beacon Runner,Blue Orbit Labs,Games,42.41,4.99,USD,4.37,True,True,2022-07-04
+app_0916,Insight Cloud,Crimson Turtle,Entertainment,75.58,1.99,USD,4.29,False,False,2022-07-05
+app_0917,Delta Buddy,Delta Logic,Health,231.97,2.99,USD,2.53,False,False,2022-07-06
+app_0918,Harbor Studio,Autumn Byte,Health,157.48,4.99,USD,4.83,True,True,2022-07-07
+app_0919,Flux Cloud,Crimson Turtle,Games,162.76,4.99,USD,1.63,False,False,2022-07-08
+app_0920,Canvas Studio,Crimson Turtle,Entertainment,277.99,9.99,USD,3.99,False,True,2022-07-09
+app_0921,Harbor Quest,Delta Logic,Education,100.32,1.99,USD,1.16,False,False,2022-07-10
+app_0922,Beacon Studio,Blue Orbit Labs,Games,289.90,0.99,USD,2.77,True,False,2022-07-11
+app_0923,Insight Cloud,Blue Orbit Labs,Games,106.70,9.99,USD,3.30,False,True,2022-07-12
+app_0924,Harbor Buddy,Echo Studio,Entertainment,278.78,0.00,USD,2.54,False,False,2022-07-13
+app_0925,Journey Pulse,Crimson Turtle,Productivity,220.58,4.99,USD,2.50,True,False,2022-07-14
+app_0926,Journey Flow,Delta Logic,Entertainment,303.25,2.99,USD,3.91,False,False,2022-07-15
+app_0927,Flux Cloud,Blue Orbit Labs,Productivity,102.29,0.00,USD,4.35,True,True,2022-07-16
+app_0928,Atlas Pulse,Echo Studio,Entertainment,225.62,4.99,USD,1.75,False,False,2022-07-17
+app_0929,Flux Pulse,Blue Orbit Labs,Games,140.60,4.99,USD,4.27,False,False,2022-07-18
+app_0930,Insight Runner,Delta Logic,Entertainment,58.58,4.99,USD,2.73,True,False,2022-07-19
+app_0931,Atlas Guard,Blue Orbit Labs,Productivity,152.56,0.99,USD,1.30,True,False,2022-07-20
+app_0932,Eclipse Runner,Autumn Byte,Health,304.23,0.00,USD,3.83,False,False,2022-07-21
+app_0933,Eclipse Quest,Echo Studio,Productivity,200.96,9.99,USD,3.43,True,True,2022-07-22
+app_0934,Eclipse Vault,Echo Studio,Health,336.32,0.00,USD,4.78,False,True,2022-07-23
+app_0935,Galaxy Studio,Delta Logic,Games,222.34,0.00,USD,4.99,True,True,2022-07-24
+app_0936,Beacon Quest,Crimson Turtle,Productivity,40.18,2.99,USD,4.53,True,False,2022-07-25
+app_0937,Eclipse Buddy,Crimson Turtle,Health,317.84,0.00,USD,4.73,False,True,2022-07-26
+app_0938,Delta Pulse,Delta Logic,Health,58.95,9.99,USD,2.70,False,False,2022-07-27
+app_0939,Atlas Vault,Blue Orbit Labs,Games,38.91,0.00,USD,2.35,False,True,2022-07-28
+app_0940,Journey Quest,Echo Studio,Health,283.03,0.99,USD,2.54,True,False,2022-07-29
+app_0941,Atlas Pulse,Delta Logic,Games,204.82,0.99,USD,1.95,False,False,2022-07-30
+app_0942,Atlas Pulse,Delta Logic,Productivity,155.75,9.99,USD,2.86,True,True,2022-07-31
+app_0943,Insight Flow,Crimson Turtle,Productivity,9.23,0.00,USD,2.18,True,False,2022-08-01
+app_0944,Atlas Planner,Echo Studio,Games,313.18,0.99,USD,2.07,False,False,2022-08-02
+app_0945,Flux Planner,Delta Logic,Entertainment,239.96,9.99,USD,2.20,False,True,2022-08-03
+app_0946,Eclipse Planner,Delta Logic,Productivity,117.26,2.99,USD,2.05,False,True,2022-08-04
+app_0947,Flux Flow,Echo Studio,Productivity,50.12,2.99,USD,3.65,False,False,2022-08-05
+app_0948,Atlas Buddy,Delta Logic,Games,136.76,2.99,USD,4.32,True,True,2022-08-06
+app_0949,Journey Vault,Echo Studio,Entertainment,52.44,9.99,USD,1.60,False,False,2022-08-07
+app_0950,Journey Cloud,Echo Studio,Productivity,46.54,4.99,USD,3.39,True,True,2022-08-08
+app_0951,Eclipse Flow,Delta Logic,Health,232.95,9.99,USD,4.29,True,True,2022-08-09
+app_0952,Eclipse Buddy,Blue Orbit Labs,Education,300.98,4.99,USD,1.68,False,False,2022-08-10
+app_0953,Delta Flow,Delta Logic,Games,60.41,4.99,USD,3.86,True,False,2022-08-11
+app_0954,Journey Runner,Blue Orbit Labs,Entertainment,258.43,1.99,USD,2.68,True,False,2022-08-12
+app_0955,Delta Guard,Delta Logic,Education,252.37,9.99,USD,2.76,True,True,2022-08-13
+app_0956,Galaxy Runner,Crimson Turtle,Entertainment,171.69,1.99,USD,4.10,True,True,2022-08-14
+app_0957,Journey Studio,Autumn Byte,Education,55.37,9.99,USD,3.47,False,True,2022-08-15
+app_0958,Beacon Cloud,Delta Logic,Entertainment,315.29,9.99,USD,3.02,True,False,2022-08-16
+app_0959,Atlas Pulse,Delta Logic,Entertainment,343.14,0.99,USD,2.84,True,True,2022-08-17
+app_0960,Journey Studio,Autumn Byte,Education,133.27,1.99,USD,4.27,True,True,2022-08-18
+app_0961,Eclipse Guard,Echo Studio,Games,124.41,4.99,USD,2.02,True,True,2022-08-19
+app_0962,Eclipse Quest,Echo Studio,Productivity,215.55,9.99,USD,4.50,False,False,2022-08-20
+app_0963,Atlas Cloud,Autumn Byte,Games,335.30,0.99,USD,1.02,False,True,2022-08-21
+app_0964,Flux Vault,Blue Orbit Labs,Games,264.72,0.99,USD,4.34,False,False,2022-08-22
+app_0965,Journey Planner,Autumn Byte,Education,30.30,4.99,USD,1.91,False,True,2022-08-23
+app_0966,Galaxy Buddy,Crimson Turtle,Productivity,123.45,2.99,USD,2.56,False,True,2022-08-24
+app_0967,Harbor Quest,Echo Studio,Productivity,240.82,0.99,USD,3.15,False,True,2022-08-25
+app_0968,Canvas Studio,Crimson Turtle,Education,170.93,1.99,USD,1.07,False,False,2022-08-26
+app_0969,Harbor Vault,Blue Orbit Labs,Games,122.75,0.00,USD,3.32,True,False,2022-08-27
+app_0970,Harbor Runner,Autumn Byte,Education,131.26,1.99,USD,2.43,True,True,2022-08-28
+app_0971,Atlas Vault,Blue Orbit Labs,Entertainment,290.73,2.99,USD,3.14,True,False,2022-08-29
+app_0972,Harbor Buddy,Blue Orbit Labs,Productivity,41.22,1.99,USD,1.39,True,False,2022-08-30
+app_0973,Canvas Studio,Blue Orbit Labs,Entertainment,289.86,0.99,USD,4.08,False,True,2022-08-31
+app_0974,Flux Pulse,Echo Studio,Entertainment,273.34,0.99,USD,4.23,False,False,2022-09-01
+app_0975,Journey Studio,Echo Studio,Games,212.35,0.00,USD,1.19,True,True,2022-09-02
+app_0976,Insight Vault,Crimson Turtle,Productivity,229.33,2.99,USD,1.70,False,False,2022-09-03
+app_0977,Harbor Flow,Blue Orbit Labs,Games,222.81,0.99,USD,2.83,False,True,2022-09-04
+app_0978,Harbor Quest,Delta Logic,Health,255.52,2.99,USD,4.71,True,True,2022-09-05
+app_0979,Delta Planner,Autumn Byte,Productivity,13.27,4.99,USD,1.03,True,True,2022-09-06
+app_0980,Galaxy Buddy,Autumn Byte,Productivity,89.72,9.99,USD,3.57,False,True,2022-09-07
+app_0981,Atlas Quest,Blue Orbit Labs,Entertainment,180.33,0.99,USD,2.77,False,True,2022-09-08
+app_0982,Galaxy Vault,Crimson Turtle,Education,268.23,0.00,USD,4.42,False,False,2022-09-09
+app_0983,Beacon Pulse,Delta Logic,Productivity,218.67,9.99,USD,4.29,True,False,2022-09-10
+app_0984,Eclipse Runner,Blue Orbit Labs,Entertainment,96.98,0.00,USD,4.69,False,True,2022-09-11
+app_0985,Canvas Quest,Delta Logic,Games,297.60,0.99,USD,2.71,True,False,2022-09-12
+app_0986,Flux Guard,Echo Studio,Education,24.80,0.00,USD,1.90,False,False,2022-09-13
+app_0987,Insight Flow,Crimson Turtle,Entertainment,104.03,0.00,USD,4.75,True,True,2022-09-14
+app_0988,Galaxy Studio,Delta Logic,Education,218.98,0.00,USD,4.88,False,True,2022-09-15
+app_0989,Canvas Studio,Crimson Turtle,Entertainment,283.58,4.99,USD,3.95,True,True,2022-09-16
+app_0990,Insight Buddy,Delta Logic,Health,195.73,1.99,USD,4.38,False,False,2022-09-17
+app_0991,Flux Guard,Crimson Turtle,Productivity,182.74,4.99,USD,2.04,True,True,2022-09-18
+app_0992,Galaxy Quest,Autumn Byte,Productivity,172.75,9.99,USD,4.25,True,False,2022-09-19
+app_0993,Galaxy Quest,Blue Orbit Labs,Health,207.95,0.00,USD,1.78,False,False,2022-09-20
+app_0994,Harbor Studio,Blue Orbit Labs,Games,280.90,1.99,USD,2.41,False,True,2022-09-21
+app_0995,Delta Flow,Delta Logic,Games,136.89,2.99,USD,2.21,False,False,2022-09-22
+app_0996,Beacon Quest,Echo Studio,Health,121.64,2.99,USD,2.63,False,True,2022-09-23
+app_0997,Galaxy Buddy,Autumn Byte,Health,151.08,2.99,USD,3.54,True,False,2022-09-24
+app_0998,Eclipse Buddy,Echo Studio,Health,274.02,0.00,USD,4.79,False,False,2022-09-25
+app_0999,Atlas Pulse,Echo Studio,Education,74.57,9.99,USD,1.12,True,False,2022-09-26
+app_1000,Beacon Flow,Crimson Turtle,Games,342.21,2.99,USD,4.05,True,False,2022-09-27
+app_1001,Flux Flow,Delta Logic,Health,278.41,2.99,USD,1.19,True,False,2022-09-28
+app_1002,Beacon Guard,Echo Studio,Games,207.17,4.99,USD,1.36,False,True,2022-09-29
+app_1003,Canvas Flow,Blue Orbit Labs,Education,147.80,4.99,USD,2.21,False,False,2022-09-30
+app_1004,Canvas Planner,Echo Studio,Games,340.26,0.99,USD,1.01,False,True,2022-10-01
+app_1005,Galaxy Vault,Blue Orbit Labs,Health,5.90,0.99,USD,1.79,False,True,2022-10-02
+app_1006,Harbor Cloud,Echo Studio,Entertainment,67.49,0.00,USD,2.65,False,True,2022-10-03
+app_1007,Atlas Studio,Echo Studio,Games,53.83,0.00,USD,1.79,False,True,2022-10-04
+app_1008,Eclipse Vault,Crimson Turtle,Games,101.47,9.99,USD,2.28,False,True,2022-10-05
+app_1009,Insight Flow,Echo Studio,Health,214.78,0.00,USD,4.51,True,False,2022-10-06
+app_1010,Eclipse Guard,Delta Logic,Games,272.87,2.99,USD,2.98,True,False,2022-10-07
+app_1011,Beacon Pulse,Crimson Turtle,Health,240.51,9.99,USD,2.14,False,False,2022-10-08
+app_1012,Atlas Guard,Echo Studio,Games,126.52,9.99,USD,1.36,False,False,2022-10-09
+app_1013,Flux Pulse,Echo Studio,Productivity,208.88,4.99,USD,3.22,True,False,2022-10-10
+app_1014,Atlas Guard,Autumn Byte,Productivity,222.34,2.99,USD,1.69,False,True,2022-10-11
+app_1015,Atlas Planner,Echo Studio,Games,327.99,0.00,USD,3.81,False,True,2022-10-12
+app_1016,Atlas Pulse,Autumn Byte,Entertainment,288.76,2.99,USD,3.48,False,False,2022-10-13
+app_1017,Harbor Runner,Echo Studio,Entertainment,119.11,9.99,USD,3.98,True,False,2022-10-14
+app_1018,Atlas Buddy,Echo Studio,Education,195.84,0.00,USD,1.21,True,True,2022-10-15
+app_1019,Galaxy Buddy,Echo Studio,Games,168.67,1.99,USD,1.65,False,False,2022-10-16
+app_1020,Flux Pulse,Autumn Byte,Games,35.44,0.00,USD,3.47,True,True,2022-10-17
+app_1021,Journey Pulse,Autumn Byte,Education,221.52,9.99,USD,4.86,True,False,2022-10-18
+app_1022,Atlas Cloud,Crimson Turtle,Entertainment,296.01,2.99,USD,2.64,True,False,2022-10-19
+app_1023,Flux Buddy,Delta Logic,Games,62.09,0.99,USD,4.45,True,True,2022-10-20
+app_1024,Insight Studio,Echo Studio,Games,109.24,9.99,USD,1.03,True,True,2022-10-21
+app_1025,Insight Quest,Crimson Turtle,Entertainment,133.96,9.99,USD,4.56,False,True,2022-10-22
+app_1026,Harbor Guard,Delta Logic,Games,92.79,4.99,USD,4.26,True,False,2022-10-23
+app_1027,Insight Runner,Blue Orbit Labs,Games,105.21,0.00,USD,4.00,False,True,2022-10-24
+app_1028,Journey Cloud,Autumn Byte,Productivity,300.62,4.99,USD,4.81,True,True,2022-10-25
+app_1029,Journey Runner,Echo Studio,Productivity,10.01,2.99,USD,1.04,True,True,2022-10-26
+app_1030,Insight Buddy,Blue Orbit Labs,Games,200.73,2.99,USD,3.98,False,True,2022-10-27
+app_1031,Harbor Runner,Delta Logic,Productivity,295.17,9.99,USD,2.79,False,True,2022-10-28
+app_1032,Flux Guard,Blue Orbit Labs,Entertainment,282.21,9.99,USD,3.91,True,True,2022-10-29
+app_1033,Flux Planner,Autumn Byte,Games,248.90,0.00,USD,3.19,True,True,2022-10-30
+app_1034,Insight Buddy,Crimson Turtle,Education,66.35,0.99,USD,3.78,False,False,2022-10-31
+app_1035,Galaxy Vault,Echo Studio,Entertainment,131.03,1.99,USD,2.86,True,False,2022-11-01
+app_1036,Atlas Studio,Blue Orbit Labs,Education,347.54,9.99,USD,3.77,True,False,2022-11-02
+app_1037,Eclipse Runner,Autumn Byte,Health,273.23,4.99,USD,4.20,True,False,2022-11-03
+app_1038,Beacon Vault,Autumn Byte,Productivity,29.85,9.99,USD,1.31,True,True,2022-11-04
+app_1039,Beacon Studio,Blue Orbit Labs,Entertainment,106.24,0.99,USD,3.11,True,False,2022-11-05
+app_1040,Flux Buddy,Blue Orbit Labs,Productivity,21.74,2.99,USD,1.54,False,True,2022-11-06
+app_1041,Harbor Planner,Crimson Turtle,Health,303.09,0.00,USD,2.85,False,True,2022-11-07
+app_1042,Eclipse Planner,Echo Studio,Education,258.65,9.99,USD,4.80,True,True,2022-11-08
+app_1043,Atlas Quest,Blue Orbit Labs,Productivity,40.12,2.99,USD,4.85,True,False,2022-11-09
+app_1044,Beacon Flow,Crimson Turtle,Health,246.74,0.99,USD,4.59,True,True,2022-11-10
+app_1045,Delta Studio,Crimson Turtle,Entertainment,318.24,0.00,USD,3.61,True,False,2022-11-11
+app_1046,Canvas Quest,Blue Orbit Labs,Productivity,199.49,4.99,USD,2.34,True,True,2022-11-12
+app_1047,Flux Planner,Crimson Turtle,Health,319.19,1.99,USD,3.58,True,False,2022-11-13
+app_1048,Flux Buddy,Autumn Byte,Games,122.38,2.99,USD,4.29,False,False,2022-11-14
+app_1049,Atlas Planner,Blue Orbit Labs,Productivity,284.88,0.00,USD,1.74,True,False,2022-11-15
+app_1050,Canvas Quest,Echo Studio,Education,175.97,4.99,USD,3.71,False,False,2022-11-16
+app_1051,Harbor Flow,Autumn Byte,Productivity,251.98,2.99,USD,4.17,False,True,2022-11-17
+app_1052,Beacon Guard,Crimson Turtle,Entertainment,11.10,0.00,USD,4.15,False,True,2022-11-18
+app_1053,Harbor Pulse,Delta Logic,Games,54.00,0.00,USD,1.34,False,True,2022-11-19
+app_1054,Eclipse Buddy,Delta Logic,Health,76.67,0.99,USD,3.54,False,False,2022-11-20
+app_1055,Flux Cloud,Crimson Turtle,Games,238.95,2.99,USD,3.85,True,False,2022-11-21
+app_1056,Flux Planner,Crimson Turtle,Games,16.53,9.99,USD,3.76,True,True,2022-11-22
+app_1057,Canvas Buddy,Crimson Turtle,Games,49.07,1.99,USD,2.14,False,True,2022-11-23
+app_1058,Beacon Pulse,Echo Studio,Productivity,89.82,0.99,USD,2.73,True,False,2022-11-24
+app_1059,Journey Runner,Crimson Turtle,Health,39.31,1.99,USD,1.84,True,True,2022-11-25
+app_1060,Flux Buddy,Echo Studio,Productivity,19.51,4.99,USD,4.58,True,True,2022-11-26
+app_1061,Insight Guard,Blue Orbit Labs,Games,328.75,1.99,USD,2.58,True,True,2022-11-27
+app_1062,Harbor Quest,Crimson Turtle,Productivity,62.22,2.99,USD,4.17,True,True,2022-11-28
+app_1063,Harbor Planner,Autumn Byte,Games,237.40,4.99,USD,3.76,False,False,2022-11-29
+app_1064,Harbor Runner,Delta Logic,Entertainment,55.31,1.99,USD,2.59,True,False,2022-11-30
+app_1065,Beacon Pulse,Echo Studio,Education,248.69,4.99,USD,1.99,True,True,2022-12-01
+app_1066,Journey Pulse,Crimson Turtle,Entertainment,308.29,2.99,USD,1.96,False,False,2022-12-02
+app_1067,Eclipse Guard,Echo Studio,Entertainment,181.43,2.99,USD,4.57,False,True,2022-12-03
+app_1068,Beacon Cloud,Autumn Byte,Education,311.04,4.99,USD,3.75,True,True,2022-12-04
+app_1069,Journey Cloud,Blue Orbit Labs,Games,254.23,0.99,USD,1.54,True,False,2022-12-05
+app_1070,Flux Flow,Crimson Turtle,Productivity,161.46,0.00,USD,2.24,True,True,2022-12-06
+app_1071,Harbor Planner,Blue Orbit Labs,Productivity,336.80,4.99,USD,3.44,False,True,2022-12-07
+app_1072,Canvas Studio,Crimson Turtle,Entertainment,303.69,1.99,USD,4.15,True,True,2022-12-08
+app_1073,Galaxy Cloud,Crimson Turtle,Games,43.55,0.99,USD,3.47,True,False,2022-12-09
+app_1074,Delta Pulse,Crimson Turtle,Education,43.40,1.99,USD,3.49,False,True,2022-12-10
+app_1075,Galaxy Quest,Autumn Byte,Games,140.76,0.99,USD,2.81,False,True,2022-12-11
+app_1076,Harbor Cloud,Echo Studio,Productivity,198.51,0.99,USD,3.73,False,False,2022-12-12
+app_1077,Eclipse Vault,Blue Orbit Labs,Games,216.03,1.99,USD,4.66,True,False,2022-12-13
+app_1078,Atlas Buddy,Echo Studio,Entertainment,17.04,4.99,USD,1.94,True,True,2022-12-14
+app_1079,Atlas Studio,Echo Studio,Productivity,293.92,4.99,USD,2.82,False,False,2022-12-15
+app_1080,Beacon Studio,Echo Studio,Education,285.10,9.99,USD,3.34,True,True,2022-12-16
+app_1081,Galaxy Buddy,Echo Studio,Productivity,297.84,4.99,USD,1.52,True,True,2022-12-17
+app_1082,Harbor Guard,Crimson Turtle,Games,220.18,1.99,USD,4.07,True,True,2022-12-18
+app_1083,Atlas Vault,Delta Logic,Health,167.68,0.00,USD,2.26,True,True,2022-12-19
+app_1084,Flux Vault,Crimson Turtle,Health,10.67,9.99,USD,4.20,True,False,2022-12-20
+app_1085,Insight Quest,Delta Logic,Productivity,178.92,9.99,USD,3.00,False,False,2022-12-21
+app_1086,Delta Runner,Echo Studio,Games,313.36,9.99,USD,2.45,False,True,2022-12-22
+app_1087,Journey Runner,Blue Orbit Labs,Health,169.86,4.99,USD,1.61,False,True,2022-12-23
+app_1088,Delta Studio,Crimson Turtle,Games,43.17,9.99,USD,1.76,False,True,2022-12-24
+app_1089,Atlas Studio,Delta Logic,Health,102.54,4.99,USD,1.41,False,False,2022-12-25
+app_1090,Beacon Quest,Autumn Byte,Productivity,327.22,0.00,USD,4.24,False,True,2022-12-26
+app_1091,Delta Flow,Blue Orbit Labs,Health,19.02,4.99,USD,3.52,False,True,2022-12-27
+app_1092,Beacon Planner,Blue Orbit Labs,Education,257.16,4.99,USD,4.69,False,True,2022-12-28
+app_1093,Flux Cloud,Delta Logic,Health,164.09,2.99,USD,4.20,False,True,2022-12-29
+app_1094,Insight Vault,Echo Studio,Games,315.61,0.99,USD,4.28,False,True,2022-12-30
+app_1095,Galaxy Cloud,Autumn Byte,Entertainment,42.84,2.99,USD,2.08,False,False,2022-12-31
+app_1096,Harbor Planner,Blue Orbit Labs,Games,341.94,2.99,USD,2.54,False,True,2023-01-01
+app_1097,Insight Guard,Blue Orbit Labs,Games,19.73,9.99,USD,4.37,False,False,2023-01-02
+app_1098,Atlas Buddy,Echo Studio,Productivity,70.01,2.99,USD,3.15,False,True,2023-01-03
+app_1099,Delta Vault,Blue Orbit Labs,Games,255.97,1.99,USD,1.09,True,False,2023-01-04
+app_1100,Harbor Studio,Echo Studio,Entertainment,42.20,2.99,USD,1.88,True,False,2023-01-05
+app_1101,Harbor Studio,Blue Orbit Labs,Entertainment,123.54,2.99,USD,1.73,True,True,2023-01-06
+app_1102,Insight Studio,Delta Logic,Health,141.72,0.99,USD,2.26,True,True,2023-01-07
+app_1103,Galaxy Buddy,Crimson Turtle,Games,16.62,0.00,USD,3.02,False,True,2023-01-08
+app_1104,Canvas Buddy,Crimson Turtle,Games,189.83,2.99,USD,3.65,True,True,2023-01-09
+app_1105,Galaxy Runner,Crimson Turtle,Entertainment,36.40,1.99,USD,3.29,True,True,2023-01-10
+app_1106,Atlas Vault,Crimson Turtle,Games,151.53,9.99,USD,4.76,True,True,2023-01-11
+app_1107,Flux Quest,Echo Studio,Games,43.78,0.00,USD,2.98,False,True,2023-01-12
+app_1108,Insight Cloud,Blue Orbit Labs,Health,115.46,2.99,USD,1.35,True,True,2023-01-13
+app_1109,Insight Planner,Echo Studio,Entertainment,288.09,4.99,USD,4.92,True,True,2023-01-14
+app_1110,Canvas Cloud,Delta Logic,Games,339.62,9.99,USD,4.40,False,True,2023-01-15
+app_1111,Eclipse Cloud,Crimson Turtle,Education,260.20,0.00,USD,1.14,True,True,2023-01-16
+app_1112,Flux Planner,Autumn Byte,Productivity,185.90,0.99,USD,3.07,False,True,2023-01-17
+app_1113,Beacon Runner,Autumn Byte,Games,197.53,1.99,USD,3.44,True,False,2023-01-18
+app_1114,Harbor Runner,Echo Studio,Entertainment,199.16,4.99,USD,1.84,False,False,2023-01-19
+app_1115,Atlas Runner,Crimson Turtle,Entertainment,278.29,2.99,USD,3.32,True,True,2023-01-20
+app_1116,Flux Guard,Crimson Turtle,Games,278.35,4.99,USD,4.90,False,True,2023-01-21
+app_1117,Galaxy Runner,Autumn Byte,Health,95.36,0.00,USD,3.98,True,True,2023-01-22
+app_1118,Eclipse Planner,Crimson Turtle,Entertainment,259.57,4.99,USD,2.81,False,True,2023-01-23
+app_1119,Galaxy Flow,Delta Logic,Health,109.18,2.99,USD,3.54,True,False,2023-01-24
+app_1120,Delta Planner,Delta Logic,Health,202.84,0.00,USD,3.99,False,True,2023-01-25
+app_1121,Flux Planner,Delta Logic,Entertainment,162.99,1.99,USD,3.17,False,True,2023-01-26
+app_1122,Delta Vault,Blue Orbit Labs,Productivity,104.60,4.99,USD,4.55,True,False,2023-01-27
+app_1123,Beacon Quest,Crimson Turtle,Productivity,70.35,9.99,USD,1.93,True,False,2023-01-28
+app_1124,Insight Studio,Autumn Byte,Entertainment,55.13,2.99,USD,3.42,False,False,2023-01-29
+app_1125,Canvas Studio,Autumn Byte,Productivity,166.80,9.99,USD,1.66,True,False,2023-01-30
+app_1126,Delta Vault,Autumn Byte,Health,163.77,4.99,USD,1.46,False,False,2023-01-31
+app_1127,Harbor Vault,Crimson Turtle,Health,347.53,2.99,USD,1.96,False,True,2023-02-01
+app_1128,Flux Planner,Crimson Turtle,Productivity,198.46,2.99,USD,2.79,True,True,2023-02-02
+app_1129,Canvas Vault,Blue Orbit Labs,Entertainment,286.58,4.99,USD,3.36,False,False,2023-02-03
+app_1130,Beacon Vault,Echo Studio,Health,63.15,0.00,USD,3.11,False,False,2023-02-04
+app_1131,Flux Quest,Crimson Turtle,Health,151.29,9.99,USD,4.17,True,True,2023-02-05
+app_1132,Harbor Guard,Blue Orbit Labs,Entertainment,222.68,4.99,USD,1.39,True,True,2023-02-06
+app_1133,Delta Studio,Blue Orbit Labs,Education,251.54,0.00,USD,2.21,False,True,2023-02-07
+app_1134,Beacon Planner,Delta Logic,Productivity,87.13,2.99,USD,3.23,True,False,2023-02-08
+app_1135,Canvas Vault,Echo Studio,Education,77.61,2.99,USD,3.43,False,False,2023-02-09
+app_1136,Insight Pulse,Autumn Byte,Health,226.90,2.99,USD,4.05,True,False,2023-02-10
+app_1137,Flux Studio,Crimson Turtle,Entertainment,307.93,0.00,USD,3.79,False,True,2023-02-11
+app_1138,Harbor Buddy,Blue Orbit Labs,Education,329.42,0.00,USD,3.35,True,False,2023-02-12
+app_1139,Delta Cloud,Echo Studio,Education,141.52,0.00,USD,1.58,True,True,2023-02-13
+app_1140,Eclipse Pulse,Autumn Byte,Health,54.30,1.99,USD,3.03,False,False,2023-02-14
+app_1141,Atlas Buddy,Crimson Turtle,Health,295.46,2.99,USD,1.05,True,True,2023-02-15
+app_1142,Delta Buddy,Autumn Byte,Health,290.13,9.99,USD,1.73,True,True,2023-02-16
+app_1143,Harbor Pulse,Echo Studio,Productivity,222.56,0.00,USD,4.80,True,False,2023-02-17
+app_1144,Journey Guard,Crimson Turtle,Entertainment,110.34,4.99,USD,3.37,False,False,2023-02-18
+app_1145,Delta Pulse,Blue Orbit Labs,Games,102.91,2.99,USD,4.55,False,True,2023-02-19
+app_1146,Journey Pulse,Delta Logic,Education,153.22,0.00,USD,1.88,False,False,2023-02-20
+app_1147,Beacon Flow,Delta Logic,Health,36.95,0.99,USD,3.23,False,False,2023-02-21
+app_1148,Atlas Studio,Blue Orbit Labs,Games,332.62,0.00,USD,2.56,True,True,2023-02-22
+app_1149,Atlas Flow,Autumn Byte,Productivity,329.99,0.00,USD,3.10,True,True,2023-02-23
+app_1150,Journey Cloud,Echo Studio,Health,312.94,2.99,USD,1.15,True,False,2023-02-24
+app_1151,Harbor Flow,Blue Orbit Labs,Productivity,93.26,1.99,USD,2.39,True,True,2023-02-25
+app_1152,Galaxy Guard,Autumn Byte,Health,130.85,4.99,USD,4.03,False,True,2023-02-26
+app_1153,Flux Runner,Crimson Turtle,Entertainment,290.94,1.99,USD,1.05,True,False,2023-02-27
+app_1154,Galaxy Quest,Delta Logic,Entertainment,251.73,2.99,USD,2.38,False,True,2023-02-28
+app_1155,Canvas Runner,Blue Orbit Labs,Health,288.87,0.00,USD,1.12,False,True,2023-03-01
+app_1156,Journey Flow,Autumn Byte,Education,65.84,9.99,USD,3.45,False,False,2023-03-02
+app_1157,Flux Buddy,Delta Logic,Productivity,292.26,0.00,USD,2.88,True,True,2023-03-03
+app_1158,Beacon Pulse,Echo Studio,Entertainment,289.28,0.00,USD,1.19,False,True,2023-03-04
+app_1159,Galaxy Cloud,Blue Orbit Labs,Entertainment,312.94,9.99,USD,2.11,False,False,2023-03-05
+app_1160,Eclipse Vault,Echo Studio,Entertainment,114.40,0.00,USD,4.29,True,True,2023-03-06
+app_1161,Delta Flow,Blue Orbit Labs,Games,291.15,1.99,USD,3.35,True,True,2023-03-07
+app_1162,Flux Cloud,Crimson Turtle,Health,209.45,4.99,USD,1.94,False,True,2023-03-08
+app_1163,Harbor Studio,Autumn Byte,Games,322.96,1.99,USD,1.40,True,False,2023-03-09
+app_1164,Insight Vault,Autumn Byte,Entertainment,283.82,2.99,USD,4.80,False,True,2023-03-10
+app_1165,Beacon Planner,Blue Orbit Labs,Productivity,285.70,9.99,USD,2.77,True,False,2023-03-11
+app_1166,Eclipse Quest,Crimson Turtle,Games,132.75,1.99,USD,2.86,True,True,2023-03-12
+app_1167,Canvas Guard,Autumn Byte,Entertainment,266.70,0.00,USD,2.31,True,False,2023-03-13
+app_1168,Atlas Quest,Crimson Turtle,Productivity,228.34,0.00,USD,3.81,False,False,2023-03-14
+app_1169,Atlas Studio,Echo Studio,Games,138.59,2.99,USD,2.33,True,False,2023-03-15
+app_1170,Delta Cloud,Blue Orbit Labs,Productivity,28.98,1.99,USD,2.58,False,True,2023-03-16
+app_1171,Flux Flow,Blue Orbit Labs,Education,259.76,0.99,USD,3.95,False,True,2023-03-17
+app_1172,Eclipse Planner,Echo Studio,Education,87.55,0.00,USD,2.59,False,False,2023-03-18
+app_1173,Atlas Guard,Echo Studio,Education,246.63,9.99,USD,1.56,False,True,2023-03-19
+app_1174,Insight Cloud,Crimson Turtle,Entertainment,138.11,0.99,USD,4.77,False,False,2023-03-20
+app_1175,Delta Vault,Autumn Byte,Health,323.60,0.99,USD,4.33,False,True,2023-03-21
+app_1176,Atlas Quest,Delta Logic,Productivity,303.03,2.99,USD,3.41,False,False,2023-03-22
+app_1177,Canvas Planner,Crimson Turtle,Health,167.32,1.99,USD,4.72,True,False,2023-03-23
+app_1178,Flux Vault,Crimson Turtle,Education,152.36,1.99,USD,3.42,True,True,2023-03-24
+app_1179,Insight Runner,Autumn Byte,Productivity,27.07,1.99,USD,3.86,False,True,2023-03-25
+app_1180,Atlas Runner,Autumn Byte,Games,126.11,1.99,USD,3.57,False,False,2023-03-26
+app_1181,Galaxy Quest,Crimson Turtle,Productivity,162.80,0.99,USD,1.16,False,True,2023-03-27
+app_1182,Beacon Planner,Echo Studio,Health,49.94,0.00,USD,1.43,True,True,2023-03-28
+app_1183,Delta Studio,Crimson Turtle,Health,290.00,0.99,USD,4.77,True,True,2023-03-29
+app_1184,Galaxy Planner,Delta Logic,Health,54.02,1.99,USD,3.91,True,False,2023-03-30
+app_1185,Atlas Flow,Echo Studio,Productivity,128.65,4.99,USD,2.86,True,True,2023-03-31
+app_1186,Atlas Guard,Autumn Byte,Productivity,204.54,0.99,USD,2.90,True,True,2023-04-01
+app_1187,Galaxy Vault,Autumn Byte,Games,85.03,2.99,USD,4.84,True,False,2023-04-02
+app_1188,Journey Quest,Autumn Byte,Productivity,303.15,1.99,USD,1.41,True,False,2023-04-03
+app_1189,Galaxy Runner,Crimson Turtle,Games,266.42,0.00,USD,4.44,True,False,2023-04-04
+app_1190,Canvas Quest,Echo Studio,Entertainment,41.19,0.00,USD,4.74,False,True,2023-04-05
+app_1191,Delta Buddy,Delta Logic,Productivity,68.83,4.99,USD,3.28,True,True,2023-04-06
+app_1192,Harbor Runner,Blue Orbit Labs,Productivity,268.18,0.00,USD,3.55,True,False,2023-04-07
+app_1193,Flux Pulse,Blue Orbit Labs,Entertainment,261.59,0.99,USD,2.71,True,False,2023-04-08
+app_1194,Beacon Guard,Delta Logic,Education,208.79,1.99,USD,4.81,False,False,2023-04-09
+app_1195,Delta Runner,Crimson Turtle,Entertainment,301.45,4.99,USD,1.57,True,False,2023-04-10
+app_1196,Insight Cloud,Echo Studio,Games,219.81,0.99,USD,4.58,False,True,2023-04-11
+app_1197,Galaxy Planner,Crimson Turtle,Health,90.56,4.99,USD,4.96,True,False,2023-04-12
+app_1198,Insight Studio,Delta Logic,Health,287.61,1.99,USD,2.45,True,True,2023-04-13
+app_1199,Beacon Buddy,Blue Orbit Labs,Health,303.26,4.99,USD,4.86,True,False,2023-04-14
+app_1200,Flux Vault,Autumn Byte,Productivity,36.85,1.99,USD,2.78,True,True,2023-04-15

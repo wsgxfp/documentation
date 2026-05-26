@@ -1,0 +1,18 @@
+{% extends 'layout.html' %}
+{% block content %}
+  <p><a href="/apps">Back to list</a></p>
+  <form method="post">
+    <p><label>App ID: <input name="app_id" value="{{app.app_id if app else ''}}"></label></p>
+    <p><label>Title: <input name="title" value="{{app.title if app else ''}}"></label></p>
+    <p><label>Developer: <input name="developer" value="{{app.developer if app else ''}}"></label></p>
+    <p><label>Category: <input name="category" value="{{app.category if app else ''}}"></label></p>
+    <p><label>Size MB: <input name="size_mb" value="{{app.size_mb if app else ''}}"></label></p>
+    <p><label>Price: <input name="price" value="{{app.price if app else ''}}"></label></p>
+    <p><label>Currency: <input name="currency" value="{{app.currency if app else 'USD'}}"></label></p>
+    <p><label>Rating: <input name="rating" value="{{app.rating if app else '0.0'}}"></label></p>
+    <p><label>Has Ads: <input type="checkbox" name="has_ads" {% if app and app.has_ads %}checked{% endif %}></label></p>
+    <p><label>In-App Purchases: <input type="checkbox" name="in_app_purchases" {% if app and app.in_app_purchases %}checked{% endif %}></label></p>
+    <p><label>Release Date: <input name="release_date" value="{{app.release_date if app else ''}}"></label></p>
+    <p><button type="submit">Save</button></p>
+  </form>
+{% endblock %}
