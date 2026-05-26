@@ -1,0 +1,1201 @@
+app_id,title,developer,category,size_mb,price,currency,rating,has_ads,in_app_purchases,release_date
+app_0001,Eclipse Guard,Jetset Soft,Entertainment,45.12,0.99,USD,4.68,True,True,2020-01-02
+app_0002,Journey Guard,Horizon Code,Health,89.10,0.00,USD,4.09,False,True,2020-01-03
+app_0003,Eclipse Guard,Crimson Turtle,Entertainment,141.38,2.99,USD,1.28,True,True,2020-01-04
+app_0004,Flux Runner,Echo Studio,Finance,132.05,0.99,USD,4.62,False,True,2020-01-05
+app_0005,Journey Vault,Frost Nova,Entertainment,269.95,2.99,USD,4.57,False,False,2020-01-06
+app_0006,Insight Cloud,Frost Nova,Productivity,200.08,0.99,USD,4.81,True,False,2020-01-07
+app_0007,Eclipse Flow,Delta Logic,Photography,110.03,2.99,USD,4.53,True,True,2020-01-08
+app_0008,Insight Cloud,Blue Orbit Labs,Lifestyle,72.03,14.99,USD,4.08,True,False,2020-01-09
+app_0009,Eclipse Buddy,Blue Orbit Labs,Utilities,212.48,4.99,USD,5.00,False,True,2020-01-10
+app_0010,Atlas Cloud,Frost Nova,Lifestyle,93.68,9.99,USD,2.89,True,True,2020-01-11
+app_0011,Delta Pulse,Jetset Soft,Finance,95.68,9.99,USD,1.21,False,False,2020-01-12
+app_0012,Flux Studio,Horizon Code,Finance,66.51,2.99,USD,2.81,True,False,2020-01-13
+app_0013,Canvas Cloud,Autumn Byte,Productivity,285.54,9.99,USD,2.97,True,True,2020-01-14
+app_0014,Beacon Runner,Ivyworks,Entertainment,141.18,4.99,USD,3.45,False,False,2020-01-15
+app_0015,Atlas Quest,Glow Apps,Finance,235.88,4.99,USD,2.01,True,False,2020-01-16
+app_0016,Harbor Runner,Echo Studio,Games,154.70,4.99,USD,2.13,True,False,2020-01-17
+app_0017,Journey Flow,Jetset Soft,Games,23.93,4.99,USD,4.41,True,True,2020-01-18
+app_0018,Insight Quest,Frost Nova,Productivity,247.03,9.99,USD,4.50,False,True,2020-01-19
+app_0019,Eclipse Flow,Ivyworks,Entertainment,214.65,2.99,USD,4.83,True,False,2020-01-20
+app_0020,Galaxy Vault,Ivyworks,Travel,153.62,9.99,USD,4.49,True,False,2020-01-21
+app_0021,Harbor Runner,Glow Apps,Games,334.51,14.99,USD,2.41,True,False,2020-01-22
+app_0022,Insight Runner,Ivyworks,Finance,192.14,1.99,USD,4.97,True,False,2020-01-23
+app_0023,Atlas Flow,Jetset Soft,Entertainment,142.11,0.00,USD,3.37,False,False,2020-01-24
+app_0024,Delta Pulse,Jetset Soft,Travel,205.79,1.99,USD,4.82,True,True,2020-01-25
+app_0025,Canvas Runner,Horizon Code,Games,265.11,1.99,USD,4.03,True,True,2020-01-26
+app_0026,Insight Flow,Horizon Code,Health,223.41,2.99,USD,2.03,True,False,2020-01-27
+app_0027,Journey Quest,Ivyworks,Lifestyle,89.60,0.99,USD,1.48,True,True,2020-01-28
+app_0028,Harbor Flow,Blue Orbit Labs,Travel,113.79,0.99,USD,2.84,False,False,2020-01-29
+app_0029,Delta Cloud,Horizon Code,Games,154.87,4.99,USD,1.41,True,False,2020-01-30
+app_0030,Delta Cloud,Echo Studio,Finance,34.26,1.99,USD,1.67,True,True,2020-01-31
+app_0031,Beacon Cloud,Ivyworks,Entertainment,170.21,1.99,USD,3.76,True,True,2020-02-01
+app_0032,Galaxy Pulse,Ivyworks,Games,254.63,14.99,USD,3.75,False,False,2020-02-02
+app_0033,Delta Cloud,Blue Orbit Labs,Photography,135.28,2.99,USD,1.63,True,False,2020-02-03
+app_0034,Canvas Pulse,Autumn Byte,Games,207.90,0.99,USD,4.56,False,False,2020-02-04
+app_0035,Delta Quest,Horizon Code,Travel,31.66,9.99,USD,4.64,True,True,2020-02-05
+app_0036,Harbor Pulse,Frost Nova,Entertainment,140.07,14.99,USD,1.77,False,False,2020-02-06
+app_0037,Galaxy Guard,Blue Orbit Labs,Games,43.80,2.99,USD,2.99,False,False,2020-02-07
+app_0038,Flux Runner,Horizon Code,Photography,233.62,1.99,USD,4.84,False,False,2020-02-08
+app_0039,Beacon Guard,Ivyworks,Education,213.47,14.99,USD,2.96,True,True,2020-02-09
+app_0040,Galaxy Vault,Autumn Byte,Lifestyle,58.35,2.99,USD,4.66,True,True,2020-02-10
+app_0041,Atlas Buddy,Glow Apps,Utilities,169.52,9.99,USD,3.77,False,True,2020-02-11
+app_0042,Canvas Pulse,Autumn Byte,Travel,289.64,9.99,USD,1.06,True,False,2020-02-12
+app_0043,Canvas Vault,Jetset Soft,Productivity,242.11,0.99,USD,2.71,False,False,2020-02-13
+app_0044,Harbor Quest,Autumn Byte,Health,309.29,9.99,USD,4.70,False,False,2020-02-14
+app_0045,Journey Cloud,Frost Nova,Entertainment,265.32,14.99,USD,3.73,False,False,2020-02-15
+app_0046,Canvas Pulse,Ivyworks,Education,64.60,0.00,USD,4.63,False,False,2020-02-16
+app_0047,Galaxy Flow,Crimson Turtle,Education,26.78,1.99,USD,2.56,False,True,2020-02-17
+app_0048,Insight Buddy,Ivyworks,Productivity,85.75,1.99,USD,1.46,False,True,2020-02-18
+app_0049,Flux Pulse,Jetset Soft,Travel,201.00,2.99,USD,1.76,True,False,2020-02-19
+app_0050,Insight Pulse,Frost Nova,Utilities,149.65,4.99,USD,4.69,True,False,2020-02-20
+app_0051,Delta Runner,Autumn Byte,Education,269.84,2.99,USD,1.26,True,True,2020-02-21
+app_0052,Atlas Studio,Ivyworks,Travel,20.46,0.99,USD,2.26,True,True,2020-02-22
+app_0053,Delta Guard,Glow Apps,Travel,260.40,14.99,USD,2.17,False,False,2020-02-23
+app_0054,Harbor Cloud,Glow Apps,Lifestyle,33.76,14.99,USD,3.35,False,True,2020-02-24
+app_0055,Canvas Guard,Ivyworks,Lifestyle,331.13,14.99,USD,2.62,False,False,2020-02-25
+app_0056,Eclipse Guard,Ivyworks,Finance,13.80,0.99,USD,4.97,True,True,2020-02-26
+app_0057,Atlas Cloud,Horizon Code,Finance,301.49,0.99,USD,4.52,True,False,2020-02-27
+app_0058,Eclipse Planner,Frost Nova,Productivity,50.55,0.00,USD,2.50,False,False,2020-02-28
+app_0059,Beacon Guard,Delta Logic,Productivity,131.86,2.99,USD,2.57,True,True,2020-02-29
+app_0060,Insight Guard,Crimson Turtle,Games,243.55,9.99,USD,4.55,True,True,2020-03-01
+app_0061,Canvas Planner,Echo Studio,Health,41.95,14.99,USD,2.17,True,True,2020-03-02
+app_0062,Eclipse Guard,Blue Orbit Labs,Lifestyle,116.01,4.99,USD,4.88,True,False,2020-03-03
+app_0063,Canvas Guard,Glow Apps,Lifestyle,113.60,2.99,USD,2.19,False,True,2020-03-04
+app_0064,Harbor Pulse,Jetset Soft,Productivity,307.55,0.00,USD,4.23,False,False,2020-03-05
+app_0065,Insight Quest,Ivyworks,Lifestyle,63.35,0.00,USD,3.51,True,False,2020-03-06
+app_0066,Canvas Pulse,Autumn Byte,Finance,56.79,14.99,USD,2.10,True,True,2020-03-07
+app_0067,Atlas Vault,Delta Logic,Travel,284.66,1.99,USD,3.50,True,True,2020-03-08
+app_0068,Journey Pulse,Echo Studio,Productivity,205.85,2.99,USD,1.74,True,True,2020-03-09
+app_0069,Galaxy Quest,Blue Orbit Labs,Education,321.02,9.99,USD,2.74,True,True,2020-03-10
+app_0070,Insight Guard,Ivyworks,Health,308.06,1.99,USD,4.12,False,True,2020-03-11
+app_0071,Journey Flow,Autumn Byte,Lifestyle,307.23,0.00,USD,3.74,False,True,2020-03-12
+app_0072,Journey Buddy,Frost Nova,Entertainment,249.58,4.99,USD,2.31,True,False,2020-03-13
+app_0073,Harbor Pulse,Autumn Byte,Lifestyle,118.87,0.00,USD,3.38,True,True,2020-03-14
+app_0074,Insight Quest,Horizon Code,Education,93.51,9.99,USD,3.65,True,False,2020-03-15
+app_0075,Galaxy Runner,Horizon Code,Finance,264.62,1.99,USD,2.34,True,True,2020-03-16
+app_0076,Beacon Quest,Ivyworks,Productivity,347.47,0.99,USD,3.65,True,False,2020-03-17
+app_0077,Eclipse Planner,Blue Orbit Labs,Education,184.55,2.99,USD,4.92,False,False,2020-03-18
+app_0078,Insight Flow,Echo Studio,Education,154.19,2.99,USD,3.49,True,True,2020-03-19
+app_0079,Galaxy Buddy,Crimson Turtle,Photography,72.27,1.99,USD,2.66,True,True,2020-03-20
+app_0080,Harbor Cloud,Horizon Code,Education,100.51,0.99,USD,4.59,True,False,2020-03-21
+app_0081,Atlas Vault,Autumn Byte,Entertainment,316.02,2.99,USD,3.19,False,True,2020-03-22
+app_0082,Beacon Guard,Blue Orbit Labs,Games,198.57,0.99,USD,4.42,False,False,2020-03-23
+app_0083,Flux Planner,Horizon Code,Education,85.88,14.99,USD,4.74,False,True,2020-03-24
+app_0084,Delta Guard,Frost Nova,Travel,108.83,2.99,USD,1.31,True,True,2020-03-25
+app_0085,Delta Quest,Delta Logic,Games,6.13,2.99,USD,1.27,True,True,2020-03-26
+app_0086,Eclipse Flow,Glow Apps,Education,20.47,14.99,USD,1.85,True,False,2020-03-27
+app_0087,Galaxy Runner,Delta Logic,Lifestyle,254.52,0.99,USD,2.26,True,False,2020-03-28
+app_0088,Flux Quest,Echo Studio,Finance,203.09,0.99,USD,4.43,False,False,2020-03-29
+app_0089,Journey Flow,Crimson Turtle,Productivity,223.37,0.00,USD,1.76,False,True,2020-03-30
+app_0090,Delta Vault,Delta Logic,Entertainment,339.25,1.99,USD,2.02,False,False,2020-03-31
+app_0091,Delta Buddy,Delta Logic,Games,144.65,9.99,USD,1.45,True,False,2020-04-01
+app_0092,Beacon Quest,Crimson Turtle,Productivity,24.88,1.99,USD,2.82,True,False,2020-04-02
+app_0093,Galaxy Studio,Autumn Byte,Games,320.59,2.99,USD,2.69,False,True,2020-04-03
+app_0094,Insight Guard,Frost Nova,Lifestyle,96.54,0.99,USD,2.55,False,False,2020-04-04
+app_0095,Insight Buddy,Autumn Byte,Games,308.65,1.99,USD,2.69,True,False,2020-04-05
+app_0096,Atlas Planner,Blue Orbit Labs,Finance,58.15,14.99,USD,3.40,False,False,2020-04-06
+app_0097,Harbor Runner,Autumn Byte,Finance,80.89,2.99,USD,2.54,False,False,2020-04-07
+app_0098,Journey Vault,Frost Nova,Photography,213.55,4.99,USD,3.72,False,False,2020-04-08
+app_0099,Flux Guard,Blue Orbit Labs,Finance,282.56,1.99,USD,4.66,True,True,2020-04-09
+app_0100,Canvas Guard,Delta Logic,Health,303.36,0.99,USD,3.58,False,True,2020-04-10
+app_0101,Beacon Planner,Frost Nova,Finance,302.27,2.99,USD,2.52,False,False,2020-04-11
+app_0102,Harbor Pulse,Delta Logic,Lifestyle,16.55,4.99,USD,2.58,False,True,2020-04-12
+app_0103,Atlas Vault,Glow Apps,Finance,300.17,0.99,USD,3.81,False,True,2020-04-13
+app_0104,Beacon Flow,Blue Orbit Labs,Productivity,186.47,4.99,USD,3.67,True,True,2020-04-14
+app_0105,Canvas Vault,Frost Nova,Health,142.81,1.99,USD,4.02,True,False,2020-04-15
+app_0106,Journey Flow,Echo Studio,Photography,90.37,9.99,USD,4.39,True,True,2020-04-16
+app_0107,Galaxy Planner,Crimson Turtle,Entertainment,342.74,9.99,USD,3.45,True,False,2020-04-17
+app_0108,Galaxy Planner,Horizon Code,Lifestyle,19.80,14.99,USD,4.54,False,True,2020-04-18
+app_0109,Eclipse Quest,Frost Nova,Travel,164.24,14.99,USD,4.16,False,False,2020-04-19
+app_0110,Journey Pulse,Frost Nova,Games,66.15,4.99,USD,3.84,True,True,2020-04-20
+app_0111,Insight Planner,Autumn Byte,Lifestyle,287.96,0.99,USD,4.83,False,True,2020-04-21
+app_0112,Galaxy Vault,Autumn Byte,Photography,298.62,4.99,USD,1.07,True,False,2020-04-22
+app_0113,Harbor Guard,Delta Logic,Utilities,276.10,14.99,USD,1.21,False,False,2020-04-23
+app_0114,Delta Flow,Ivyworks,Finance,330.54,2.99,USD,1.21,False,False,2020-04-24
+app_0115,Harbor Flow,Echo Studio,Travel,10.77,14.99,USD,4.10,False,True,2020-04-25
+app_0116,Canvas Pulse,Delta Logic,Productivity,123.64,2.99,USD,4.50,False,True,2020-04-26
+app_0117,Flux Cloud,Blue Orbit Labs,Lifestyle,90.26,0.00,USD,2.45,False,False,2020-04-27
+app_0118,Canvas Quest,Delta Logic,Utilities,127.54,14.99,USD,1.84,False,False,2020-04-28
+app_0119,Canvas Studio,Echo Studio,Lifestyle,89.34,2.99,USD,2.61,False,True,2020-04-29
+app_0120,Galaxy Cloud,Blue Orbit Labs,Education,149.49,9.99,USD,1.66,False,False,2020-04-30
+app_0121,Eclipse Pulse,Ivyworks,Photography,198.82,9.99,USD,1.10,True,False,2020-05-01
+app_0122,Beacon Cloud,Autumn Byte,Lifestyle,9.71,1.99,USD,4.13,False,False,2020-05-02
+app_0123,Canvas Guard,Glow Apps,Photography,189.27,2.99,USD,2.35,False,False,2020-05-03
+app_0124,Flux Vault,Ivyworks,Education,106.31,1.99,USD,2.40,False,False,2020-05-04
+app_0125,Beacon Flow,Blue Orbit Labs,Travel,69.21,1.99,USD,4.77,False,False,2020-05-05
+app_0126,Journey Buddy,Frost Nova,Lifestyle,215.18,9.99,USD,2.36,False,True,2020-05-06
+app_0127,Galaxy Planner,Ivyworks,Travel,181.54,4.99,USD,1.59,True,False,2020-05-07
+app_0128,Harbor Vault,Frost Nova,Health,69.53,1.99,USD,1.49,False,False,2020-05-08
+app_0129,Galaxy Studio,Autumn Byte,Utilities,45.08,0.99,USD,1.56,True,False,2020-05-09
+app_0130,Insight Flow,Autumn Byte,Photography,236.34,0.00,USD,3.64,True,False,2020-05-10
+app_0131,Journey Cloud,Ivyworks,Travel,88.81,14.99,USD,3.35,True,False,2020-05-11
+app_0132,Eclipse Cloud,Frost Nova,Productivity,246.71,14.99,USD,4.00,True,True,2020-05-12
+app_0133,Insight Quest,Crimson Turtle,Photography,238.69,4.99,USD,4.84,True,False,2020-05-13
+app_0134,Canvas Quest,Jetset Soft,Utilities,127.80,2.99,USD,4.83,False,True,2020-05-14
+app_0135,Flux Flow,Crimson Turtle,Utilities,7.60,0.99,USD,2.63,False,True,2020-05-15
+app_0136,Beacon Planner,Delta Logic,Education,297.07,4.99,USD,1.58,True,False,2020-05-16
+app_0137,Galaxy Quest,Delta Logic,Finance,145.57,14.99,USD,3.65,False,True,2020-05-17
+app_0138,Journey Quest,Crimson Turtle,Finance,291.11,9.99,USD,4.59,False,True,2020-05-18
+app_0139,Galaxy Pulse,Delta Logic,Productivity,184.40,14.99,USD,1.03,False,False,2020-05-19
+app_0140,Beacon Vault,Jetset Soft,Utilities,111.61,9.99,USD,4.86,False,True,2020-05-20
+app_0141,Canvas Cloud,Glow Apps,Utilities,207.71,4.99,USD,2.25,False,False,2020-05-21
+app_0142,Journey Pulse,Glow Apps,Finance,317.32,0.00,USD,2.26,True,True,2020-05-22
+app_0143,Eclipse Cloud,Blue Orbit Labs,Utilities,236.31,4.99,USD,2.91,False,False,2020-05-23
+app_0144,Beacon Buddy,Delta Logic,Health,201.43,14.99,USD,3.10,False,False,2020-05-24
+app_0145,Journey Buddy,Glow Apps,Photography,48.36,0.99,USD,4.42,True,True,2020-05-25
+app_0146,Beacon Planner,Blue Orbit Labs,Games,103.53,0.00,USD,1.67,False,False,2020-05-26
+app_0147,Galaxy Buddy,Crimson Turtle,Utilities,239.26,9.99,USD,4.77,False,False,2020-05-27
+app_0148,Harbor Studio,Echo Studio,Finance,305.96,0.00,USD,2.82,False,True,2020-05-28
+app_0149,Flux Vault,Delta Logic,Entertainment,106.19,0.00,USD,2.95,True,True,2020-05-29
+app_0150,Insight Cloud,Echo Studio,Entertainment,240.08,1.99,USD,3.64,False,True,2020-05-30
+app_0151,Harbor Cloud,Ivyworks,Finance,88.12,14.99,USD,1.68,False,False,2020-05-31
+app_0152,Harbor Guard,Ivyworks,Games,302.08,14.99,USD,1.87,False,False,2020-06-01
+app_0153,Eclipse Quest,Blue Orbit Labs,Health,194.86,1.99,USD,3.81,False,False,2020-06-02
+app_0154,Journey Flow,Horizon Code,Lifestyle,103.83,1.99,USD,1.95,False,False,2020-06-03
+app_0155,Beacon Cloud,Jetset Soft,Productivity,335.44,0.00,USD,3.33,True,False,2020-06-04
+app_0156,Atlas Flow,Glow Apps,Lifestyle,217.56,9.99,USD,1.70,False,True,2020-06-05
+app_0157,Insight Planner,Crimson Turtle,Travel,115.52,14.99,USD,4.80,False,False,2020-06-06
+app_0158,Insight Buddy,Echo Studio,Finance,100.71,14.99,USD,1.48,True,True,2020-06-07
+app_0159,Atlas Cloud,Horizon Code,Education,58.55,9.99,USD,4.73,False,True,2020-06-08
+app_0160,Journey Planner,Jetset Soft,Lifestyle,199.33,2.99,USD,4.00,True,False,2020-06-09
+app_0161,Canvas Planner,Echo Studio,Finance,269.01,2.99,USD,2.71,False,True,2020-06-10
+app_0162,Insight Planner,Glow Apps,Productivity,219.16,9.99,USD,2.27,False,True,2020-06-11
+app_0163,Atlas Runner,Delta Logic,Education,40.58,4.99,USD,2.22,True,True,2020-06-12
+app_0164,Canvas Buddy,Ivyworks,Entertainment,223.87,14.99,USD,3.63,False,True,2020-06-13
+app_0165,Harbor Quest,Blue Orbit Labs,Education,221.86,2.99,USD,2.96,True,True,2020-06-14
+app_0166,Delta Runner,Jetset Soft,Photography,106.50,9.99,USD,2.21,True,True,2020-06-15
+app_0167,Beacon Pulse,Glow Apps,Entertainment,334.31,14.99,USD,2.57,False,True,2020-06-16
+app_0168,Flux Quest,Blue Orbit Labs,Productivity,21.28,2.99,USD,1.18,False,True,2020-06-17
+app_0169,Journey Flow,Blue Orbit Labs,Health,165.65,0.99,USD,3.06,False,True,2020-06-18
+app_0170,Insight Quest,Glow Apps,Productivity,161.00,2.99,USD,1.10,False,True,2020-06-19
+app_0171,Atlas Quest,Ivyworks,Lifestyle,273.36,14.99,USD,3.44,True,True,2020-06-20
+app_0172,Flux Buddy,Horizon Code,Lifestyle,173.41,14.99,USD,4.92,False,False,2020-06-21
+app_0173,Journey Cloud,Crimson Turtle,Entertainment,263.09,1.99,USD,1.62,True,False,2020-06-22
+app_0174,Journey Pulse,Jetset Soft,Productivity,54.01,2.99,USD,2.47,True,False,2020-06-23
+app_0175,Flux Quest,Jetset Soft,Games,23.70,0.00,USD,1.19,True,False,2020-06-24
+app_0176,Atlas Pulse,Crimson Turtle,Games,73.79,9.99,USD,3.99,True,False,2020-06-25
+app_0177,Delta Buddy,Crimson Turtle,Entertainment,138.26,2.99,USD,4.79,False,True,2020-06-26
+app_0178,Delta Pulse,Echo Studio,Photography,175.35,1.99,USD,1.72,False,False,2020-06-27
+app_0179,Eclipse Runner,Ivyworks,Health,48.15,4.99,USD,4.76,False,True,2020-06-28
+app_0180,Harbor Flow,Delta Logic,Photography,323.72,2.99,USD,2.76,True,False,2020-06-29
+app_0181,Beacon Flow,Frost Nova,Finance,97.55,1.99,USD,4.25,False,True,2020-06-30
+app_0182,Journey Pulse,Blue Orbit Labs,Finance,188.30,0.00,USD,4.49,False,False,2020-07-01
+app_0183,Harbor Quest,Jetset Soft,Utilities,344.35,2.99,USD,2.10,False,True,2020-07-02
+app_0184,Canvas Planner,Echo Studio,Utilities,313.30,0.99,USD,3.38,False,True,2020-07-03
+app_0185,Galaxy Guard,Frost Nova,Education,315.51,9.99,USD,3.30,True,False,2020-07-04
+app_0186,Harbor Vault,Frost Nova,Entertainment,199.55,4.99,USD,2.58,False,True,2020-07-05
+app_0187,Atlas Guard,Frost Nova,Productivity,19.97,2.99,USD,1.98,False,False,2020-07-06
+app_0188,Delta Planner,Delta Logic,Photography,26.72,4.99,USD,3.86,True,False,2020-07-07
+app_0189,Beacon Buddy,Autumn Byte,Health,187.88,9.99,USD,1.96,False,True,2020-07-08
+app_0190,Insight Flow,Ivyworks,Productivity,131.95,14.99,USD,1.37,False,True,2020-07-09
+app_0191,Galaxy Flow,Delta Logic,Health,291.30,2.99,USD,1.08,True,True,2020-07-10
+app_0192,Canvas Studio,Horizon Code,Utilities,173.46,0.00,USD,1.08,True,False,2020-07-11
+app_0193,Galaxy Vault,Glow Apps,Lifestyle,139.38,0.99,USD,3.00,True,True,2020-07-12
+app_0194,Beacon Flow,Frost Nova,Health,261.25,0.99,USD,2.56,True,False,2020-07-13
+app_0195,Galaxy Quest,Glow Apps,Utilities,159.28,14.99,USD,3.69,False,False,2020-07-14
+app_0196,Beacon Cloud,Jetset Soft,Utilities,138.00,0.00,USD,1.64,True,False,2020-07-15
+app_0197,Insight Vault,Echo Studio,Finance,47.52,2.99,USD,3.21,True,True,2020-07-16
+app_0198,Atlas Planner,Horizon Code,Travel,320.44,2.99,USD,3.75,True,True,2020-07-17
+app_0199,Canvas Cloud,Echo Studio,Utilities,183.18,1.99,USD,1.53,False,True,2020-07-18
+app_0200,Harbor Planner,Horizon Code,Travel,101.94,9.99,USD,1.69,False,False,2020-07-19
+app_0201,Atlas Flow,Horizon Code,Entertainment,262.98,9.99,USD,1.31,False,True,2020-07-20
+app_0202,Journey Buddy,Echo Studio,Productivity,312.17,2.99,USD,4.11,False,False,2020-07-21
+app_0203,Journey Planner,Autumn Byte,Entertainment,161.61,14.99,USD,3.61,False,False,2020-07-22
+app_0204,Beacon Planner,Autumn Byte,Finance,262.38,14.99,USD,2.26,True,False,2020-07-23
+app_0205,Journey Cloud,Blue Orbit Labs,Entertainment,66.17,0.99,USD,1.89,True,False,2020-07-24
+app_0206,Galaxy Studio,Blue Orbit Labs,Travel,211.70,0.99,USD,3.56,False,True,2020-07-25
+app_0207,Canvas Runner,Horizon Code,Education,194.46,9.99,USD,3.41,True,False,2020-07-26
+app_0208,Canvas Guard,Autumn Byte,Entertainment,331.44,1.99,USD,1.46,True,False,2020-07-27
+app_0209,Eclipse Pulse,Autumn Byte,Lifestyle,133.90,4.99,USD,4.17,True,True,2020-07-28
+app_0210,Insight Pulse,Crimson Turtle,Photography,239.90,14.99,USD,4.97,True,True,2020-07-29
+app_0211,Insight Runner,Crimson Turtle,Finance,258.18,1.99,USD,3.07,True,False,2020-07-30
+app_0212,Flux Runner,Horizon Code,Lifestyle,164.20,1.99,USD,4.44,False,False,2020-07-31
+app_0213,Eclipse Cloud,Ivyworks,Lifestyle,169.25,9.99,USD,3.73,False,True,2020-08-01
+app_0214,Eclipse Vault,Ivyworks,Lifestyle,305.64,1.99,USD,4.09,True,False,2020-08-02
+app_0215,Insight Vault,Autumn Byte,Health,210.83,0.00,USD,1.39,False,True,2020-08-03
+app_0216,Eclipse Planner,Crimson Turtle,Finance,86.73,9.99,USD,3.56,True,False,2020-08-04
+app_0217,Harbor Buddy,Glow Apps,Games,142.18,2.99,USD,1.02,True,False,2020-08-05
+app_0218,Eclipse Pulse,Crimson Turtle,Lifestyle,138.98,1.99,USD,3.01,True,True,2020-08-06
+app_0219,Atlas Quest,Echo Studio,Games,239.37,9.99,USD,1.76,False,True,2020-08-07
+app_0220,Galaxy Flow,Delta Logic,Finance,96.35,0.99,USD,1.69,True,False,2020-08-08
+app_0221,Flux Pulse,Echo Studio,Productivity,201.11,0.00,USD,4.34,False,True,2020-08-09
+app_0222,Beacon Studio,Crimson Turtle,Lifestyle,8.79,2.99,USD,1.05,False,True,2020-08-10
+app_0223,Beacon Cloud,Jetset Soft,Education,222.72,4.99,USD,4.37,False,True,2020-08-11
+app_0224,Flux Vault,Crimson Turtle,Photography,240.53,1.99,USD,3.27,True,True,2020-08-12
+app_0225,Canvas Guard,Echo Studio,Health,287.90,4.99,USD,3.20,True,True,2020-08-13
+app_0226,Harbor Flow,Horizon Code,Travel,121.70,2.99,USD,1.42,True,True,2020-08-14
+app_0227,Flux Quest,Horizon Code,Finance,303.86,0.99,USD,4.30,True,False,2020-08-15
+app_0228,Delta Runner,Delta Logic,Lifestyle,22.66,0.99,USD,3.63,True,False,2020-08-16
+app_0229,Beacon Quest,Horizon Code,Travel,87.31,0.00,USD,4.08,False,False,2020-08-17
+app_0230,Atlas Planner,Frost Nova,Education,85.28,0.00,USD,3.74,False,True,2020-08-18
+app_0231,Atlas Flow,Ivyworks,Education,73.09,0.00,USD,3.17,False,False,2020-08-19
+app_0232,Eclipse Studio,Blue Orbit Labs,Games,15.40,1.99,USD,2.38,False,True,2020-08-20
+app_0233,Journey Runner,Frost Nova,Education,89.15,1.99,USD,3.44,True,True,2020-08-21
+app_0234,Eclipse Vault,Delta Logic,Photography,151.10,2.99,USD,3.48,True,True,2020-08-22
+app_0235,Canvas Buddy,Blue Orbit Labs,Travel,170.92,1.99,USD,2.71,True,True,2020-08-23
+app_0236,Delta Studio,Glow Apps,Games,258.92,2.99,USD,1.35,False,True,2020-08-24
+app_0237,Journey Studio,Ivyworks,Finance,100.97,0.99,USD,3.79,False,False,2020-08-25
+app_0238,Beacon Guard,Autumn Byte,Finance,281.76,1.99,USD,2.89,True,False,2020-08-26
+app_0239,Journey Buddy,Jetset Soft,Entertainment,73.34,14.99,USD,4.84,True,True,2020-08-27
+app_0240,Harbor Buddy,Echo Studio,Utilities,285.64,9.99,USD,4.75,True,False,2020-08-28
+app_0241,Galaxy Studio,Crimson Turtle,Health,308.68,1.99,USD,1.86,False,False,2020-08-29
+app_0242,Eclipse Cloud,Horizon Code,Health,150.94,9.99,USD,4.45,True,False,2020-08-30
+app_0243,Flux Runner,Jetset Soft,Finance,174.94,9.99,USD,4.92,True,False,2020-08-31
+app_0244,Harbor Cloud,Crimson Turtle,Health,70.12,9.99,USD,3.12,False,True,2020-09-01
+app_0245,Canvas Cloud,Blue Orbit Labs,Games,141.37,2.99,USD,4.08,True,True,2020-09-02
+app_0246,Atlas Runner,Delta Logic,Health,318.60,14.99,USD,2.17,False,False,2020-09-03
+app_0247,Atlas Runner,Glow Apps,Games,111.40,2.99,USD,1.03,True,True,2020-09-04
+app_0248,Beacon Vault,Delta Logic,Photography,40.56,1.99,USD,3.28,True,False,2020-09-05
+app_0249,Galaxy Vault,Glow Apps,Productivity,129.67,4.99,USD,1.78,False,False,2020-09-06
+app_0250,Delta Guard,Glow Apps,Productivity,227.47,9.99,USD,1.54,False,True,2020-09-07
+app_0251,Delta Runner,Jetset Soft,Games,285.51,14.99,USD,4.39,False,False,2020-09-08
+app_0252,Galaxy Flow,Ivyworks,Entertainment,89.41,14.99,USD,1.36,True,True,2020-09-09
+app_0253,Canvas Vault,Ivyworks,Productivity,291.07,0.00,USD,4.20,True,False,2020-09-10
+app_0254,Harbor Runner,Frost Nova,Health,195.03,0.99,USD,1.61,True,False,2020-09-11
+app_0255,Beacon Pulse,Ivyworks,Entertainment,37.71,1.99,USD,1.61,False,False,2020-09-12
+app_0256,Canvas Runner,Echo Studio,Finance,208.89,4.99,USD,2.93,True,True,2020-09-13
+app_0257,Beacon Planner,Glow Apps,Games,82.67,4.99,USD,4.18,True,False,2020-09-14
+app_0258,Insight Pulse,Jetset Soft,Travel,74.23,2.99,USD,3.37,False,True,2020-09-15
+app_0259,Canvas Runner,Frost Nova,Entertainment,214.13,0.99,USD,3.37,False,True,2020-09-16
+app_0260,Flux Cloud,Autumn Byte,Utilities,213.66,4.99,USD,3.07,False,True,2020-09-17
+app_0261,Harbor Vault,Blue Orbit Labs,Travel,269.36,2.99,USD,4.74,True,True,2020-09-18
+app_0262,Insight Buddy,Autumn Byte,Health,68.79,2.99,USD,2.30,False,True,2020-09-19
+app_0263,Beacon Studio,Echo Studio,Entertainment,173.19,2.99,USD,3.83,False,False,2020-09-20
+app_0264,Harbor Quest,Frost Nova,Travel,261.67,14.99,USD,4.36,False,True,2020-09-21
+app_0265,Galaxy Flow,Autumn Byte,Productivity,110.90,2.99,USD,4.88,False,False,2020-09-22
+app_0266,Harbor Studio,Horizon Code,Health,52.40,2.99,USD,4.90,True,True,2020-09-23
+app_0267,Beacon Cloud,Delta Logic,Travel,167.25,9.99,USD,4.50,True,False,2020-09-24
+app_0268,Delta Flow,Crimson Turtle,Health,224.79,2.99,USD,1.03,True,True,2020-09-25
+app_0269,Eclipse Vault,Autumn Byte,Photography,328.94,0.00,USD,1.65,False,False,2020-09-26
+app_0270,Beacon Flow,Crimson Turtle,Utilities,56.27,4.99,USD,3.60,False,False,2020-09-27
+app_0271,Canvas Studio,Frost Nova,Finance,205.00,9.99,USD,4.07,True,False,2020-09-28
+app_0272,Insight Runner,Crimson Turtle,Finance,37.99,1.99,USD,1.09,False,True,2020-09-29
+app_0273,Journey Buddy,Delta Logic,Utilities,136.99,4.99,USD,4.31,True,False,2020-09-30
+app_0274,Delta Cloud,Ivyworks,Photography,325.73,14.99,USD,3.52,False,False,2020-10-01
+app_0275,Galaxy Pulse,Echo Studio,Productivity,335.69,1.99,USD,4.40,True,False,2020-10-02
+app_0276,Insight Runner,Echo Studio,Finance,119.90,0.99,USD,4.42,False,True,2020-10-03
+app_0277,Delta Planner,Horizon Code,Photography,28.84,0.99,USD,1.98,True,True,2020-10-04
+app_0278,Galaxy Pulse,Horizon Code,Travel,324.62,9.99,USD,2.27,True,True,2020-10-05
+app_0279,Galaxy Quest,Delta Logic,Games,95.91,0.99,USD,1.10,False,True,2020-10-06
+app_0280,Canvas Cloud,Ivyworks,Education,220.70,2.99,USD,2.22,False,False,2020-10-07
+app_0281,Journey Pulse,Jetset Soft,Health,113.55,0.00,USD,3.81,True,False,2020-10-08
+app_0282,Journey Flow,Blue Orbit Labs,Productivity,207.64,4.99,USD,3.64,False,False,2020-10-09
+app_0283,Delta Buddy,Jetset Soft,Entertainment,100.82,1.99,USD,4.00,False,False,2020-10-10
+app_0284,Flux Planner,Horizon Code,Education,63.68,0.00,USD,4.02,False,True,2020-10-11
+app_0285,Flux Buddy,Echo Studio,Productivity,94.28,2.99,USD,4.94,False,False,2020-10-12
+app_0286,Journey Buddy,Jetset Soft,Photography,299.10,14.99,USD,2.60,True,False,2020-10-13
+app_0287,Atlas Buddy,Crimson Turtle,Photography,320.19,0.00,USD,2.06,False,False,2020-10-14
+app_0288,Harbor Runner,Autumn Byte,Finance,314.95,2.99,USD,2.76,True,False,2020-10-15
+app_0289,Flux Quest,Glow Apps,Finance,330.80,1.99,USD,2.72,False,True,2020-10-16
+app_0290,Eclipse Flow,Horizon Code,Productivity,298.02,1.99,USD,1.94,True,True,2020-10-17
+app_0291,Insight Guard,Delta Logic,Health,334.08,0.99,USD,2.52,False,False,2020-10-18
+app_0292,Flux Vault,Echo Studio,Utilities,132.77,0.99,USD,3.95,False,False,2020-10-19
+app_0293,Harbor Guard,Echo Studio,Utilities,325.79,14.99,USD,1.33,False,False,2020-10-20
+app_0294,Beacon Cloud,Ivyworks,Photography,42.22,0.00,USD,3.59,False,True,2020-10-21
+app_0295,Eclipse Pulse,Jetset Soft,Health,61.68,9.99,USD,4.91,True,True,2020-10-22
+app_0296,Beacon Buddy,Glow Apps,Photography,214.36,2.99,USD,4.86,False,False,2020-10-23
+app_0297,Atlas Pulse,Delta Logic,Entertainment,179.33,1.99,USD,3.43,False,False,2020-10-24
+app_0298,Insight Pulse,Frost Nova,Travel,316.53,9.99,USD,4.09,True,True,2020-10-25
+app_0299,Journey Vault,Jetset Soft,Health,199.35,0.99,USD,4.78,False,True,2020-10-26
+app_0300,Canvas Studio,Jetset Soft,Lifestyle,106.12,9.99,USD,3.21,True,False,2020-10-27
+app_0301,Canvas Studio,Frost Nova,Education,147.83,0.99,USD,4.10,True,False,2020-10-28
+app_0302,Journey Guard,Echo Studio,Lifestyle,51.12,0.99,USD,1.20,False,True,2020-10-29
+app_0303,Eclipse Pulse,Ivyworks,Entertainment,190.18,1.99,USD,1.82,True,False,2020-10-30
+app_0304,Canvas Planner,Glow Apps,Productivity,73.51,2.99,USD,2.68,False,True,2020-10-31
+app_0305,Delta Guard,Horizon Code,Health,192.30,9.99,USD,1.80,False,False,2020-11-01
+app_0306,Eclipse Buddy,Blue Orbit Labs,Productivity,79.21,4.99,USD,2.03,False,False,2020-11-02
+app_0307,Galaxy Quest,Crimson Turtle,Productivity,221.42,9.99,USD,3.57,False,True,2020-11-03
+app_0308,Eclipse Flow,Ivyworks,Lifestyle,316.35,1.99,USD,1.48,False,True,2020-11-04
+app_0309,Beacon Cloud,Echo Studio,Lifestyle,8.94,0.00,USD,4.46,False,True,2020-11-05
+app_0310,Insight Pulse,Ivyworks,Games,45.22,1.99,USD,4.73,True,True,2020-11-06
+app_0311,Eclipse Vault,Frost Nova,Lifestyle,111.63,0.00,USD,1.70,True,True,2020-11-07
+app_0312,Canvas Buddy,Blue Orbit Labs,Utilities,41.51,0.99,USD,1.93,False,False,2020-11-08
+app_0313,Journey Cloud,Horizon Code,Games,96.66,14.99,USD,1.59,False,False,2020-11-09
+app_0314,Delta Planner,Blue Orbit Labs,Education,276.37,0.00,USD,4.76,False,False,2020-11-10
+app_0315,Delta Planner,Glow Apps,Finance,348.81,4.99,USD,3.35,False,True,2020-11-11
+app_0316,Harbor Quest,Glow Apps,Photography,284.41,4.99,USD,3.06,True,False,2020-11-12
+app_0317,Beacon Buddy,Autumn Byte,Games,225.41,1.99,USD,3.24,True,True,2020-11-13
+app_0318,Atlas Buddy,Blue Orbit Labs,Photography,78.07,1.99,USD,2.73,False,False,2020-11-14
+app_0319,Galaxy Quest,Horizon Code,Productivity,275.99,4.99,USD,3.47,False,False,2020-11-15
+app_0320,Journey Cloud,Ivyworks,Entertainment,341.69,0.99,USD,2.43,True,True,2020-11-16
+app_0321,Atlas Guard,Autumn Byte,Travel,308.92,1.99,USD,1.20,False,False,2020-11-17
+app_0322,Eclipse Cloud,Autumn Byte,Utilities,215.12,0.00,USD,2.60,False,True,2020-11-18
+app_0323,Insight Guard,Frost Nova,Travel,310.20,9.99,USD,3.70,False,False,2020-11-19
+app_0324,Delta Cloud,Blue Orbit Labs,Health,202.37,9.99,USD,1.06,True,True,2020-11-20
+app_0325,Delta Pulse,Delta Logic,Health,328.62,4.99,USD,3.06,False,False,2020-11-21
+app_0326,Delta Buddy,Frost Nova,Lifestyle,107.28,2.99,USD,1.10,True,False,2020-11-22
+app_0327,Beacon Flow,Autumn Byte,Photography,237.13,2.99,USD,1.24,True,False,2020-11-23
+app_0328,Journey Flow,Crimson Turtle,Utilities,116.73,0.99,USD,3.23,False,True,2020-11-24
+app_0329,Journey Vault,Horizon Code,Finance,226.20,0.99,USD,3.36,True,True,2020-11-25
+app_0330,Atlas Runner,Ivyworks,Finance,334.36,1.99,USD,1.66,False,True,2020-11-26
+app_0331,Atlas Runner,Echo Studio,Finance,241.52,1.99,USD,3.88,True,True,2020-11-27
+app_0332,Beacon Cloud,Echo Studio,Education,318.13,14.99,USD,3.38,False,True,2020-11-28
+app_0333,Canvas Planner,Delta Logic,Finance,282.64,14.99,USD,1.92,True,True,2020-11-29
+app_0334,Insight Flow,Frost Nova,Productivity,60.02,9.99,USD,2.86,False,False,2020-11-30
+app_0335,Harbor Flow,Delta Logic,Travel,68.80,1.99,USD,2.23,True,False,2020-12-01
+app_0336,Eclipse Flow,Autumn Byte,Lifestyle,20.28,1.99,USD,3.49,True,False,2020-12-02
+app_0337,Eclipse Runner,Delta Logic,Health,67.96,1.99,USD,3.81,True,True,2020-12-03
+app_0338,Harbor Quest,Blue Orbit Labs,Games,158.22,0.99,USD,2.75,False,False,2020-12-04
+app_0339,Galaxy Quest,Blue Orbit Labs,Finance,341.88,0.99,USD,2.94,True,False,2020-12-05
+app_0340,Insight Flow,Crimson Turtle,Utilities,35.72,0.99,USD,2.69,False,False,2020-12-06
+app_0341,Beacon Cloud,Frost Nova,Travel,15.35,1.99,USD,3.89,True,False,2020-12-07
+app_0342,Insight Guard,Horizon Code,Health,75.60,14.99,USD,3.68,False,False,2020-12-08
+app_0343,Flux Pulse,Blue Orbit Labs,Education,260.09,1.99,USD,4.68,False,True,2020-12-09
+app_0344,Eclipse Cloud,Crimson Turtle,Photography,135.42,0.99,USD,3.97,True,False,2020-12-10
+app_0345,Galaxy Pulse,Horizon Code,Utilities,76.37,2.99,USD,4.94,True,False,2020-12-11
+app_0346,Eclipse Cloud,Delta Logic,Photography,249.64,1.99,USD,3.47,False,False,2020-12-12
+app_0347,Harbor Runner,Crimson Turtle,Games,308.35,9.99,USD,2.54,False,False,2020-12-13
+app_0348,Galaxy Runner,Blue Orbit Labs,Education,119.33,14.99,USD,4.86,False,True,2020-12-14
+app_0349,Beacon Cloud,Autumn Byte,Utilities,285.83,4.99,USD,3.93,False,True,2020-12-15
+app_0350,Eclipse Runner,Glow Apps,Games,144.83,4.99,USD,4.19,False,False,2020-12-16
+app_0351,Eclipse Guard,Autumn Byte,Finance,181.60,2.99,USD,2.28,False,True,2020-12-17
+app_0352,Flux Runner,Glow Apps,Health,267.02,9.99,USD,4.34,False,True,2020-12-18
+app_0353,Canvas Guard,Autumn Byte,Lifestyle,151.85,2.99,USD,1.27,False,False,2020-12-19
+app_0354,Beacon Planner,Frost Nova,Productivity,159.61,1.99,USD,1.47,False,False,2020-12-20
+app_0355,Insight Buddy,Jetset Soft,Travel,209.71,0.00,USD,3.38,False,False,2020-12-21
+app_0356,Insight Runner,Crimson Turtle,Finance,292.29,14.99,USD,3.71,True,True,2020-12-22
+app_0357,Canvas Flow,Ivyworks,Games,150.04,0.99,USD,1.59,True,False,2020-12-23
+app_0358,Journey Guard,Autumn Byte,Health,234.83,14.99,USD,1.26,False,True,2020-12-24
+app_0359,Flux Planner,Ivyworks,Photography,310.13,9.99,USD,3.66,True,True,2020-12-25
+app_0360,Harbor Vault,Delta Logic,Entertainment,188.54,2.99,USD,4.66,True,False,2020-12-26
+app_0361,Delta Studio,Glow Apps,Education,140.59,14.99,USD,1.52,False,True,2020-12-27
+app_0362,Atlas Runner,Autumn Byte,Education,330.79,0.00,USD,1.64,False,False,2020-12-28
+app_0363,Atlas Planner,Delta Logic,Productivity,284.20,1.99,USD,1.55,True,False,2020-12-29
+app_0364,Delta Buddy,Echo Studio,Education,107.60,0.00,USD,1.67,True,True,2020-12-30
+app_0365,Flux Quest,Echo Studio,Games,122.49,2.99,USD,4.65,False,True,2020-12-31
+app_0366,Canvas Guard,Delta Logic,Productivity,20.94,0.00,USD,4.64,True,True,2021-01-01
+app_0367,Galaxy Cloud,Echo Studio,Productivity,340.23,4.99,USD,3.74,False,True,2021-01-02
+app_0368,Beacon Cloud,Glow Apps,Productivity,158.43,14.99,USD,1.40,False,False,2021-01-03
+app_0369,Atlas Buddy,Horizon Code,Games,29.96,0.00,USD,4.08,False,True,2021-01-04
+app_0370,Insight Flow,Horizon Code,Entertainment,330.48,2.99,USD,4.81,True,True,2021-01-05
+app_0371,Canvas Planner,Blue Orbit Labs,Utilities,277.62,9.99,USD,2.64,False,True,2021-01-06
+app_0372,Canvas Studio,Blue Orbit Labs,Entertainment,298.83,14.99,USD,4.44,False,False,2021-01-07
+app_0373,Delta Guard,Glow Apps,Games,171.75,14.99,USD,2.09,False,False,2021-01-08
+app_0374,Journey Runner,Glow Apps,Finance,51.16,1.99,USD,1.97,True,False,2021-01-09
+app_0375,Eclipse Buddy,Ivyworks,Travel,231.23,1.99,USD,2.14,False,False,2021-01-10
+app_0376,Insight Pulse,Horizon Code,Education,71.89,2.99,USD,2.01,False,False,2021-01-11
+app_0377,Eclipse Planner,Delta Logic,Photography,205.14,14.99,USD,2.68,False,False,2021-01-12
+app_0378,Journey Studio,Frost Nova,Entertainment,100.50,1.99,USD,1.07,True,False,2021-01-13
+app_0379,Canvas Planner,Blue Orbit Labs,Finance,182.71,0.00,USD,1.78,True,True,2021-01-14
+app_0380,Atlas Quest,Ivyworks,Health,37.91,9.99,USD,3.19,False,False,2021-01-15
+app_0381,Insight Guard,Frost Nova,Productivity,272.79,2.99,USD,2.29,False,False,2021-01-16
+app_0382,Atlas Pulse,Ivyworks,Education,72.43,4.99,USD,3.12,False,False,2021-01-17
+app_0383,Galaxy Vault,Delta Logic,Lifestyle,295.64,9.99,USD,3.71,False,False,2021-01-18
+app_0384,Harbor Buddy,Ivyworks,Games,261.21,0.00,USD,3.66,True,False,2021-01-19
+app_0385,Journey Quest,Blue Orbit Labs,Entertainment,236.30,14.99,USD,4.49,False,False,2021-01-20
+app_0386,Eclipse Runner,Frost Nova,Entertainment,246.69,2.99,USD,1.46,True,True,2021-01-21
+app_0387,Beacon Pulse,Glow Apps,Productivity,140.24,14.99,USD,4.85,True,True,2021-01-22
+app_0388,Galaxy Guard,Jetset Soft,Productivity,165.20,1.99,USD,3.93,False,True,2021-01-23
+app_0389,Eclipse Quest,Delta Logic,Travel,8.57,4.99,USD,4.68,True,True,2021-01-24
+app_0390,Journey Cloud,Delta Logic,Photography,300.44,0.00,USD,3.14,True,False,2021-01-25
+app_0391,Atlas Runner,Ivyworks,Photography,337.62,9.99,USD,1.77,True,True,2021-01-26
+app_0392,Flux Vault,Glow Apps,Lifestyle,318.38,0.00,USD,4.53,False,True,2021-01-27
+app_0393,Canvas Runner,Crimson Turtle,Lifestyle,140.56,0.99,USD,3.89,False,True,2021-01-28
+app_0394,Harbor Quest,Blue Orbit Labs,Lifestyle,24.90,0.99,USD,3.61,False,False,2021-01-29
+app_0395,Harbor Vault,Ivyworks,Finance,76.44,14.99,USD,2.69,True,True,2021-01-30
+app_0396,Delta Quest,Horizon Code,Lifestyle,95.02,0.99,USD,1.97,False,True,2021-01-31
+app_0397,Flux Quest,Frost Nova,Finance,111.15,0.00,USD,3.84,True,True,2021-02-01
+app_0398,Flux Guard,Ivyworks,Entertainment,220.15,14.99,USD,2.15,False,True,2021-02-02
+app_0399,Atlas Guard,Jetset Soft,Finance,168.91,0.00,USD,1.81,True,False,2021-02-03
+app_0400,Journey Quest,Crimson Turtle,Entertainment,324.68,1.99,USD,4.10,True,True,2021-02-04
+app_0401,Insight Runner,Glow Apps,Games,308.90,4.99,USD,2.48,False,False,2021-02-05
+app_0402,Harbor Studio,Delta Logic,Lifestyle,261.99,4.99,USD,2.67,True,False,2021-02-06
+app_0403,Beacon Cloud,Autumn Byte,Travel,110.01,9.99,USD,1.41,False,True,2021-02-07
+app_0404,Eclipse Cloud,Glow Apps,Education,180.56,1.99,USD,4.64,False,True,2021-02-08
+app_0405,Beacon Quest,Delta Logic,Travel,130.63,9.99,USD,4.12,False,True,2021-02-09
+app_0406,Journey Guard,Autumn Byte,Photography,231.05,0.99,USD,2.45,True,False,2021-02-10
+app_0407,Canvas Planner,Horizon Code,Entertainment,198.36,0.99,USD,2.16,True,False,2021-02-11
+app_0408,Galaxy Quest,Jetset Soft,Health,315.87,0.99,USD,1.96,False,True,2021-02-12
+app_0409,Eclipse Vault,Echo Studio,Travel,316.72,0.00,USD,2.48,True,True,2021-02-13
+app_0410,Delta Guard,Crimson Turtle,Education,134.43,14.99,USD,2.07,True,True,2021-02-14
+app_0411,Flux Cloud,Frost Nova,Travel,251.86,9.99,USD,3.58,False,True,2021-02-15
+app_0412,Harbor Quest,Crimson Turtle,Productivity,146.45,2.99,USD,4.95,True,False,2021-02-16
+app_0413,Insight Pulse,Horizon Code,Education,127.23,14.99,USD,4.59,False,False,2021-02-17
+app_0414,Canvas Planner,Glow Apps,Travel,141.08,0.00,USD,1.18,True,True,2021-02-18
+app_0415,Canvas Pulse,Crimson Turtle,Finance,328.69,0.99,USD,1.91,False,False,2021-02-19
+app_0416,Harbor Guard,Horizon Code,Games,18.11,1.99,USD,4.96,False,True,2021-02-20
+app_0417,Galaxy Runner,Glow Apps,Utilities,204.96,1.99,USD,4.77,True,True,2021-02-21
+app_0418,Journey Cloud,Crimson Turtle,Lifestyle,231.96,14.99,USD,4.74,True,True,2021-02-22
+app_0419,Flux Quest,Blue Orbit Labs,Finance,40.27,2.99,USD,1.61,True,True,2021-02-23
+app_0420,Beacon Studio,Delta Logic,Productivity,290.11,0.00,USD,2.05,True,True,2021-02-24
+app_0421,Journey Planner,Ivyworks,Games,164.65,9.99,USD,5.00,True,True,2021-02-25
+app_0422,Harbor Runner,Glow Apps,Entertainment,305.15,4.99,USD,1.62,False,False,2021-02-26
+app_0423,Harbor Guard,Horizon Code,Lifestyle,138.64,1.99,USD,2.77,False,True,2021-02-27
+app_0424,Canvas Cloud,Delta Logic,Health,172.80,9.99,USD,3.61,True,True,2021-02-28
+app_0425,Journey Flow,Jetset Soft,Education,24.47,14.99,USD,1.21,False,False,2021-03-01
+app_0426,Canvas Pulse,Delta Logic,Education,45.14,4.99,USD,4.20,False,True,2021-03-02
+app_0427,Flux Quest,Frost Nova,Games,289.44,0.00,USD,2.81,False,False,2021-03-03
+app_0428,Canvas Studio,Blue Orbit Labs,Finance,138.80,2.99,USD,2.28,True,False,2021-03-04
+app_0429,Harbor Studio,Jetset Soft,Travel,58.87,9.99,USD,4.21,False,False,2021-03-05
+app_0430,Journey Buddy,Horizon Code,Utilities,97.77,2.99,USD,1.77,True,True,2021-03-06
+app_0431,Harbor Cloud,Glow Apps,Finance,297.44,2.99,USD,1.22,True,False,2021-03-07
+app_0432,Eclipse Cloud,Jetset Soft,Lifestyle,340.22,1.99,USD,2.50,False,False,2021-03-08
+app_0433,Canvas Studio,Ivyworks,Games,17.84,2.99,USD,3.88,False,True,2021-03-09
+app_0434,Journey Studio,Crimson Turtle,Photography,335.24,0.00,USD,1.40,False,False,2021-03-10
+app_0435,Eclipse Quest,Ivyworks,Travel,276.33,2.99,USD,2.62,True,False,2021-03-11
+app_0436,Canvas Buddy,Jetset Soft,Games,255.92,14.99,USD,3.19,False,False,2021-03-12
+app_0437,Atlas Studio,Glow Apps,Utilities,87.50,2.99,USD,2.99,False,True,2021-03-13
+app_0438,Galaxy Guard,Crimson Turtle,Productivity,32.20,1.99,USD,1.35,True,False,2021-03-14
+app_0439,Flux Runner,Jetset Soft,Health,221.16,4.99,USD,4.42,False,False,2021-03-15
+app_0440,Flux Flow,Blue Orbit Labs,Photography,151.51,4.99,USD,1.71,True,True,2021-03-16
+app_0441,Delta Guard,Crimson Turtle,Travel,153.39,0.00,USD,2.88,False,False,2021-03-17
+app_0442,Flux Runner,Horizon Code,Utilities,288.71,9.99,USD,1.99,False,True,2021-03-18
+app_0443,Delta Buddy,Jetset Soft,Photography,235.04,9.99,USD,4.60,True,True,2021-03-19
+app_0444,Journey Runner,Echo Studio,Entertainment,73.00,14.99,USD,4.35,False,True,2021-03-20
+app_0445,Eclipse Quest,Autumn Byte,Finance,331.68,0.99,USD,3.72,True,True,2021-03-21
+app_0446,Canvas Runner,Jetset Soft,Finance,185.86,2.99,USD,1.43,False,True,2021-03-22
+app_0447,Delta Flow,Horizon Code,Photography,142.27,1.99,USD,2.85,True,False,2021-03-23
+app_0448,Canvas Vault,Ivyworks,Games,317.76,0.00,USD,2.89,True,False,2021-03-24
+app_0449,Eclipse Vault,Frost Nova,Photography,231.08,0.99,USD,3.39,False,True,2021-03-25
+app_0450,Atlas Flow,Blue Orbit Labs,Photography,272.57,0.99,USD,3.23,False,False,2021-03-26
+app_0451,Harbor Planner,Echo Studio,Utilities,147.93,0.00,USD,4.10,True,False,2021-03-27
+app_0452,Atlas Runner,Delta Logic,Productivity,131.43,4.99,USD,2.96,False,False,2021-03-28
+app_0453,Insight Cloud,Jetset Soft,Travel,137.83,14.99,USD,4.72,True,True,2021-03-29
+app_0454,Galaxy Cloud,Glow Apps,Entertainment,168.58,9.99,USD,4.60,True,False,2021-03-30
+app_0455,Insight Buddy,Horizon Code,Finance,94.04,14.99,USD,4.09,False,False,2021-03-31
+app_0456,Canvas Flow,Crimson Turtle,Health,106.59,14.99,USD,2.08,False,True,2021-04-01
+app_0457,Beacon Studio,Autumn Byte,Games,142.22,14.99,USD,3.55,False,True,2021-04-02
+app_0458,Insight Cloud,Delta Logic,Travel,275.33,0.99,USD,2.36,True,False,2021-04-03
+app_0459,Eclipse Buddy,Echo Studio,Entertainment,121.04,0.99,USD,2.38,False,False,2021-04-04
+app_0460,Atlas Planner,Horizon Code,Lifestyle,282.74,9.99,USD,3.56,True,True,2021-04-05
+app_0461,Galaxy Pulse,Jetset Soft,Utilities,179.81,0.00,USD,1.34,False,False,2021-04-06
+app_0462,Galaxy Buddy,Glow Apps,Utilities,127.03,14.99,USD,3.58,False,False,2021-04-07
+app_0463,Atlas Vault,Frost Nova,Finance,275.37,4.99,USD,1.30,False,True,2021-04-08
+app_0464,Galaxy Flow,Frost Nova,Entertainment,143.08,1.99,USD,1.31,False,False,2021-04-09
+app_0465,Canvas Pulse,Glow Apps,Lifestyle,115.21,0.00,USD,3.68,True,True,2021-04-10
+app_0466,Beacon Buddy,Jetset Soft,Health,253.96,4.99,USD,4.32,False,True,2021-04-11
+app_0467,Beacon Pulse,Glow Apps,Games,9.17,0.00,USD,2.31,False,True,2021-04-12
+app_0468,Galaxy Pulse,Crimson Turtle,Entertainment,149.39,0.00,USD,2.59,False,False,2021-04-13
+app_0469,Beacon Flow,Autumn Byte,Finance,303.95,14.99,USD,1.51,False,True,2021-04-14
+app_0470,Beacon Cloud,Ivyworks,Photography,230.73,1.99,USD,2.21,True,False,2021-04-15
+app_0471,Harbor Pulse,Delta Logic,Productivity,228.76,1.99,USD,3.67,True,False,2021-04-16
+app_0472,Beacon Vault,Glow Apps,Productivity,138.71,4.99,USD,4.44,True,False,2021-04-17
+app_0473,Harbor Vault,Horizon Code,Utilities,92.37,9.99,USD,2.34,True,False,2021-04-18
+app_0474,Insight Flow,Crimson Turtle,Health,198.11,0.00,USD,1.50,True,True,2021-04-19
+app_0475,Delta Vault,Horizon Code,Entertainment,207.99,0.99,USD,1.00,True,True,2021-04-20
+app_0476,Atlas Buddy,Autumn Byte,Education,70.16,9.99,USD,4.81,False,False,2021-04-21
+app_0477,Beacon Guard,Jetset Soft,Utilities,175.94,14.99,USD,2.59,True,False,2021-04-22
+app_0478,Journey Pulse,Frost Nova,Productivity,15.33,0.99,USD,3.96,True,True,2021-04-23
+app_0479,Galaxy Vault,Ivyworks,Education,139.37,1.99,USD,1.95,False,True,2021-04-24
+app_0480,Eclipse Vault,Ivyworks,Photography,64.68,0.99,USD,1.07,False,True,2021-04-25
+app_0481,Atlas Pulse,Glow Apps,Utilities,249.85,2.99,USD,1.50,False,True,2021-04-26
+app_0482,Beacon Buddy,Frost Nova,Games,55.94,4.99,USD,2.34,True,True,2021-04-27
+app_0483,Canvas Guard,Glow Apps,Utilities,38.95,9.99,USD,3.54,True,False,2021-04-28
+app_0484,Atlas Cloud,Delta Logic,Health,257.37,9.99,USD,2.44,True,False,2021-04-29
+app_0485,Journey Planner,Horizon Code,Productivity,42.49,2.99,USD,3.71,False,False,2021-04-30
+app_0486,Galaxy Planner,Frost Nova,Games,64.49,4.99,USD,4.17,True,True,2021-05-01
+app_0487,Galaxy Flow,Blue Orbit Labs,Entertainment,38.49,2.99,USD,2.50,False,True,2021-05-02
+app_0488,Beacon Vault,Glow Apps,Health,107.71,0.00,USD,3.17,True,True,2021-05-03
+app_0489,Insight Runner,Jetset Soft,Finance,106.99,4.99,USD,2.55,False,True,2021-05-04
+app_0490,Journey Vault,Delta Logic,Finance,117.57,4.99,USD,1.80,True,True,2021-05-05
+app_0491,Canvas Vault,Blue Orbit Labs,Finance,48.11,9.99,USD,3.06,True,False,2021-05-06
+app_0492,Atlas Runner,Crimson Turtle,Entertainment,201.92,4.99,USD,3.38,True,False,2021-05-07
+app_0493,Insight Planner,Jetset Soft,Education,178.85,4.99,USD,4.36,True,True,2021-05-08
+app_0494,Delta Studio,Frost Nova,Entertainment,131.93,14.99,USD,2.82,False,False,2021-05-09
+app_0495,Eclipse Pulse,Delta Logic,Games,168.05,0.99,USD,1.01,False,True,2021-05-10
+app_0496,Beacon Pulse,Jetset Soft,Photography,159.19,9.99,USD,1.23,False,True,2021-05-11
+app_0497,Harbor Runner,Horizon Code,Health,158.39,0.00,USD,4.36,True,True,2021-05-12
+app_0498,Harbor Pulse,Glow Apps,Entertainment,113.15,1.99,USD,3.89,True,True,2021-05-13
+app_0499,Flux Cloud,Blue Orbit Labs,Lifestyle,224.90,14.99,USD,1.93,False,True,2021-05-14
+app_0500,Atlas Cloud,Frost Nova,Entertainment,253.38,1.99,USD,2.25,True,True,2021-05-15
+app_0501,Harbor Quest,Delta Logic,Education,65.04,9.99,USD,4.62,False,False,2021-05-16
+app_0502,Flux Planner,Horizon Code,Productivity,271.66,0.99,USD,2.07,True,True,2021-05-17
+app_0503,Canvas Quest,Horizon Code,Health,134.51,14.99,USD,2.35,False,True,2021-05-18
+app_0504,Canvas Quest,Blue Orbit Labs,Finance,329.28,1.99,USD,3.51,True,False,2021-05-19
+app_0505,Canvas Vault,Echo Studio,Finance,236.27,0.99,USD,1.48,True,True,2021-05-20
+app_0506,Atlas Runner,Autumn Byte,Entertainment,226.09,1.99,USD,2.12,True,True,2021-05-21
+app_0507,Insight Cloud,Horizon Code,Travel,245.91,4.99,USD,2.87,True,True,2021-05-22
+app_0508,Atlas Planner,Blue Orbit Labs,Utilities,339.39,9.99,USD,1.60,False,False,2021-05-23
+app_0509,Flux Quest,Blue Orbit Labs,Education,180.27,0.00,USD,3.39,False,False,2021-05-24
+app_0510,Galaxy Buddy,Echo Studio,Finance,329.20,0.00,USD,1.01,True,False,2021-05-25
+app_0511,Insight Cloud,Delta Logic,Lifestyle,332.53,2.99,USD,2.82,True,False,2021-05-26
+app_0512,Journey Guard,Autumn Byte,Entertainment,336.51,0.99,USD,1.40,True,True,2021-05-27
+app_0513,Atlas Quest,Ivyworks,Games,200.01,2.99,USD,3.17,True,True,2021-05-28
+app_0514,Delta Pulse,Delta Logic,Finance,281.59,0.99,USD,4.97,False,False,2021-05-29
+app_0515,Harbor Studio,Blue Orbit Labs,Utilities,257.90,0.99,USD,4.28,True,False,2021-05-30
+app_0516,Delta Vault,Glow Apps,Travel,52.05,2.99,USD,3.77,False,True,2021-05-31
+app_0517,Canvas Guard,Crimson Turtle,Finance,61.94,4.99,USD,3.96,True,False,2021-06-01
+app_0518,Canvas Planner,Delta Logic,Games,175.85,9.99,USD,3.25,True,True,2021-06-02
+app_0519,Eclipse Vault,Glow Apps,Finance,230.50,2.99,USD,2.47,False,True,2021-06-03
+app_0520,Insight Guard,Ivyworks,Photography,167.06,1.99,USD,2.29,False,True,2021-06-04
+app_0521,Insight Quest,Delta Logic,Travel,183.02,2.99,USD,2.81,False,False,2021-06-05
+app_0522,Canvas Runner,Autumn Byte,Games,88.08,14.99,USD,2.29,True,False,2021-06-06
+app_0523,Journey Studio,Horizon Code,Travel,94.48,14.99,USD,2.86,True,False,2021-06-07
+app_0524,Harbor Cloud,Frost Nova,Travel,27.67,14.99,USD,2.66,True,True,2021-06-08
+app_0525,Galaxy Planner,Echo Studio,Education,9.19,0.99,USD,3.99,True,False,2021-06-09
+app_0526,Insight Planner,Ivyworks,Health,168.84,2.99,USD,4.74,False,False,2021-06-10
+app_0527,Harbor Guard,Delta Logic,Health,304.73,4.99,USD,1.22,False,True,2021-06-11
+app_0528,Beacon Pulse,Crimson Turtle,Productivity,224.19,9.99,USD,2.29,False,True,2021-06-12
+app_0529,Atlas Runner,Blue Orbit Labs,Health,27.24,14.99,USD,1.05,True,False,2021-06-13
+app_0530,Delta Pulse,Jetset Soft,Finance,260.53,4.99,USD,1.17,False,True,2021-06-14
+app_0531,Canvas Vault,Horizon Code,Health,131.86,2.99,USD,1.73,True,False,2021-06-15
+app_0532,Insight Guard,Ivyworks,Travel,349.20,14.99,USD,2.77,True,True,2021-06-16
+app_0533,Canvas Cloud,Frost Nova,Health,201.86,9.99,USD,1.01,False,True,2021-06-17
+app_0534,Canvas Planner,Jetset Soft,Health,51.65,14.99,USD,1.14,True,False,2021-06-18
+app_0535,Canvas Buddy,Ivyworks,Games,147.67,0.99,USD,3.58,True,True,2021-06-19
+app_0536,Atlas Cloud,Delta Logic,Entertainment,36.83,2.99,USD,3.29,False,True,2021-06-20
+app_0537,Journey Cloud,Glow Apps,Finance,211.47,1.99,USD,3.99,False,True,2021-06-21
+app_0538,Delta Vault,Echo Studio,Health,320.31,0.99,USD,1.78,True,False,2021-06-22
+app_0539,Atlas Flow,Echo Studio,Utilities,294.29,1.99,USD,2.51,True,True,2021-06-23
+app_0540,Journey Runner,Ivyworks,Utilities,172.77,2.99,USD,1.62,True,False,2021-06-24
+app_0541,Beacon Cloud,Crimson Turtle,Finance,52.93,9.99,USD,4.61,False,False,2021-06-25
+app_0542,Flux Buddy,Delta Logic,Travel,323.59,0.99,USD,2.72,False,False,2021-06-26
+app_0543,Flux Guard,Autumn Byte,Utilities,106.38,14.99,USD,3.98,True,True,2021-06-27
+app_0544,Delta Cloud,Delta Logic,Finance,298.24,4.99,USD,1.07,False,False,2021-06-28
+app_0545,Eclipse Studio,Glow Apps,Health,67.34,4.99,USD,4.88,False,True,2021-06-29
+app_0546,Eclipse Studio,Glow Apps,Education,132.62,0.00,USD,1.69,False,False,2021-06-30
+app_0547,Harbor Flow,Ivyworks,Finance,117.35,2.99,USD,3.63,False,True,2021-07-01
+app_0548,Eclipse Flow,Delta Logic,Photography,194.27,9.99,USD,4.02,False,False,2021-07-02
+app_0549,Beacon Cloud,Delta Logic,Productivity,338.86,14.99,USD,1.15,False,True,2021-07-03
+app_0550,Eclipse Buddy,Glow Apps,Lifestyle,141.86,0.00,USD,1.88,True,False,2021-07-04
+app_0551,Journey Cloud,Ivyworks,Education,198.11,9.99,USD,4.52,False,False,2021-07-05
+app_0552,Atlas Studio,Frost Nova,Utilities,305.12,2.99,USD,2.85,True,True,2021-07-06
+app_0553,Harbor Planner,Jetset Soft,Education,261.00,0.99,USD,1.88,True,True,2021-07-07
+app_0554,Galaxy Studio,Crimson Turtle,Games,340.19,9.99,USD,1.65,True,True,2021-07-08
+app_0555,Insight Cloud,Blue Orbit Labs,Finance,13.96,1.99,USD,4.37,True,False,2021-07-09
+app_0556,Canvas Flow,Glow Apps,Education,10.25,0.00,USD,2.52,True,False,2021-07-10
+app_0557,Canvas Runner,Jetset Soft,Finance,11.43,1.99,USD,3.82,True,False,2021-07-11
+app_0558,Galaxy Runner,Echo Studio,Lifestyle,8.44,4.99,USD,2.54,False,False,2021-07-12
+app_0559,Beacon Cloud,Frost Nova,Photography,13.03,4.99,USD,1.24,True,True,2021-07-13
+app_0560,Beacon Cloud,Jetset Soft,Utilities,63.49,1.99,USD,3.64,True,False,2021-07-14
+app_0561,Canvas Cloud,Ivyworks,Finance,213.91,0.00,USD,2.86,False,False,2021-07-15
+app_0562,Journey Buddy,Crimson Turtle,Utilities,6.10,0.00,USD,1.13,True,False,2021-07-16
+app_0563,Atlas Cloud,Horizon Code,Travel,174.60,0.99,USD,3.46,False,True,2021-07-17
+app_0564,Galaxy Vault,Crimson Turtle,Photography,157.26,9.99,USD,2.95,True,True,2021-07-18
+app_0565,Journey Runner,Blue Orbit Labs,Utilities,257.09,9.99,USD,3.66,False,True,2021-07-19
+app_0566,Insight Buddy,Delta Logic,Finance,58.42,4.99,USD,3.78,False,True,2021-07-20
+app_0567,Canvas Quest,Autumn Byte,Travel,221.61,0.99,USD,3.50,True,True,2021-07-21
+app_0568,Journey Quest,Delta Logic,Games,169.58,14.99,USD,3.23,False,False,2021-07-22
+app_0569,Harbor Studio,Jetset Soft,Entertainment,192.05,0.00,USD,3.15,True,True,2021-07-23
+app_0570,Eclipse Vault,Blue Orbit Labs,Games,12.34,0.00,USD,2.01,False,True,2021-07-24
+app_0571,Delta Studio,Frost Nova,Lifestyle,202.58,0.99,USD,2.63,True,False,2021-07-25
+app_0572,Canvas Planner,Delta Logic,Travel,239.82,4.99,USD,3.01,True,False,2021-07-26
+app_0573,Flux Flow,Crimson Turtle,Lifestyle,319.60,0.99,USD,3.85,True,True,2021-07-27
+app_0574,Beacon Vault,Ivyworks,Finance,201.24,0.99,USD,4.79,False,True,2021-07-28
+app_0575,Journey Buddy,Jetset Soft,Travel,56.93,14.99,USD,4.83,False,False,2021-07-29
+app_0576,Delta Vault,Ivyworks,Education,157.20,14.99,USD,3.86,True,True,2021-07-30
+app_0577,Eclipse Quest,Ivyworks,Photography,267.79,14.99,USD,4.42,False,True,2021-07-31
+app_0578,Canvas Studio,Glow Apps,Travel,7.57,4.99,USD,4.66,True,False,2021-08-01
+app_0579,Harbor Cloud,Blue Orbit Labs,Education,61.99,2.99,USD,1.37,False,False,2021-08-02
+app_0580,Galaxy Pulse,Horizon Code,Productivity,163.25,9.99,USD,3.92,True,False,2021-08-03
+app_0581,Harbor Planner,Jetset Soft,Entertainment,249.61,9.99,USD,4.19,True,True,2021-08-04
+app_0582,Harbor Cloud,Echo Studio,Photography,39.02,0.00,USD,4.77,False,False,2021-08-05
+app_0583,Insight Runner,Echo Studio,Productivity,313.50,4.99,USD,3.82,False,False,2021-08-06
+app_0584,Flux Vault,Jetset Soft,Lifestyle,186.98,0.99,USD,3.84,True,False,2021-08-07
+app_0585,Galaxy Quest,Blue Orbit Labs,Finance,307.31,0.99,USD,3.66,True,True,2021-08-08
+app_0586,Journey Planner,Crimson Turtle,Travel,262.76,14.99,USD,3.42,True,False,2021-08-09
+app_0587,Beacon Cloud,Delta Logic,Utilities,303.98,9.99,USD,3.05,False,False,2021-08-10
+app_0588,Delta Runner,Blue Orbit Labs,Entertainment,280.73,9.99,USD,1.74,False,False,2021-08-11
+app_0589,Atlas Studio,Delta Logic,Games,296.31,0.00,USD,1.94,True,True,2021-08-12
+app_0590,Delta Runner,Crimson Turtle,Travel,18.31,14.99,USD,4.35,True,False,2021-08-13
+app_0591,Beacon Studio,Ivyworks,Education,272.86,9.99,USD,3.70,False,False,2021-08-14
+app_0592,Beacon Guard,Autumn Byte,Entertainment,14.02,14.99,USD,1.00,True,True,2021-08-15
+app_0593,Delta Flow,Frost Nova,Games,282.46,1.99,USD,4.37,False,False,2021-08-16
+app_0594,Eclipse Planner,Jetset Soft,Photography,149.14,0.99,USD,4.56,True,True,2021-08-17
+app_0595,Eclipse Guard,Crimson Turtle,Education,299.30,2.99,USD,3.61,True,True,2021-08-18
+app_0596,Insight Planner,Jetset Soft,Lifestyle,341.70,0.99,USD,2.15,False,True,2021-08-19
+app_0597,Flux Vault,Horizon Code,Games,71.83,14.99,USD,3.43,True,False,2021-08-20
+app_0598,Beacon Vault,Echo Studio,Finance,186.76,0.00,USD,4.61,True,True,2021-08-21
+app_0599,Atlas Cloud,Blue Orbit Labs,Games,44.01,9.99,USD,2.33,False,False,2021-08-22
+app_0600,Galaxy Planner,Frost Nova,Health,214.13,0.00,USD,4.62,False,True,2021-08-23
+app_0601,Canvas Planner,Jetset Soft,Finance,134.06,9.99,USD,3.52,True,True,2021-08-24
+app_0602,Eclipse Quest,Jetset Soft,Education,216.03,2.99,USD,2.97,True,False,2021-08-25
+app_0603,Flux Studio,Blue Orbit Labs,Productivity,77.78,1.99,USD,1.38,True,True,2021-08-26
+app_0604,Delta Studio,Autumn Byte,Games,93.33,9.99,USD,2.26,False,True,2021-08-27
+app_0605,Journey Studio,Delta Logic,Lifestyle,35.56,0.00,USD,4.87,True,True,2021-08-28
+app_0606,Flux Flow,Delta Logic,Health,226.82,4.99,USD,1.55,True,False,2021-08-29
+app_0607,Galaxy Cloud,Jetset Soft,Education,26.80,9.99,USD,1.68,False,False,2021-08-30
+app_0608,Harbor Pulse,Jetset Soft,Entertainment,57.41,0.99,USD,2.23,False,False,2021-08-31
+app_0609,Insight Studio,Crimson Turtle,Finance,92.94,2.99,USD,2.20,False,True,2021-09-01
+app_0610,Galaxy Cloud,Echo Studio,Productivity,142.39,14.99,USD,1.30,False,True,2021-09-02
+app_0611,Canvas Runner,Frost Nova,Utilities,322.29,2.99,USD,1.56,True,False,2021-09-03
+app_0612,Canvas Cloud,Ivyworks,Health,229.82,2.99,USD,3.18,False,False,2021-09-04
+app_0613,Delta Cloud,Horizon Code,Games,43.56,0.99,USD,3.75,True,False,2021-09-05
+app_0614,Eclipse Vault,Frost Nova,Finance,22.10,2.99,USD,4.50,True,False,2021-09-06
+app_0615,Atlas Vault,Glow Apps,Productivity,122.26,4.99,USD,1.16,True,False,2021-09-07
+app_0616,Flux Guard,Autumn Byte,Entertainment,170.88,9.99,USD,4.18,True,False,2021-09-08
+app_0617,Flux Guard,Crimson Turtle,Games,181.91,0.99,USD,4.83,False,True,2021-09-09
+app_0618,Eclipse Buddy,Glow Apps,Photography,249.82,0.00,USD,2.41,False,True,2021-09-10
+app_0619,Eclipse Pulse,Horizon Code,Productivity,25.42,4.99,USD,3.87,True,False,2021-09-11
+app_0620,Flux Runner,Autumn Byte,Photography,317.69,14.99,USD,2.20,False,False,2021-09-12
+app_0621,Canvas Pulse,Jetset Soft,Lifestyle,254.94,14.99,USD,3.48,False,True,2021-09-13
+app_0622,Journey Runner,Blue Orbit Labs,Travel,253.07,0.00,USD,1.83,False,False,2021-09-14
+app_0623,Insight Cloud,Autumn Byte,Games,148.03,2.99,USD,3.44,False,False,2021-09-15
+app_0624,Atlas Guard,Frost Nova,Productivity,235.42,4.99,USD,4.60,False,False,2021-09-16
+app_0625,Insight Guard,Jetset Soft,Lifestyle,41.87,0.99,USD,1.94,False,False,2021-09-17
+app_0626,Beacon Vault,Glow Apps,Productivity,263.21,4.99,USD,4.09,True,True,2021-09-18
+app_0627,Beacon Planner,Horizon Code,Utilities,94.89,0.00,USD,2.75,False,False,2021-09-19
+app_0628,Flux Buddy,Crimson Turtle,Utilities,55.30,0.00,USD,4.84,False,True,2021-09-20
+app_0629,Eclipse Runner,Jetset Soft,Games,171.51,14.99,USD,3.56,True,False,2021-09-21
+app_0630,Harbor Cloud,Delta Logic,Education,133.96,0.00,USD,4.02,True,False,2021-09-22
+app_0631,Harbor Cloud,Autumn Byte,Games,207.09,14.99,USD,2.30,False,True,2021-09-23
+app_0632,Flux Runner,Blue Orbit Labs,Education,305.25,1.99,USD,1.93,True,False,2021-09-24
+app_0633,Eclipse Runner,Frost Nova,Lifestyle,51.05,2.99,USD,3.45,False,True,2021-09-25
+app_0634,Eclipse Vault,Ivyworks,Finance,178.11,4.99,USD,2.44,False,True,2021-09-26
+app_0635,Canvas Buddy,Echo Studio,Entertainment,11.86,2.99,USD,3.38,True,True,2021-09-27
+app_0636,Harbor Quest,Jetset Soft,Utilities,94.10,0.99,USD,1.28,False,False,2021-09-28
+app_0637,Beacon Buddy,Autumn Byte,Entertainment,127.05,4.99,USD,4.48,True,False,2021-09-29
+app_0638,Delta Quest,Ivyworks,Games,130.20,4.99,USD,1.78,False,False,2021-09-30
+app_0639,Harbor Buddy,Echo Studio,Photography,31.37,2.99,USD,4.73,True,True,2021-10-01
+app_0640,Atlas Runner,Blue Orbit Labs,Utilities,130.21,14.99,USD,2.34,True,True,2021-10-02
+app_0641,Canvas Studio,Autumn Byte,Photography,116.18,0.00,USD,4.72,True,False,2021-10-03
+app_0642,Canvas Cloud,Jetset Soft,Lifestyle,208.12,14.99,USD,2.86,False,False,2021-10-04
+app_0643,Atlas Quest,Frost Nova,Health,228.32,4.99,USD,1.61,True,True,2021-10-05
+app_0644,Galaxy Cloud,Echo Studio,Productivity,190.66,2.99,USD,1.32,True,False,2021-10-06
+app_0645,Atlas Planner,Blue Orbit Labs,Photography,139.07,0.00,USD,2.82,False,False,2021-10-07
+app_0646,Delta Quest,Blue Orbit Labs,Games,276.29,1.99,USD,3.83,False,True,2021-10-08
+app_0647,Beacon Studio,Delta Logic,Health,22.05,0.00,USD,2.19,True,True,2021-10-09
+app_0648,Journey Cloud,Blue Orbit Labs,Travel,8.68,0.00,USD,4.13,False,True,2021-10-10
+app_0649,Delta Flow,Glow Apps,Photography,203.69,0.00,USD,2.99,False,True,2021-10-11
+app_0650,Canvas Pulse,Autumn Byte,Health,81.60,14.99,USD,2.73,True,True,2021-10-12
+app_0651,Delta Runner,Echo Studio,Finance,161.15,2.99,USD,3.08,True,True,2021-10-13
+app_0652,Flux Quest,Autumn Byte,Finance,115.75,0.99,USD,4.94,False,True,2021-10-14
+app_0653,Flux Vault,Autumn Byte,Photography,71.84,9.99,USD,1.17,False,True,2021-10-15
+app_0654,Beacon Cloud,Delta Logic,Entertainment,155.61,9.99,USD,3.85,True,True,2021-10-16
+app_0655,Atlas Studio,Echo Studio,Games,95.47,9.99,USD,3.52,False,False,2021-10-17
+app_0656,Flux Runner,Horizon Code,Lifestyle,128.83,4.99,USD,4.09,True,True,2021-10-18
+app_0657,Harbor Buddy,Horizon Code,Utilities,303.83,14.99,USD,4.25,False,False,2021-10-19
+app_0658,Journey Cloud,Jetset Soft,Lifestyle,48.26,0.00,USD,4.89,False,False,2021-10-20
+app_0659,Beacon Cloud,Blue Orbit Labs,Health,292.70,0.99,USD,2.14,True,False,2021-10-21
+app_0660,Eclipse Studio,Frost Nova,Lifestyle,29.66,0.99,USD,4.02,False,True,2021-10-22
+app_0661,Flux Guard,Jetset Soft,Photography,162.09,1.99,USD,3.04,True,True,2021-10-23
+app_0662,Beacon Runner,Autumn Byte,Finance,32.64,4.99,USD,3.30,True,False,2021-10-24
+app_0663,Galaxy Vault,Blue Orbit Labs,Productivity,229.76,0.00,USD,1.88,False,True,2021-10-25
+app_0664,Eclipse Guard,Crimson Turtle,Lifestyle,61.66,9.99,USD,1.89,False,True,2021-10-26
+app_0665,Flux Studio,Ivyworks,Games,169.05,14.99,USD,4.66,False,False,2021-10-27
+app_0666,Canvas Runner,Jetset Soft,Entertainment,238.90,4.99,USD,4.27,False,True,2021-10-28
+app_0667,Delta Cloud,Blue Orbit Labs,Productivity,57.36,1.99,USD,4.40,True,False,2021-10-29
+app_0668,Canvas Flow,Glow Apps,Photography,218.78,9.99,USD,2.41,False,False,2021-10-30
+app_0669,Eclipse Studio,Jetset Soft,Entertainment,67.24,4.99,USD,4.64,True,False,2021-10-31
+app_0670,Delta Planner,Ivyworks,Travel,65.51,14.99,USD,3.81,True,True,2021-11-01
+app_0671,Journey Cloud,Horizon Code,Lifestyle,37.38,0.00,USD,2.05,True,False,2021-11-02
+app_0672,Flux Cloud,Frost Nova,Productivity,159.93,0.99,USD,4.46,True,False,2021-11-03
+app_0673,Eclipse Flow,Crimson Turtle,Photography,150.87,9.99,USD,3.24,False,True,2021-11-04
+app_0674,Journey Buddy,Crimson Turtle,Entertainment,333.88,0.00,USD,1.26,False,True,2021-11-05
+app_0675,Atlas Planner,Ivyworks,Photography,173.84,0.00,USD,1.79,True,False,2021-11-06
+app_0676,Eclipse Studio,Jetset Soft,Photography,280.04,14.99,USD,3.39,False,True,2021-11-07
+app_0677,Harbor Quest,Delta Logic,Education,268.68,1.99,USD,3.51,False,False,2021-11-08
+app_0678,Canvas Studio,Jetset Soft,Productivity,110.91,14.99,USD,3.97,True,False,2021-11-09
+app_0679,Galaxy Runner,Horizon Code,Games,132.13,2.99,USD,3.88,False,True,2021-11-10
+app_0680,Insight Planner,Jetset Soft,Entertainment,237.65,2.99,USD,1.13,True,True,2021-11-11
+app_0681,Journey Runner,Echo Studio,Games,81.87,0.99,USD,3.45,True,True,2021-11-12
+app_0682,Harbor Flow,Glow Apps,Finance,93.81,0.00,USD,3.13,False,False,2021-11-13
+app_0683,Harbor Quest,Delta Logic,Utilities,12.97,0.99,USD,3.06,True,False,2021-11-14
+app_0684,Eclipse Buddy,Glow Apps,Health,344.15,9.99,USD,2.09,True,True,2021-11-15
+app_0685,Harbor Guard,Blue Orbit Labs,Travel,319.16,0.00,USD,4.58,False,False,2021-11-16
+app_0686,Galaxy Vault,Ivyworks,Health,220.85,4.99,USD,2.08,True,True,2021-11-17
+app_0687,Atlas Buddy,Crimson Turtle,Photography,70.02,2.99,USD,2.48,True,False,2021-11-18
+app_0688,Atlas Studio,Horizon Code,Travel,241.24,9.99,USD,2.02,False,False,2021-11-19
+app_0689,Galaxy Cloud,Autumn Byte,Finance,87.10,1.99,USD,4.72,False,True,2021-11-20
+app_0690,Beacon Runner,Glow Apps,Utilities,301.13,2.99,USD,1.67,False,True,2021-11-21
+app_0691,Insight Pulse,Ivyworks,Entertainment,347.61,1.99,USD,3.78,True,True,2021-11-22
+app_0692,Delta Runner,Blue Orbit Labs,Productivity,315.96,1.99,USD,1.21,True,True,2021-11-23
+app_0693,Beacon Quest,Glow Apps,Travel,103.13,4.99,USD,1.07,False,True,2021-11-24
+app_0694,Beacon Quest,Horizon Code,Travel,102.31,9.99,USD,2.63,True,False,2021-11-25
+app_0695,Insight Vault,Ivyworks,Games,113.60,1.99,USD,2.17,True,True,2021-11-26
+app_0696,Insight Guard,Delta Logic,Entertainment,235.53,0.00,USD,1.13,False,True,2021-11-27
+app_0697,Delta Planner,Horizon Code,Finance,328.83,1.99,USD,1.41,True,True,2021-11-28
+app_0698,Insight Planner,Delta Logic,Education,327.00,14.99,USD,1.88,False,False,2021-11-29
+app_0699,Beacon Pulse,Ivyworks,Finance,214.17,4.99,USD,2.44,True,True,2021-11-30
+app_0700,Beacon Guard,Horizon Code,Finance,61.10,9.99,USD,3.31,True,False,2021-12-01
+app_0701,Atlas Guard,Delta Logic,Education,344.43,0.99,USD,1.78,True,True,2021-12-02
+app_0702,Journey Buddy,Jetset Soft,Education,286.31,9.99,USD,3.43,True,True,2021-12-03
+app_0703,Canvas Studio,Crimson Turtle,Entertainment,182.51,9.99,USD,4.39,True,True,2021-12-04
+app_0704,Beacon Planner,Delta Logic,Education,292.74,14.99,USD,4.10,True,False,2021-12-05
+app_0705,Atlas Guard,Autumn Byte,Photography,151.40,9.99,USD,1.20,True,False,2021-12-06
+app_0706,Beacon Vault,Jetset Soft,Finance,274.18,2.99,USD,3.81,True,False,2021-12-07
+app_0707,Flux Flow,Echo Studio,Games,81.68,0.99,USD,4.50,False,False,2021-12-08
+app_0708,Galaxy Runner,Echo Studio,Entertainment,92.25,14.99,USD,3.49,False,False,2021-12-09
+app_0709,Delta Vault,Jetset Soft,Productivity,28.49,0.99,USD,3.72,True,False,2021-12-10
+app_0710,Galaxy Quest,Crimson Turtle,Health,98.00,0.99,USD,1.94,True,True,2021-12-11
+app_0711,Harbor Planner,Crimson Turtle,Productivity,89.69,4.99,USD,4.76,False,False,2021-12-12
+app_0712,Galaxy Studio,Crimson Turtle,Lifestyle,348.53,2.99,USD,3.51,False,False,2021-12-13
+app_0713,Flux Pulse,Ivyworks,Finance,258.22,14.99,USD,3.70,False,False,2021-12-14
+app_0714,Beacon Cloud,Jetset Soft,Productivity,315.45,2.99,USD,3.23,True,False,2021-12-15
+app_0715,Flux Flow,Crimson Turtle,Education,82.06,0.00,USD,1.92,False,False,2021-12-16
+app_0716,Insight Runner,Frost Nova,Utilities,26.04,1.99,USD,4.49,False,True,2021-12-17
+app_0717,Flux Guard,Crimson Turtle,Photography,342.13,1.99,USD,1.43,False,False,2021-12-18
+app_0718,Harbor Guard,Jetset Soft,Photography,45.97,4.99,USD,2.34,True,True,2021-12-19
+app_0719,Journey Pulse,Blue Orbit Labs,Finance,164.07,9.99,USD,1.58,False,True,2021-12-20
+app_0720,Harbor Studio,Delta Logic,Entertainment,313.54,1.99,USD,1.08,False,True,2021-12-21
+app_0721,Canvas Flow,Jetset Soft,Photography,245.28,4.99,USD,4.22,True,True,2021-12-22
+app_0722,Galaxy Quest,Frost Nova,Finance,13.29,0.00,USD,4.49,True,True,2021-12-23
+app_0723,Journey Pulse,Jetset Soft,Entertainment,149.64,0.00,USD,4.71,True,False,2021-12-24
+app_0724,Insight Pulse,Glow Apps,Travel,271.45,0.99,USD,1.04,False,False,2021-12-25
+app_0725,Flux Flow,Jetset Soft,Games,256.78,14.99,USD,2.42,False,False,2021-12-26
+app_0726,Canvas Guard,Crimson Turtle,Lifestyle,312.08,4.99,USD,4.25,True,True,2021-12-27
+app_0727,Beacon Cloud,Ivyworks,Games,192.26,4.99,USD,4.18,True,True,2021-12-28
+app_0728,Journey Flow,Delta Logic,Games,264.03,0.99,USD,4.99,True,False,2021-12-29
+app_0729,Journey Buddy,Delta Logic,Lifestyle,36.90,9.99,USD,3.53,True,True,2021-12-30
+app_0730,Beacon Quest,Blue Orbit Labs,Health,248.31,14.99,USD,1.61,True,False,2021-12-31
+app_0731,Harbor Flow,Autumn Byte,Entertainment,55.43,0.99,USD,4.30,True,False,2022-01-01
+app_0732,Beacon Cloud,Glow Apps,Lifestyle,210.15,9.99,USD,1.24,False,False,2022-01-02
+app_0733,Canvas Buddy,Glow Apps,Utilities,106.60,14.99,USD,2.76,True,False,2022-01-03
+app_0734,Harbor Planner,Horizon Code,Health,102.11,9.99,USD,3.65,True,False,2022-01-04
+app_0735,Galaxy Pulse,Jetset Soft,Finance,307.22,14.99,USD,3.60,False,False,2022-01-05
+app_0736,Atlas Cloud,Autumn Byte,Health,269.20,0.99,USD,4.40,False,True,2022-01-06
+app_0737,Insight Quest,Autumn Byte,Entertainment,233.47,14.99,USD,3.97,True,False,2022-01-07
+app_0738,Journey Cloud,Delta Logic,Travel,330.65,9.99,USD,1.87,True,False,2022-01-08
+app_0739,Canvas Pulse,Echo Studio,Lifestyle,347.24,9.99,USD,3.75,False,False,2022-01-09
+app_0740,Eclipse Planner,Echo Studio,Finance,256.96,9.99,USD,2.35,False,True,2022-01-10
+app_0741,Harbor Vault,Autumn Byte,Utilities,131.25,14.99,USD,4.92,False,False,2022-01-11
+app_0742,Insight Flow,Jetset Soft,Finance,217.31,0.00,USD,3.66,True,False,2022-01-12
+app_0743,Atlas Studio,Autumn Byte,Travel,162.15,9.99,USD,4.40,False,True,2022-01-13
+app_0744,Beacon Cloud,Jetset Soft,Lifestyle,10.74,0.00,USD,3.82,False,True,2022-01-14
+app_0745,Beacon Buddy,Frost Nova,Travel,277.09,9.99,USD,1.77,True,True,2022-01-15
+app_0746,Beacon Buddy,Glow Apps,Health,272.66,0.00,USD,1.80,True,True,2022-01-16
+app_0747,Beacon Flow,Blue Orbit Labs,Productivity,265.42,0.99,USD,4.21,True,False,2022-01-17
+app_0748,Harbor Flow,Jetset Soft,Photography,336.08,4.99,USD,2.06,True,False,2022-01-18
+app_0749,Journey Runner,Glow Apps,Utilities,233.78,0.00,USD,4.86,True,False,2022-01-19
+app_0750,Eclipse Quest,Glow Apps,Travel,178.11,0.00,USD,1.33,True,True,2022-01-20
+app_0751,Harbor Vault,Horizon Code,Lifestyle,236.71,9.99,USD,3.16,True,True,2022-01-21
+app_0752,Insight Buddy,Ivyworks,Entertainment,14.61,0.99,USD,2.14,False,True,2022-01-22
+app_0753,Insight Buddy,Autumn Byte,Lifestyle,74.98,0.99,USD,1.77,False,True,2022-01-23
+app_0754,Galaxy Flow,Blue Orbit Labs,Photography,343.24,0.99,USD,2.55,True,True,2022-01-24
+app_0755,Flux Planner,Horizon Code,Productivity,247.80,0.99,USD,3.40,True,True,2022-01-25
+app_0756,Insight Flow,Jetset Soft,Lifestyle,308.96,9.99,USD,2.14,True,True,2022-01-26
+app_0757,Harbor Planner,Echo Studio,Education,210.20,9.99,USD,2.68,True,True,2022-01-27
+app_0758,Journey Planner,Crimson Turtle,Lifestyle,236.09,0.99,USD,2.53,False,False,2022-01-28
+app_0759,Eclipse Runner,Echo Studio,Productivity,9.60,4.99,USD,1.53,False,True,2022-01-29
+app_0760,Flux Studio,Blue Orbit Labs,Education,152.39,14.99,USD,1.18,False,False,2022-01-30
+app_0761,Atlas Quest,Jetset Soft,Games,66.94,4.99,USD,2.92,True,True,2022-01-31
+app_0762,Insight Flow,Delta Logic,Photography,243.27,0.00,USD,2.96,False,True,2022-02-01
+app_0763,Canvas Vault,Frost Nova,Health,128.40,9.99,USD,3.49,True,False,2022-02-02
+app_0764,Galaxy Guard,Crimson Turtle,Lifestyle,190.64,2.99,USD,2.95,False,False,2022-02-03
+app_0765,Harbor Guard,Jetset Soft,Health,284.18,14.99,USD,2.39,True,True,2022-02-04
+app_0766,Insight Quest,Autumn Byte,Education,174.33,9.99,USD,3.59,False,False,2022-02-05
+app_0767,Atlas Flow,Ivyworks,Games,136.00,0.00,USD,1.77,False,False,2022-02-06
+app_0768,Flux Quest,Autumn Byte,Finance,319.11,9.99,USD,4.04,False,False,2022-02-07
+app_0769,Atlas Flow,Blue Orbit Labs,Games,54.85,2.99,USD,3.82,False,False,2022-02-08
+app_0770,Beacon Guard,Autumn Byte,Utilities,344.13,0.00,USD,1.72,False,False,2022-02-09
+app_0771,Harbor Quest,Glow Apps,Lifestyle,200.88,2.99,USD,1.58,True,True,2022-02-10
+app_0772,Eclipse Studio,Delta Logic,Health,339.15,4.99,USD,2.70,True,True,2022-02-11
+app_0773,Eclipse Runner,Frost Nova,Lifestyle,53.90,4.99,USD,1.75,True,False,2022-02-12
+app_0774,Insight Runner,Jetset Soft,Lifestyle,6.28,9.99,USD,4.90,True,True,2022-02-13
+app_0775,Harbor Planner,Crimson Turtle,Health,346.64,0.99,USD,1.70,False,False,2022-02-14
+app_0776,Canvas Planner,Glow Apps,Utilities,38.49,0.99,USD,3.84,False,True,2022-02-15
+app_0777,Galaxy Vault,Echo Studio,Lifestyle,258.22,4.99,USD,1.05,True,True,2022-02-16
+app_0778,Eclipse Flow,Jetset Soft,Entertainment,340.43,14.99,USD,3.95,True,True,2022-02-17
+app_0779,Insight Pulse,Frost Nova,Utilities,113.90,14.99,USD,1.32,False,True,2022-02-18
+app_0780,Galaxy Planner,Glow Apps,Games,320.44,0.99,USD,4.91,False,True,2022-02-19
+app_0781,Journey Runner,Echo Studio,Health,46.89,14.99,USD,4.31,True,True,2022-02-20
+app_0782,Harbor Guard,Delta Logic,Games,344.69,0.99,USD,1.68,True,False,2022-02-21
+app_0783,Harbor Studio,Ivyworks,Utilities,14.49,1.99,USD,4.51,False,False,2022-02-22
+app_0784,Harbor Quest,Frost Nova,Travel,243.86,0.00,USD,1.61,True,False,2022-02-23
+app_0785,Atlas Runner,Blue Orbit Labs,Entertainment,294.63,1.99,USD,4.43,True,True,2022-02-24
+app_0786,Flux Studio,Blue Orbit Labs,Utilities,43.59,0.00,USD,2.44,False,False,2022-02-25
+app_0787,Beacon Planner,Delta Logic,Games,171.53,2.99,USD,1.36,False,False,2022-02-26
+app_0788,Harbor Vault,Ivyworks,Utilities,176.01,2.99,USD,3.98,True,True,2022-02-27
+app_0789,Flux Guard,Horizon Code,Photography,114.34,2.99,USD,2.04,False,False,2022-02-28
+app_0790,Eclipse Flow,Crimson Turtle,Finance,103.33,1.99,USD,3.79,True,False,2022-03-01
+app_0791,Beacon Cloud,Ivyworks,Photography,232.62,2.99,USD,3.86,False,False,2022-03-02
+app_0792,Eclipse Pulse,Ivyworks,Entertainment,233.63,0.99,USD,2.11,False,False,2022-03-03
+app_0793,Canvas Cloud,Delta Logic,Finance,92.25,2.99,USD,3.20,True,True,2022-03-04
+app_0794,Journey Guard,Horizon Code,Photography,273.05,4.99,USD,1.29,True,False,2022-03-05
+app_0795,Beacon Quest,Frost Nova,Health,308.16,1.99,USD,3.52,False,False,2022-03-06
+app_0796,Flux Guard,Frost Nova,Entertainment,271.35,4.99,USD,1.15,True,False,2022-03-07
+app_0797,Delta Guard,Jetset Soft,Health,63.37,0.00,USD,4.42,False,True,2022-03-08
+app_0798,Canvas Pulse,Crimson Turtle,Productivity,263.49,0.99,USD,2.94,False,True,2022-03-09
+app_0799,Eclipse Flow,Glow Apps,Games,292.00,14.99,USD,3.14,True,False,2022-03-10
+app_0800,Harbor Flow,Crimson Turtle,Productivity,7.64,2.99,USD,2.65,False,True,2022-03-11
+app_0801,Harbor Buddy,Delta Logic,Games,57.50,9.99,USD,2.75,False,True,2022-03-12
+app_0802,Flux Guard,Autumn Byte,Finance,30.82,2.99,USD,1.30,False,False,2022-03-13
+app_0803,Harbor Vault,Horizon Code,Photography,195.96,9.99,USD,1.18,True,True,2022-03-14
+app_0804,Harbor Planner,Jetset Soft,Finance,25.37,1.99,USD,2.96,True,False,2022-03-15
+app_0805,Atlas Flow,Blue Orbit Labs,Games,76.79,14.99,USD,1.50,False,True,2022-03-16
+app_0806,Atlas Flow,Ivyworks,Entertainment,34.50,0.99,USD,3.43,True,False,2022-03-17
+app_0807,Beacon Quest,Autumn Byte,Productivity,271.78,0.00,USD,1.15,True,False,2022-03-18
+app_0808,Delta Studio,Ivyworks,Photography,92.53,14.99,USD,3.36,True,False,2022-03-19
+app_0809,Atlas Vault,Ivyworks,Photography,150.40,2.99,USD,4.51,True,True,2022-03-20
+app_0810,Canvas Flow,Crimson Turtle,Education,281.91,1.99,USD,2.41,False,True,2022-03-21
+app_0811,Beacon Quest,Blue Orbit Labs,Health,144.18,4.99,USD,1.59,False,False,2022-03-22
+app_0812,Canvas Flow,Echo Studio,Games,119.21,2.99,USD,3.00,False,True,2022-03-23
+app_0813,Journey Cloud,Horizon Code,Entertainment,237.45,9.99,USD,3.96,False,False,2022-03-24
+app_0814,Flux Flow,Frost Nova,Lifestyle,300.64,0.00,USD,1.54,False,True,2022-03-25
+app_0815,Journey Cloud,Delta Logic,Games,109.99,9.99,USD,3.81,False,True,2022-03-26
+app_0816,Insight Quest,Delta Logic,Education,293.48,2.99,USD,1.43,True,False,2022-03-27
+app_0817,Flux Vault,Jetset Soft,Lifestyle,29.79,0.99,USD,4.19,True,False,2022-03-28
+app_0818,Galaxy Studio,Echo Studio,Games,14.42,4.99,USD,2.74,False,False,2022-03-29
+app_0819,Harbor Studio,Echo Studio,Productivity,46.85,0.00,USD,2.47,False,True,2022-03-30
+app_0820,Harbor Buddy,Jetset Soft,Games,243.45,9.99,USD,2.42,True,False,2022-03-31
+app_0821,Harbor Buddy,Glow Apps,Games,127.95,9.99,USD,1.70,True,False,2022-04-01
+app_0822,Journey Quest,Ivyworks,Finance,272.05,1.99,USD,3.44,False,True,2022-04-02
+app_0823,Insight Pulse,Horizon Code,Education,340.43,4.99,USD,4.94,False,True,2022-04-03
+app_0824,Delta Studio,Autumn Byte,Games,68.51,1.99,USD,2.35,True,False,2022-04-04
+app_0825,Atlas Runner,Crimson Turtle,Photography,219.80,9.99,USD,4.88,True,False,2022-04-05
+app_0826,Canvas Vault,Jetset Soft,Games,182.61,4.99,USD,1.66,False,False,2022-04-06
+app_0827,Eclipse Flow,Horizon Code,Productivity,232.44,4.99,USD,4.33,False,True,2022-04-07
+app_0828,Flux Cloud,Frost Nova,Photography,223.89,1.99,USD,4.80,True,False,2022-04-08
+app_0829,Beacon Quest,Glow Apps,Education,298.53,1.99,USD,1.71,False,True,2022-04-09
+app_0830,Canvas Studio,Echo Studio,Health,278.31,0.99,USD,4.00,True,False,2022-04-10
+app_0831,Insight Planner,Echo Studio,Photography,129.00,0.99,USD,2.50,False,False,2022-04-11
+app_0832,Galaxy Vault,Glow Apps,Productivity,256.99,1.99,USD,1.90,False,True,2022-04-12
+app_0833,Harbor Planner,Ivyworks,Travel,70.91,0.99,USD,1.40,True,True,2022-04-13
+app_0834,Eclipse Pulse,Frost Nova,Productivity,240.12,0.00,USD,4.28,False,True,2022-04-14
+app_0835,Journey Vault,Horizon Code,Entertainment,309.92,0.00,USD,3.93,True,True,2022-04-15
+app_0836,Galaxy Cloud,Glow Apps,Games,103.36,0.00,USD,3.05,False,False,2022-04-16
+app_0837,Canvas Flow,Crimson Turtle,Education,76.54,2.99,USD,2.14,False,True,2022-04-17
+app_0838,Harbor Planner,Delta Logic,Games,109.60,4.99,USD,3.05,False,False,2022-04-18
+app_0839,Delta Runner,Blue Orbit Labs,Utilities,281.69,2.99,USD,4.29,True,True,2022-04-19
+app_0840,Beacon Pulse,Glow Apps,Finance,80.81,14.99,USD,2.02,True,False,2022-04-20
+app_0841,Eclipse Studio,Blue Orbit Labs,Games,227.09,1.99,USD,1.09,False,True,2022-04-21
+app_0842,Journey Flow,Autumn Byte,Productivity,140.82,1.99,USD,4.00,False,True,2022-04-22
+app_0843,Galaxy Pulse,Horizon Code,Lifestyle,229.55,9.99,USD,4.65,True,False,2022-04-23
+app_0844,Harbor Studio,Blue Orbit Labs,Photography,204.87,14.99,USD,2.38,True,False,2022-04-24
+app_0845,Harbor Buddy,Glow Apps,Entertainment,253.39,14.99,USD,2.64,True,True,2022-04-25
+app_0846,Delta Studio,Glow Apps,Photography,258.13,0.00,USD,4.84,False,False,2022-04-26
+app_0847,Eclipse Flow,Frost Nova,Travel,211.22,14.99,USD,3.55,True,False,2022-04-27
+app_0848,Eclipse Pulse,Ivyworks,Education,85.08,0.00,USD,2.78,True,True,2022-04-28
+app_0849,Insight Flow,Glow Apps,Health,189.01,9.99,USD,3.30,True,True,2022-04-29
+app_0850,Eclipse Studio,Blue Orbit Labs,Lifestyle,35.21,14.99,USD,1.14,True,True,2022-04-30
+app_0851,Eclipse Planner,Ivyworks,Photography,107.17,14.99,USD,4.92,True,True,2022-05-01
+app_0852,Journey Cloud,Jetset Soft,Travel,188.90,9.99,USD,1.19,False,True,2022-05-02
+app_0853,Insight Runner,Echo Studio,Education,341.91,2.99,USD,1.89,False,False,2022-05-03
+app_0854,Insight Runner,Echo Studio,Education,327.13,14.99,USD,1.99,True,False,2022-05-04
+app_0855,Beacon Planner,Frost Nova,Games,227.43,4.99,USD,4.51,True,True,2022-05-05
+app_0856,Journey Studio,Autumn Byte,Education,117.71,0.99,USD,1.47,True,False,2022-05-06
+app_0857,Beacon Quest,Frost Nova,Productivity,80.45,1.99,USD,3.00,True,True,2022-05-07
+app_0858,Canvas Runner,Ivyworks,Finance,328.42,0.00,USD,3.88,True,True,2022-05-08
+app_0859,Journey Runner,Crimson Turtle,Travel,332.75,14.99,USD,3.05,False,True,2022-05-09
+app_0860,Harbor Buddy,Frost Nova,Health,7.25,2.99,USD,1.89,True,False,2022-05-10
+app_0861,Beacon Runner,Horizon Code,Finance,64.70,14.99,USD,4.18,False,True,2022-05-11
+app_0862,Harbor Quest,Delta Logic,Finance,125.94,9.99,USD,2.39,False,True,2022-05-12
+app_0863,Canvas Flow,Blue Orbit Labs,Lifestyle,235.14,1.99,USD,1.02,True,True,2022-05-13
+app_0864,Eclipse Planner,Echo Studio,Finance,215.42,14.99,USD,4.60,True,True,2022-05-14
+app_0865,Beacon Flow,Blue Orbit Labs,Photography,12.74,2.99,USD,1.90,True,False,2022-05-15
+app_0866,Harbor Planner,Delta Logic,Travel,39.71,0.00,USD,3.95,True,False,2022-05-16
+app_0867,Galaxy Vault,Autumn Byte,Photography,266.45,14.99,USD,2.89,True,True,2022-05-17
+app_0868,Beacon Runner,Delta Logic,Health,210.51,0.99,USD,1.48,False,True,2022-05-18
+app_0869,Galaxy Flow,Autumn Byte,Utilities,106.22,9.99,USD,4.22,True,False,2022-05-19
+app_0870,Flux Cloud,Frost Nova,Productivity,177.76,2.99,USD,1.05,False,True,2022-05-20
+app_0871,Atlas Pulse,Horizon Code,Utilities,326.58,4.99,USD,4.40,False,False,2022-05-21
+app_0872,Canvas Planner,Glow Apps,Finance,325.09,0.00,USD,2.74,False,True,2022-05-22
+app_0873,Flux Flow,Echo Studio,Finance,145.85,9.99,USD,2.19,False,True,2022-05-23
+app_0874,Beacon Flow,Echo Studio,Productivity,307.75,1.99,USD,1.25,True,False,2022-05-24
+app_0875,Beacon Vault,Autumn Byte,Lifestyle,183.72,2.99,USD,4.85,False,False,2022-05-25
+app_0876,Flux Vault,Crimson Turtle,Travel,97.52,14.99,USD,4.58,False,True,2022-05-26
+app_0877,Flux Buddy,Ivyworks,Utilities,206.84,14.99,USD,3.50,True,True,2022-05-27
+app_0878,Journey Buddy,Crimson Turtle,Travel,246.05,1.99,USD,2.71,True,True,2022-05-28
+app_0879,Journey Vault,Jetset Soft,Entertainment,306.19,0.00,USD,1.97,False,True,2022-05-29
+app_0880,Beacon Pulse,Jetset Soft,Photography,69.50,9.99,USD,1.39,False,True,2022-05-30
+app_0881,Galaxy Runner,Frost Nova,Photography,232.23,2.99,USD,2.83,False,False,2022-05-31
+app_0882,Delta Studio,Ivyworks,Entertainment,218.84,9.99,USD,1.74,True,True,2022-06-01
+app_0883,Beacon Planner,Horizon Code,Productivity,237.41,9.99,USD,2.13,False,False,2022-06-02
+app_0884,Journey Cloud,Glow Apps,Games,162.82,0.99,USD,1.66,False,False,2022-06-03
+app_0885,Delta Quest,Frost Nova,Education,144.45,1.99,USD,1.79,False,True,2022-06-04
+app_0886,Atlas Quest,Delta Logic,Travel,311.22,14.99,USD,2.38,True,True,2022-06-05
+app_0887,Harbor Planner,Delta Logic,Utilities,17.45,9.99,USD,3.31,True,True,2022-06-06
+app_0888,Eclipse Studio,Delta Logic,Travel,267.96,2.99,USD,2.61,False,False,2022-06-07
+app_0889,Beacon Studio,Frost Nova,Photography,186.15,4.99,USD,4.31,True,True,2022-06-08
+app_0890,Galaxy Cloud,Jetset Soft,Entertainment,64.91,0.00,USD,3.86,False,False,2022-06-09
+app_0891,Atlas Runner,Jetset Soft,Travel,94.65,2.99,USD,4.65,True,False,2022-06-10
+app_0892,Eclipse Pulse,Frost Nova,Utilities,46.95,0.99,USD,2.77,False,True,2022-06-11
+app_0893,Delta Runner,Blue Orbit Labs,Education,60.80,4.99,USD,2.01,False,False,2022-06-12
+app_0894,Harbor Guard,Delta Logic,Education,167.40,14.99,USD,3.31,False,True,2022-06-13
+app_0895,Beacon Guard,Echo Studio,Productivity,149.32,0.00,USD,1.66,False,False,2022-06-14
+app_0896,Eclipse Cloud,Blue Orbit Labs,Productivity,15.54,0.00,USD,4.81,True,False,2022-06-15
+app_0897,Eclipse Pulse,Jetset Soft,Utilities,42.66,2.99,USD,3.07,False,True,2022-06-16
+app_0898,Insight Pulse,Jetset Soft,Games,118.23,0.00,USD,1.95,True,False,2022-06-17
+app_0899,Insight Flow,Horizon Code,Travel,222.13,0.99,USD,1.59,True,False,2022-06-18
+app_0900,Beacon Runner,Blue Orbit Labs,Utilities,200.32,2.99,USD,2.22,False,True,2022-06-19
+app_0901,Insight Guard,Autumn Byte,Health,107.42,1.99,USD,3.63,True,False,2022-06-20
+app_0902,Eclipse Runner,Glow Apps,Entertainment,228.38,1.99,USD,1.14,True,False,2022-06-21
+app_0903,Insight Studio,Delta Logic,Travel,76.86,0.00,USD,3.08,False,True,2022-06-22
+app_0904,Harbor Flow,Autumn Byte,Travel,317.38,0.99,USD,4.41,True,False,2022-06-23
+app_0905,Galaxy Flow,Delta Logic,Lifestyle,157.89,9.99,USD,4.87,True,True,2022-06-24
+app_0906,Insight Studio,Ivyworks,Productivity,40.31,1.99,USD,4.97,True,True,2022-06-25
+app_0907,Atlas Cloud,Blue Orbit Labs,Travel,250.54,14.99,USD,3.93,False,True,2022-06-26
+app_0908,Canvas Buddy,Ivyworks,Lifestyle,248.49,9.99,USD,1.13,True,False,2022-06-27
+app_0909,Canvas Flow,Crimson Turtle,Photography,257.70,14.99,USD,3.71,True,True,2022-06-28
+app_0910,Journey Cloud,Blue Orbit Labs,Health,324.75,1.99,USD,1.79,False,True,2022-06-29
+app_0911,Journey Studio,Crimson Turtle,Finance,115.83,2.99,USD,2.64,True,True,2022-06-30
+app_0912,Atlas Studio,Frost Nova,Lifestyle,84.04,4.99,USD,2.05,False,True,2022-07-01
+app_0913,Beacon Guard,Frost Nova,Education,145.90,9.99,USD,1.33,True,False,2022-07-02
+app_0914,Eclipse Vault,Crimson Turtle,Education,300.48,0.99,USD,2.55,True,True,2022-07-03
+app_0915,Journey Buddy,Frost Nova,Health,245.90,0.99,USD,1.48,True,True,2022-07-04
+app_0916,Insight Pulse,Crimson Turtle,Lifestyle,61.09,2.99,USD,4.28,True,True,2022-07-05
+app_0917,Canvas Studio,Delta Logic,Health,30.82,0.99,USD,3.43,True,True,2022-07-06
+app_0918,Canvas Runner,Glow Apps,Lifestyle,37.37,14.99,USD,1.94,True,False,2022-07-07
+app_0919,Delta Studio,Horizon Code,Games,170.11,0.99,USD,3.62,True,False,2022-07-08
+app_0920,Harbor Studio,Ivyworks,Education,192.05,9.99,USD,2.67,True,False,2022-07-09
+app_0921,Atlas Pulse,Echo Studio,Utilities,15.82,4.99,USD,1.96,False,True,2022-07-10
+app_0922,Galaxy Flow,Autumn Byte,Entertainment,111.20,1.99,USD,3.93,False,False,2022-07-11
+app_0923,Flux Vault,Jetset Soft,Health,329.57,0.00,USD,4.17,False,True,2022-07-12
+app_0924,Beacon Flow,Blue Orbit Labs,Photography,241.16,0.00,USD,1.91,True,False,2022-07-13
+app_0925,Galaxy Planner,Glow Apps,Finance,160.07,9.99,USD,3.90,False,True,2022-07-14
+app_0926,Galaxy Quest,Frost Nova,Education,146.52,4.99,USD,4.42,False,False,2022-07-15
+app_0927,Journey Pulse,Frost Nova,Photography,93.11,1.99,USD,4.54,True,True,2022-07-16
+app_0928,Journey Pulse,Blue Orbit Labs,Productivity,170.66,4.99,USD,2.38,True,False,2022-07-17
+app_0929,Beacon Planner,Autumn Byte,Health,83.76,4.99,USD,3.66,True,False,2022-07-18
+app_0930,Galaxy Pulse,Ivyworks,Finance,189.83,9.99,USD,5.00,True,True,2022-07-19
+app_0931,Insight Buddy,Echo Studio,Utilities,87.40,4.99,USD,1.91,True,False,2022-07-20
+app_0932,Eclipse Planner,Blue Orbit Labs,Education,274.47,1.99,USD,4.02,False,True,2022-07-21
+app_0933,Delta Pulse,Delta Logic,Finance,114.80,2.99,USD,4.50,False,True,2022-07-22
+app_0934,Eclipse Flow,Horizon Code,Education,29.27,2.99,USD,1.07,True,True,2022-07-23
+app_0935,Insight Flow,Glow Apps,Lifestyle,15.60,2.99,USD,2.68,True,True,2022-07-24
+app_0936,Canvas Cloud,Frost Nova,Lifestyle,215.84,4.99,USD,4.01,True,False,2022-07-25
+app_0937,Delta Buddy,Blue Orbit Labs,Health,211.11,0.00,USD,2.15,False,False,2022-07-26
+app_0938,Beacon Planner,Blue Orbit Labs,Productivity,139.27,0.00,USD,1.21,False,True,2022-07-27
+app_0939,Eclipse Quest,Blue Orbit Labs,Games,138.11,9.99,USD,4.07,False,True,2022-07-28
+app_0940,Delta Buddy,Blue Orbit Labs,Games,248.36,2.99,USD,2.20,False,True,2022-07-29
+app_0941,Harbor Buddy,Jetset Soft,Lifestyle,249.45,4.99,USD,3.35,True,True,2022-07-30
+app_0942,Harbor Cloud,Autumn Byte,Entertainment,310.70,9.99,USD,4.61,False,False,2022-07-31
+app_0943,Delta Vault,Blue Orbit Labs,Education,120.20,9.99,USD,1.91,False,True,2022-08-01
+app_0944,Delta Flow,Frost Nova,Health,319.30,9.99,USD,3.55,True,True,2022-08-02
+app_0945,Flux Quest,Autumn Byte,Games,338.86,1.99,USD,4.61,False,False,2022-08-03
+app_0946,Insight Quest,Jetset Soft,Games,152.54,14.99,USD,2.47,False,True,2022-08-04
+app_0947,Beacon Quest,Frost Nova,Finance,282.66,0.00,USD,3.80,False,True,2022-08-05
+app_0948,Beacon Quest,Echo Studio,Lifestyle,163.47,4.99,USD,2.00,True,False,2022-08-06
+app_0949,Beacon Planner,Glow Apps,Health,249.73,14.99,USD,3.19,False,True,2022-08-07
+app_0950,Atlas Studio,Echo Studio,Travel,340.47,0.00,USD,3.77,True,True,2022-08-08
+app_0951,Delta Runner,Ivyworks,Finance,79.55,0.00,USD,3.95,False,False,2022-08-09
+app_0952,Atlas Quest,Crimson Turtle,Entertainment,220.51,2.99,USD,3.36,False,True,2022-08-10
+app_0953,Eclipse Pulse,Frost Nova,Games,299.61,14.99,USD,1.46,False,True,2022-08-11
+app_0954,Galaxy Cloud,Echo Studio,Health,340.83,0.99,USD,1.32,True,True,2022-08-12
+app_0955,Insight Quest,Blue Orbit Labs,Health,121.63,1.99,USD,3.36,False,False,2022-08-13
+app_0956,Delta Flow,Jetset Soft,Health,288.03,1.99,USD,4.84,True,False,2022-08-14
+app_0957,Canvas Pulse,Delta Logic,Entertainment,151.88,9.99,USD,1.73,True,True,2022-08-15
+app_0958,Flux Flow,Autumn Byte,Education,133.92,1.99,USD,1.08,False,True,2022-08-16
+app_0959,Harbor Guard,Delta Logic,Education,84.17,4.99,USD,3.57,True,False,2022-08-17
+app_0960,Journey Runner,Blue Orbit Labs,Lifestyle,27.84,0.99,USD,3.32,True,True,2022-08-18
+app_0961,Insight Guard,Jetset Soft,Health,194.25,2.99,USD,3.11,True,False,2022-08-19
+app_0962,Journey Vault,Echo Studio,Games,142.25,9.99,USD,4.86,True,True,2022-08-20
+app_0963,Flux Cloud,Blue Orbit Labs,Finance,242.43,9.99,USD,1.33,True,True,2022-08-21
+app_0964,Eclipse Runner,Glow Apps,Productivity,107.74,1.99,USD,2.87,True,True,2022-08-22
+app_0965,Journey Quest,Blue Orbit Labs,Utilities,249.22,0.00,USD,2.84,True,False,2022-08-23
+app_0966,Insight Pulse,Glow Apps,Entertainment,297.07,0.00,USD,4.41,False,False,2022-08-24
+app_0967,Atlas Guard,Glow Apps,Entertainment,59.21,0.00,USD,3.65,False,False,2022-08-25
+app_0968,Atlas Planner,Autumn Byte,Entertainment,8.40,9.99,USD,4.61,True,False,2022-08-26
+app_0969,Journey Planner,Blue Orbit Labs,Finance,19.45,14.99,USD,1.52,True,True,2022-08-27
+app_0970,Galaxy Planner,Frost Nova,Productivity,53.44,4.99,USD,1.22,False,False,2022-08-28
+app_0971,Atlas Flow,Echo Studio,Productivity,17.88,2.99,USD,4.02,True,False,2022-08-29
+app_0972,Galaxy Cloud,Jetset Soft,Education,96.07,0.00,USD,2.02,True,True,2022-08-30
+app_0973,Eclipse Vault,Blue Orbit Labs,Health,49.33,0.99,USD,3.75,True,False,2022-08-31
+app_0974,Insight Runner,Frost Nova,Education,157.50,2.99,USD,4.94,False,False,2022-09-01
+app_0975,Journey Planner,Blue Orbit Labs,Education,180.95,0.99,USD,3.65,True,True,2022-09-02
+app_0976,Harbor Vault,Blue Orbit Labs,Utilities,332.65,0.00,USD,3.39,True,True,2022-09-03
+app_0977,Harbor Cloud,Crimson Turtle,Photography,154.79,0.00,USD,3.64,True,False,2022-09-04
+app_0978,Insight Guard,Delta Logic,Lifestyle,222.21,2.99,USD,2.57,True,False,2022-09-05
+app_0979,Atlas Runner,Glow Apps,Utilities,34.72,2.99,USD,4.32,True,True,2022-09-06
+app_0980,Galaxy Runner,Blue Orbit Labs,Utilities,102.01,1.99,USD,1.53,False,False,2022-09-07
+app_0981,Delta Planner,Blue Orbit Labs,Education,190.08,0.00,USD,2.72,True,True,2022-09-08
+app_0982,Harbor Guard,Glow Apps,Finance,237.41,0.99,USD,4.51,True,True,2022-09-09
+app_0983,Eclipse Runner,Horizon Code,Finance,340.16,0.99,USD,3.13,False,True,2022-09-10
+app_0984,Galaxy Runner,Ivyworks,Health,20.29,9.99,USD,2.45,True,True,2022-09-11
+app_0985,Delta Buddy,Blue Orbit Labs,Productivity,256.81,0.00,USD,3.18,False,False,2022-09-12
+app_0986,Flux Flow,Glow Apps,Travel,299.48,4.99,USD,4.88,True,False,2022-09-13
+app_0987,Galaxy Pulse,Crimson Turtle,Utilities,335.16,0.00,USD,1.17,False,True,2022-09-14
+app_0988,Canvas Quest,Autumn Byte,Lifestyle,29.44,0.99,USD,3.95,True,True,2022-09-15
+app_0989,Galaxy Pulse,Echo Studio,Utilities,248.14,1.99,USD,3.05,False,False,2022-09-16
+app_0990,Flux Cloud,Ivyworks,Entertainment,87.36,0.99,USD,4.06,True,False,2022-09-17
+app_0991,Flux Cloud,Jetset Soft,Games,264.00,0.99,USD,4.62,True,False,2022-09-18
+app_0992,Eclipse Quest,Horizon Code,Productivity,112.16,2.99,USD,2.36,False,False,2022-09-19
+app_0993,Beacon Pulse,Horizon Code,Games,287.33,2.99,USD,1.07,True,True,2022-09-20
+app_0994,Eclipse Guard,Ivyworks,Games,218.70,9.99,USD,3.34,False,True,2022-09-21
+app_0995,Canvas Quest,Crimson Turtle,Health,56.24,4.99,USD,3.62,False,False,2022-09-22
+app_0996,Canvas Flow,Crimson Turtle,Education,297.74,4.99,USD,2.43,True,False,2022-09-23
+app_0997,Flux Pulse,Frost Nova,Lifestyle,240.66,0.99,USD,3.89,False,True,2022-09-24
+app_0998,Beacon Guard,Echo Studio,Utilities,304.31,0.99,USD,1.77,True,True,2022-09-25
+app_0999,Insight Studio,Crimson Turtle,Health,288.26,0.99,USD,1.61,False,True,2022-09-26
+app_1000,Flux Cloud,Horizon Code,Education,98.44,4.99,USD,3.60,True,True,2022-09-27
+app_1001,Galaxy Cloud,Crimson Turtle,Entertainment,178.36,1.99,USD,2.12,False,True,2022-09-28
+app_1002,Atlas Planner,Horizon Code,Utilities,36.28,1.99,USD,3.32,True,True,2022-09-29
+app_1003,Galaxy Buddy,Autumn Byte,Photography,272.18,1.99,USD,4.33,True,True,2022-09-30
+app_1004,Delta Planner,Crimson Turtle,Entertainment,315.99,0.99,USD,1.13,True,True,2022-10-01
+app_1005,Journey Guard,Glow Apps,Lifestyle,343.22,14.99,USD,3.03,True,False,2022-10-02
+app_1006,Harbor Studio,Blue Orbit Labs,Games,121.78,2.99,USD,2.71,True,False,2022-10-03
+app_1007,Harbor Planner,Crimson Turtle,Education,20.57,0.00,USD,4.59,True,True,2022-10-04
+app_1008,Delta Flow,Ivyworks,Finance,124.29,9.99,USD,1.39,False,False,2022-10-05
+app_1009,Flux Cloud,Jetset Soft,Utilities,297.04,14.99,USD,3.08,True,True,2022-10-06
+app_1010,Harbor Pulse,Ivyworks,Education,176.89,0.00,USD,2.86,False,True,2022-10-07
+app_1011,Galaxy Planner,Ivyworks,Health,210.79,2.99,USD,1.82,False,False,2022-10-08
+app_1012,Beacon Runner,Autumn Byte,Health,26.12,0.99,USD,3.61,True,True,2022-10-09
+app_1013,Eclipse Studio,Autumn Byte,Entertainment,332.86,2.99,USD,4.27,True,True,2022-10-10
+app_1014,Journey Planner,Blue Orbit Labs,Health,315.33,2.99,USD,2.05,True,True,2022-10-11
+app_1015,Journey Buddy,Ivyworks,Entertainment,237.03,2.99,USD,4.65,True,True,2022-10-12
+app_1016,Beacon Vault,Autumn Byte,Photography,196.23,0.99,USD,4.68,False,False,2022-10-13
+app_1017,Beacon Flow,Glow Apps,Health,132.11,0.00,USD,2.19,False,True,2022-10-14
+app_1018,Atlas Runner,Horizon Code,Productivity,159.59,1.99,USD,1.04,True,False,2022-10-15
+app_1019,Atlas Vault,Crimson Turtle,Utilities,261.27,4.99,USD,1.03,True,False,2022-10-16
+app_1020,Eclipse Cloud,Echo Studio,Health,11.52,2.99,USD,4.74,True,True,2022-10-17
+app_1021,Delta Flow,Ivyworks,Photography,181.55,9.99,USD,1.80,False,False,2022-10-18
+app_1022,Insight Guard,Frost Nova,Photography,301.48,1.99,USD,4.69,False,False,2022-10-19
+app_1023,Insight Pulse,Echo Studio,Finance,99.43,0.99,USD,4.21,False,True,2022-10-20
+app_1024,Eclipse Cloud,Blue Orbit Labs,Utilities,97.96,0.00,USD,4.43,False,True,2022-10-21
+app_1025,Flux Runner,Jetset Soft,Utilities,306.89,1.99,USD,3.15,False,False,2022-10-22
+app_1026,Journey Runner,Ivyworks,Finance,65.14,14.99,USD,1.23,True,False,2022-10-23
+app_1027,Journey Runner,Delta Logic,Health,314.39,9.99,USD,1.43,True,False,2022-10-24
+app_1028,Galaxy Pulse,Glow Apps,Lifestyle,260.66,2.99,USD,4.02,False,False,2022-10-25
+app_1029,Delta Studio,Ivyworks,Photography,109.44,0.00,USD,2.13,True,False,2022-10-26
+app_1030,Harbor Vault,Glow Apps,Productivity,40.37,4.99,USD,2.26,False,True,2022-10-27
+app_1031,Insight Pulse,Delta Logic,Entertainment,209.70,0.99,USD,2.38,True,True,2022-10-28
+app_1032,Flux Planner,Echo Studio,Utilities,245.52,4.99,USD,4.84,True,False,2022-10-29
+app_1033,Harbor Cloud,Glow Apps,Photography,110.73,2.99,USD,3.36,False,False,2022-10-30
+app_1034,Insight Guard,Echo Studio,Utilities,188.43,2.99,USD,3.35,True,True,2022-10-31
+app_1035,Harbor Runner,Crimson Turtle,Entertainment,52.48,4.99,USD,3.17,False,True,2022-11-01
+app_1036,Atlas Studio,Horizon Code,Utilities,270.13,0.99,USD,1.67,False,False,2022-11-02
+app_1037,Flux Pulse,Ivyworks,Productivity,275.52,0.00,USD,2.12,False,False,2022-11-03
+app_1038,Harbor Flow,Ivyworks,Lifestyle,277.41,4.99,USD,1.58,False,True,2022-11-04
+app_1039,Insight Quest,Ivyworks,Productivity,290.15,4.99,USD,2.92,True,True,2022-11-05
+app_1040,Flux Runner,Echo Studio,Photography,305.15,0.00,USD,4.11,False,True,2022-11-06
+app_1041,Harbor Guard,Autumn Byte,Photography,346.35,14.99,USD,2.94,False,True,2022-11-07
+app_1042,Atlas Buddy,Horizon Code,Finance,307.71,14.99,USD,4.05,True,True,2022-11-08
+app_1043,Atlas Studio,Autumn Byte,Health,243.36,9.99,USD,1.30,True,False,2022-11-09
+app_1044,Galaxy Cloud,Echo Studio,Productivity,171.33,9.99,USD,1.94,False,False,2022-11-10
+app_1045,Flux Quest,Glow Apps,Health,24.97,2.99,USD,1.86,True,False,2022-11-11
+app_1046,Canvas Studio,Autumn Byte,Health,33.57,14.99,USD,2.78,False,False,2022-11-12
+app_1047,Atlas Quest,Autumn Byte,Lifestyle,186.18,14.99,USD,2.88,False,False,2022-11-13
+app_1048,Flux Studio,Frost Nova,Finance,263.83,4.99,USD,3.27,True,False,2022-11-14
+app_1049,Galaxy Buddy,Autumn Byte,Productivity,50.92,0.99,USD,1.24,False,False,2022-11-15
+app_1050,Journey Studio,Delta Logic,Health,93.11,14.99,USD,1.50,True,True,2022-11-16
+app_1051,Delta Pulse,Crimson Turtle,Games,106.92,0.00,USD,3.06,False,True,2022-11-17
+app_1052,Eclipse Runner,Ivyworks,Lifestyle,179.31,9.99,USD,3.27,False,False,2022-11-18
+app_1053,Delta Runner,Frost Nova,Productivity,286.53,0.99,USD,2.55,True,False,2022-11-19
+app_1054,Insight Planner,Horizon Code,Travel,5.36,14.99,USD,4.34,True,False,2022-11-20
+app_1055,Harbor Vault,Ivyworks,Games,231.90,4.99,USD,1.19,False,True,2022-11-21
+app_1056,Insight Planner,Crimson Turtle,Health,162.97,0.00,USD,4.98,False,False,2022-11-22
+app_1057,Flux Quest,Echo Studio,Travel,227.15,4.99,USD,4.95,True,True,2022-11-23
+app_1058,Journey Pulse,Horizon Code,Productivity,122.66,0.00,USD,1.94,False,True,2022-11-24
+app_1059,Eclipse Runner,Frost Nova,Productivity,171.55,2.99,USD,3.32,False,False,2022-11-25
+app_1060,Canvas Runner,Delta Logic,Travel,209.27,4.99,USD,3.22,False,True,2022-11-26
+app_1061,Eclipse Pulse,Ivyworks,Lifestyle,347.25,9.99,USD,4.76,False,False,2022-11-27
+app_1062,Delta Runner,Horizon Code,Games,134.05,0.99,USD,2.37,False,True,2022-11-28
+app_1063,Atlas Pulse,Glow Apps,Health,290.23,9.99,USD,4.04,True,True,2022-11-29
+app_1064,Journey Cloud,Horizon Code,Health,64.24,14.99,USD,3.68,True,False,2022-11-30
+app_1065,Delta Buddy,Crimson Turtle,Health,47.17,4.99,USD,2.85,True,True,2022-12-01
+app_1066,Journey Studio,Glow Apps,Photography,187.91,2.99,USD,1.50,False,False,2022-12-02
+app_1067,Canvas Pulse,Blue Orbit Labs,Lifestyle,78.18,0.99,USD,3.73,True,False,2022-12-03
+app_1068,Delta Runner,Delta Logic,Education,335.74,4.99,USD,1.01,True,True,2022-12-04
+app_1069,Beacon Buddy,Crimson Turtle,Utilities,80.12,0.99,USD,2.21,False,True,2022-12-05
+app_1070,Galaxy Runner,Frost Nova,Photography,92.18,1.99,USD,1.24,False,True,2022-12-06
+app_1071,Canvas Studio,Blue Orbit Labs,Productivity,183.54,14.99,USD,3.03,False,True,2022-12-07
+app_1072,Insight Quest,Jetset Soft,Games,309.03,4.99,USD,4.20,False,False,2022-12-08
+app_1073,Atlas Buddy,Blue Orbit Labs,Travel,254.05,9.99,USD,4.96,False,True,2022-12-09
+app_1074,Canvas Quest,Autumn Byte,Photography,312.66,0.00,USD,1.81,True,False,2022-12-10
+app_1075,Atlas Vault,Blue Orbit Labs,Education,20.56,9.99,USD,4.90,False,False,2022-12-11
+app_1076,Eclipse Quest,Jetset Soft,Productivity,63.53,2.99,USD,1.62,False,True,2022-12-12
+app_1077,Delta Studio,Glow Apps,Health,248.76,2.99,USD,2.84,True,True,2022-12-13
+app_1078,Atlas Studio,Delta Logic,Photography,10.80,4.99,USD,4.63,True,False,2022-12-14
+app_1079,Delta Flow,Horizon Code,Finance,240.98,0.00,USD,1.96,False,True,2022-12-15
+app_1080,Galaxy Quest,Ivyworks,Travel,159.51,1.99,USD,1.49,False,True,2022-12-16
+app_1081,Insight Flow,Glow Apps,Finance,236.93,0.00,USD,3.36,True,True,2022-12-17
+app_1082,Canvas Pulse,Delta Logic,Education,268.72,1.99,USD,4.23,False,True,2022-12-18
+app_1083,Insight Flow,Blue Orbit Labs,Photography,123.94,4.99,USD,2.68,True,False,2022-12-19
+app_1084,Insight Guard,Jetset Soft,Games,293.71,2.99,USD,1.48,False,False,2022-12-20
+app_1085,Eclipse Pulse,Delta Logic,Health,285.67,0.99,USD,1.56,True,True,2022-12-21
+app_1086,Journey Planner,Glow Apps,Productivity,162.07,9.99,USD,2.00,True,True,2022-12-22
+app_1087,Delta Runner,Blue Orbit Labs,Entertainment,69.45,2.99,USD,3.86,True,True,2022-12-23
+app_1088,Atlas Flow,Echo Studio,Games,14.48,14.99,USD,4.87,False,False,2022-12-24
+app_1089,Flux Planner,Delta Logic,Productivity,307.57,0.00,USD,4.87,False,True,2022-12-25
+app_1090,Journey Flow,Frost Nova,Health,346.01,1.99,USD,4.68,True,True,2022-12-26
+app_1091,Insight Guard,Echo Studio,Lifestyle,69.47,1.99,USD,3.51,True,False,2022-12-27
+app_1092,Insight Vault,Jetset Soft,Entertainment,85.89,2.99,USD,4.67,False,False,2022-12-28
+app_1093,Atlas Vault,Delta Logic,Entertainment,218.54,9.99,USD,3.87,True,True,2022-12-29
+app_1094,Flux Flow,Jetset Soft,Lifestyle,325.66,2.99,USD,3.23,False,False,2022-12-30
+app_1095,Galaxy Buddy,Echo Studio,Finance,43.56,0.00,USD,1.10,False,True,2022-12-31
+app_1096,Canvas Guard,Autumn Byte,Lifestyle,21.62,1.99,USD,1.25,True,False,2023-01-01
+app_1097,Eclipse Vault,Horizon Code,Photography,327.18,9.99,USD,4.17,False,True,2023-01-02
+app_1098,Atlas Planner,Autumn Byte,Utilities,202.53,1.99,USD,4.28,True,True,2023-01-03
+app_1099,Eclipse Guard,Echo Studio,Travel,127.18,0.99,USD,2.54,False,False,2023-01-04
+app_1100,Insight Studio,Crimson Turtle,Education,180.13,4.99,USD,2.83,True,False,2023-01-05
+app_1101,Beacon Runner,Crimson Turtle,Health,45.36,4.99,USD,4.46,False,False,2023-01-06
+app_1102,Galaxy Planner,Glow Apps,Health,327.02,0.99,USD,3.21,False,True,2023-01-07
+app_1103,Galaxy Studio,Glow Apps,Utilities,333.30,2.99,USD,3.92,True,False,2023-01-08
+app_1104,Flux Vault,Delta Logic,Travel,320.93,1.99,USD,1.93,False,True,2023-01-09
+app_1105,Delta Planner,Crimson Turtle,Finance,317.60,2.99,USD,1.11,False,False,2023-01-10
+app_1106,Galaxy Studio,Delta Logic,Health,293.22,9.99,USD,4.62,False,True,2023-01-11
+app_1107,Beacon Vault,Frost Nova,Education,108.16,0.00,USD,1.07,True,True,2023-01-12
+app_1108,Beacon Vault,Jetset Soft,Games,131.44,0.00,USD,1.39,True,True,2023-01-13
+app_1109,Delta Studio,Frost Nova,Finance,146.06,1.99,USD,4.76,True,True,2023-01-14
+app_1110,Beacon Vault,Frost Nova,Lifestyle,142.21,2.99,USD,2.26,False,False,2023-01-15
+app_1111,Canvas Vault,Horizon Code,Entertainment,257.81,2.99,USD,4.23,True,False,2023-01-16
+app_1112,Eclipse Vault,Autumn Byte,Utilities,81.87,4.99,USD,2.88,False,True,2023-01-17
+app_1113,Eclipse Runner,Frost Nova,Utilities,82.57,4.99,USD,3.17,False,True,2023-01-18
+app_1114,Eclipse Guard,Ivyworks,Finance,296.20,4.99,USD,2.55,False,True,2023-01-19
+app_1115,Insight Quest,Ivyworks,Health,248.66,0.99,USD,1.01,False,False,2023-01-20
+app_1116,Beacon Pulse,Autumn Byte,Education,52.11,2.99,USD,4.08,True,True,2023-01-21
+app_1117,Delta Vault,Autumn Byte,Utilities,310.31,14.99,USD,4.17,False,True,2023-01-22
+app_1118,Canvas Quest,Jetset Soft,Games,124.46,0.99,USD,4.98,False,False,2023-01-23
+app_1119,Eclipse Planner,Delta Logic,Photography,50.93,0.00,USD,1.20,True,False,2023-01-24
+app_1120,Eclipse Pulse,Blue Orbit Labs,Entertainment,121.15,0.00,USD,4.72,True,False,2023-01-25
+app_1121,Delta Guard,Autumn Byte,Health,183.27,14.99,USD,4.85,True,False,2023-01-26
+app_1122,Atlas Guard,Autumn Byte,Utilities,58.97,0.99,USD,1.30,True,False,2023-01-27
+app_1123,Eclipse Flow,Delta Logic,Finance,60.58,9.99,USD,4.40,True,False,2023-01-28
+app_1124,Flux Pulse,Horizon Code,Productivity,161.13,4.99,USD,3.43,True,True,2023-01-29
+app_1125,Atlas Studio,Horizon Code,Finance,186.74,14.99,USD,1.60,True,True,2023-01-30
+app_1126,Galaxy Quest,Autumn Byte,Health,199.97,1.99,USD,2.53,True,True,2023-01-31
+app_1127,Delta Planner,Frost Nova,Entertainment,5.58,2.99,USD,2.45,False,True,2023-02-01
+app_1128,Harbor Flow,Blue Orbit Labs,Lifestyle,89.44,14.99,USD,4.15,False,False,2023-02-02
+app_1129,Flux Guard,Delta Logic,Education,42.91,9.99,USD,1.24,False,True,2023-02-03
+app_1130,Eclipse Guard,Crimson Turtle,Health,229.20,0.00,USD,4.35,True,True,2023-02-04
+app_1131,Atlas Cloud,Horizon Code,Productivity,199.16,9.99,USD,2.59,True,False,2023-02-05
+app_1132,Beacon Flow,Echo Studio,Travel,130.33,2.99,USD,4.80,True,False,2023-02-06
+app_1133,Insight Vault,Frost Nova,Games,71.59,0.99,USD,3.46,True,True,2023-02-07
+app_1134,Atlas Pulse,Blue Orbit Labs,Finance,169.51,2.99,USD,3.27,True,False,2023-02-08
+app_1135,Flux Studio,Delta Logic,Utilities,158.27,1.99,USD,1.96,True,False,2023-02-09
+app_1136,Beacon Cloud,Glow Apps,Health,28.69,9.99,USD,3.49,True,False,2023-02-10
+app_1137,Galaxy Studio,Blue Orbit Labs,Education,81.23,2.99,USD,4.06,True,True,2023-02-11
+app_1138,Insight Quest,Crimson Turtle,Lifestyle,20.67,2.99,USD,2.99,False,True,2023-02-12
+app_1139,Galaxy Buddy,Autumn Byte,Education,116.73,4.99,USD,4.44,True,False,2023-02-13
+app_1140,Beacon Buddy,Jetset Soft,Finance,203.55,1.99,USD,3.69,False,False,2023-02-14
+app_1141,Journey Guard,Horizon Code,Games,336.05,0.99,USD,3.68,False,True,2023-02-15
+app_1142,Galaxy Pulse,Autumn Byte,Games,262.62,9.99,USD,4.91,True,False,2023-02-16
+app_1143,Flux Planner,Jetset Soft,Photography,76.21,0.99,USD,2.52,True,True,2023-02-17
+app_1144,Insight Flow,Frost Nova,Productivity,289.72,9.99,USD,1.94,True,False,2023-02-18
+app_1145,Journey Flow,Blue Orbit Labs,Lifestyle,232.61,2.99,USD,2.31,True,True,2023-02-19
+app_1146,Harbor Buddy,Autumn Byte,Finance,177.08,4.99,USD,2.67,False,False,2023-02-20
+app_1147,Beacon Studio,Crimson Turtle,Health,255.36,0.99,USD,3.09,True,True,2023-02-21
+app_1148,Journey Planner,Frost Nova,Entertainment,59.13,1.99,USD,3.18,False,True,2023-02-22
+app_1149,Canvas Vault,Jetset Soft,Health,106.64,0.99,USD,2.09,True,True,2023-02-23
+app_1150,Delta Quest,Crimson Turtle,Finance,253.26,0.99,USD,2.55,True,True,2023-02-24
+app_1151,Flux Cloud,Delta Logic,Health,99.87,2.99,USD,3.71,True,False,2023-02-25
+app_1152,Canvas Runner,Jetset Soft,Finance,185.74,4.99,USD,1.05,False,False,2023-02-26
+app_1153,Galaxy Cloud,Jetset Soft,Travel,50.56,14.99,USD,2.12,False,True,2023-02-27
+app_1154,Eclipse Buddy,Glow Apps,Education,182.19,14.99,USD,2.92,False,False,2023-02-28
+app_1155,Harbor Cloud,Glow Apps,Travel,86.16,1.99,USD,4.98,False,False,2023-03-01
+app_1156,Delta Planner,Glow Apps,Education,118.63,4.99,USD,3.90,False,True,2023-03-02
+app_1157,Atlas Runner,Delta Logic,Entertainment,150.63,1.99,USD,1.30,False,False,2023-03-03
+app_1158,Harbor Vault,Horizon Code,Photography,280.77,14.99,USD,4.42,False,False,2023-03-04
+app_1159,Flux Studio,Horizon Code,Photography,204.51,2.99,USD,2.30,True,True,2023-03-05
+app_1160,Insight Guard,Glow Apps,Health,226.74,9.99,USD,2.02,True,False,2023-03-06
+app_1161,Insight Buddy,Frost Nova,Health,323.55,9.99,USD,3.29,True,True,2023-03-07
+app_1162,Journey Pulse,Blue Orbit Labs,Utilities,145.38,14.99,USD,4.93,False,True,2023-03-08
+app_1163,Canvas Runner,Echo Studio,Utilities,308.53,0.00,USD,3.84,False,False,2023-03-09
+app_1164,Beacon Runner,Crimson Turtle,Finance,144.94,0.00,USD,3.16,False,False,2023-03-10
+app_1165,Galaxy Quest,Blue Orbit Labs,Productivity,93.21,14.99,USD,1.11,True,False,2023-03-11
+app_1166,Delta Planner,Echo Studio,Health,60.03,0.99,USD,4.56,True,True,2023-03-12
+app_1167,Flux Runner,Jetset Soft,Utilities,284.88,14.99,USD,2.86,True,False,2023-03-13
+app_1168,Journey Guard,Horizon Code,Health,240.75,0.99,USD,3.73,False,False,2023-03-14
+app_1169,Canvas Quest,Glow Apps,Entertainment,264.58,14.99,USD,2.11,False,False,2023-03-15
+app_1170,Flux Pulse,Delta Logic,Utilities,33.78,0.00,USD,4.20,True,False,2023-03-16
+app_1171,Harbor Guard,Glow Apps,Finance,102.97,14.99,USD,2.39,False,False,2023-03-17
+app_1172,Beacon Cloud,Glow Apps,Photography,87.91,1.99,USD,3.87,True,True,2023-03-18
+app_1173,Eclipse Flow,Autumn Byte,Lifestyle,340.70,14.99,USD,3.26,False,True,2023-03-19
+app_1174,Beacon Guard,Delta Logic,Finance,263.42,2.99,USD,2.41,True,True,2023-03-20
+app_1175,Eclipse Cloud,Crimson Turtle,Productivity,14.96,14.99,USD,1.21,False,True,2023-03-21
+app_1176,Beacon Guard,Delta Logic,Photography,325.41,4.99,USD,2.03,False,False,2023-03-22
+app_1177,Harbor Vault,Jetset Soft,Finance,107.99,0.00,USD,2.61,True,True,2023-03-23
+app_1178,Atlas Studio,Frost Nova,Lifestyle,94.37,0.99,USD,2.56,False,False,2023-03-24
+app_1179,Journey Studio,Autumn Byte,Games,164.20,2.99,USD,2.12,True,True,2023-03-25
+app_1180,Beacon Vault,Ivyworks,Health,214.63,0.00,USD,2.35,False,True,2023-03-26
+app_1181,Harbor Flow,Glow Apps,Photography,168.24,0.00,USD,4.01,True,True,2023-03-27
+app_1182,Eclipse Planner,Blue Orbit Labs,Utilities,299.45,4.99,USD,2.31,True,True,2023-03-28
+app_1183,Canvas Pulse,Crimson Turtle,Photography,37.87,4.99,USD,2.14,False,False,2023-03-29
+app_1184,Flux Cloud,Glow Apps,Games,211.27,0.99,USD,4.42,True,False,2023-03-30
+app_1185,Journey Flow,Delta Logic,Education,103.14,0.00,USD,4.96,False,False,2023-03-31
+app_1186,Canvas Guard,Frost Nova,Entertainment,55.28,2.99,USD,4.91,False,True,2023-04-01
+app_1187,Flux Guard,Glow Apps,Education,114.64,9.99,USD,3.33,True,True,2023-04-02
+app_1188,Harbor Vault,Autumn Byte,Photography,39.35,2.99,USD,1.28,True,True,2023-04-03
+app_1189,Journey Runner,Glow Apps,Finance,36.81,2.99,USD,4.17,True,True,2023-04-04
+app_1190,Insight Buddy,Blue Orbit Labs,Photography,161.69,14.99,USD,1.26,True,True,2023-04-05
+app_1191,Flux Studio,Echo Studio,Lifestyle,344.13,4.99,USD,4.88,True,True,2023-04-06
+app_1192,Atlas Quest,Frost Nova,Productivity,97.62,4.99,USD,4.71,True,True,2023-04-07
+app_1193,Galaxy Buddy,Jetset Soft,Finance,324.58,4.99,USD,3.63,False,False,2023-04-08
+app_1194,Eclipse Buddy,Autumn Byte,Education,135.41,14.99,USD,3.50,False,False,2023-04-09
+app_1195,Beacon Guard,Frost Nova,Photography,18.16,0.99,USD,4.37,False,True,2023-04-10
+app_1196,Canvas Planner,Ivyworks,Utilities,164.92,0.99,USD,3.23,True,False,2023-04-11
+app_1197,Delta Quest,Echo Studio,Productivity,19.89,4.99,USD,4.14,True,True,2023-04-12
+app_1198,Journey Buddy,Crimson Turtle,Photography,297.98,0.00,USD,3.51,True,False,2023-04-13
+app_1199,Harbor Runner,Horizon Code,Productivity,285.47,1.99,USD,1.48,True,False,2023-04-14
+app_1200,Beacon Runner,Autumn Byte,Utilities,115.57,9.99,USD,4.63,True,True,2023-04-15
